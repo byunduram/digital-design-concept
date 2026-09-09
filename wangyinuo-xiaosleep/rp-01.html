@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XiaoSleep · Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body><div class="stage"><div class="screen">
+
+<div class="statusbar"><span class="t">9:41</span><svg width="68" height="14" viewBox="0 0 68 14" fill="var(--n900)"><rect y="5" width="3" height="9" rx="1"/><rect x="5" y="3.5" width="3" height="10.5" rx="1"/><rect x="10" y="1.5" width="3" height="12.5" rx="1"/><rect x="15" width="3" height="14" rx="1"/><path d="M28.5 5.5a8.5 8.5 0 0 1 11 0l-1.8 2a5.8 5.8 0 0 0-7.4 0Z"/><circle cx="34" cy="11" r="2"/><rect x="46" y="1.5" width="19" height="11" rx="3.5" fill="none" stroke="var(--n900)" stroke-opacity=".4"/><rect x="48" y="3.5" width="13" height="7" rx="2"/><rect x="66" y="5" width="2" height="4" rx="1" fill-opacity=".4"/></svg></div>
+
+<div class="content">
+  <div class="nav"><h1>Report</h1><span class="aux">Mon, Sep 8</span></div>
+
+  <div class="seg">
+    <a class="on" href="rp-01.html">Daily</a>
+    <a href="rp-02.html">Weekly</a>
+    <a href="rp-03.html">Monthly</a>
+  </div>
+
+  <div class="card row" style="gap:20px;padding:16px 18px">
+    <div class="gauge" style="width:104px;height:104px">
+      <svg width="104" height="104" viewBox="0 0 120 120">
+        <g transform="rotate(135 60 60)">
+          <circle cx="60" cy="60" r="48" fill="none" stroke="var(--n100)" stroke-width="10" stroke-linecap="round" stroke-dasharray="226 302"/>
+          <circle cx="60" cy="60" r="48" fill="none" stroke="var(--brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="185 302"/>
+        </g>
+      </svg>
+      <div class="num" style="font-size:23px;top:44%">82</div>
+    </div>
+    <div>
+      <div style="font-size:20px;font-weight:600">Good</div>
+      <div class="muted" style="font-size:13px;margin:3px 0 6px">Better than last week</div>
+      <div class="row" style="gap:5px">
+        <svg width="14" height="14" viewBox="0 0 24 24" class="i-line" style="stroke:var(--brand)"><path d="M4 17 10 11l4 4 6-7"/><path d="M20 13V8h-5"/></svg>
+        <span class="small" style="color:var(--brand);font-weight:500">+6 pts vs. 7-day avg</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:12px;padding:16px 18px 14px">
+    <div style="font-size:14px;font-weight:600">Sleep stages</div>
+    <div class="bars">
+      <i style="height:26px;background:#803cf2"></i><i style="height:38px"></i><i style="height:38px"></i><i style="height:14px;background:#e8cffc"></i><i style="height:27px;background:#803cf2"></i><i style="height:38px"></i><i style="height:14px;background:#e8cffc"></i><i style="height:8px;background:#4d5168"></i><i style="height:26px;background:#803cf2"></i><i style="height:35px"></i><i style="height:14px;background:#e8cffc"></i><i style="height:22px;background:#803cf2"></i>
+    </div>
+    <div class="axis"><span>12:42 AM</span><span>3:30</span><span>7:12 AM</span></div>
+    <div class="legend">
+      <span><b style="background:#803cf2"></b>Deep</span>
+      <span><b style="background:#b179f4"></b>Core</span>
+      <span><b style="background:#e8cffc"></b>REM</span>
+      <span><b style="background:#4d5168"></b>Awake</span>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:12px">
+    <div class="cell"><div class="l">Time in bed</div><div class="v">7h 2m</div></div>
+    <div class="cell"><div class="l">Time asleep</div><div class="v">6h 24m</div></div>
+    <div class="cell"><div class="l">Efficiency</div><div class="v">91%</div></div>
+    <div class="cell"><div class="l">Avg heart rate</div><div class="v">58 bpm</div></div>
+  </div>
+
+  <div class="card-tint" style="margin-top:12px">
+    <div class="eyebrow">TODAY'S ACTION</div>
+    <div style="font-size:15px;line-height:1.5">Deep sleep ran short. Swap your nap for a 20-minute evening walk.</div>
+  </div>
+</div>
+
+<nav class="tabbar">
+  <a class="tab" href="hm-01.html"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1Z"/></svg><span>Home</span></a>
+  <a class="tab" href="sd-01.html"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg><span>Sounds</span></a>
+  <a class="tab active" href="rp-01.html"><svg viewBox="0 0 24 24"><path d="M5 20v-8"/><path d="M12 20V5"/><path d="M19 20v-11"/></svg><span>Report</span></a>
+  <a class="tab" href="co-01.html"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 6.2L20 11l-6.2 1.8L12 19l-1.8-6.2L4 11l6.2-1.8Z"/></svg><span>Coach</span></a>
+  <a class="tab" href="my-01.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/></svg><span>Profile</span></a>
+</nav>
+<div class="homebar"></div>
+</div></div></body></html>

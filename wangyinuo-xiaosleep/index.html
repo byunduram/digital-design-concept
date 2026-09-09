@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XiaoSleep · Screen Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#101116;color:#f7f7f7;font-family:'Inter',sans-serif;padding:56px 32px 80px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-family:'Plus Jakarta Sans';font-size:34px;font-weight:800}
+.sub{color:#a7acc1;font-size:15px;margin:12px 0 8px;line-height:1.6}
+.meta{color:#6b6f8c;font-size:13px;margin-bottom:44px}
+h2{font-size:15px;font-weight:600;color:#b179f4;letter-spacing:1px;margin:40px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:20px}
+.shot{display:block;background:#1e2028;border-radius:18px;padding:14px 14px 12px;transition:transform .15s,background .15s}
+.shot:hover{transform:translateY(-3px);background:#282a36}
+.ph{display:block;position:relative;width:100%;aspect-ratio:375/812;border-radius:12px;overflow:hidden;background:#000}
+.ph iframe{position:absolute;top:0;left:0;width:375px;height:812px;transform-origin:0 0;border:0;pointer-events:none}
+.shot .t{font-size:13px;font-weight:600;margin-top:12px}
+.shot .d{font-size:11px;color:#a7acc1;margin-top:3px}
+a{color:inherit;text-decoration:none}
+.back{display:inline-block;font-size:13px;color:#a7acc1;margin-bottom:22px}
+.back:hover{color:#b179f4}
+</style>
+<script>
+addEventListener('load',()=>{
+  document.querySelectorAll('.ph').forEach(ph=>{
+    const s=ph.clientWidth/375;
+    ph.querySelector('iframe').style.transform=`scale(${s})`;
+  });
+});
+</script>
+</head><body><div class="wrap">
+  <a class="back" href="../index.html">← INHA UI/UX Showcase</a>
+  <h1>XiaoSleep <span style="color:#a7acc1;font-weight:700">小睡眠 Redesign</span></h1>
+  <p class="sub">수면 앱 「小睡眠」 UX 리서치 기반 리디자인 — 다크 모드 · 스마트 알람 · CBT-I 코칭 · 온디바이스 프라이버시.<br>디자인 리서치 왕일락(WANG YINUO) · Pegasus Design System · 17 screens.</p>
+  <div class="meta">화면을 클릭하면 실제 크기로 열리고, 탭바·버튼으로 화면 간 이동이 가능합니다.</div>
+
+  <h2>ONBOARDING · HOME</h2>
+  <div class="grid">
+    <a class="shot" href="on-01.html"><span class="ph"><iframe src="on-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">ON-01 Welcome</div><div class="d">브랜드 · 시작</div></a>
+    <a class="shot" href="on-02.html"><span class="ph"><iframe src="on-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">ON-02 Sleep Quiz</div><div class="d">수면 고민 진단</div></a>
+    <a class="shot" href="on-03.html"><span class="ph"><iframe src="on-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">ON-03 Plan Ready</div><div class="d">개인화 플랜 제안</div></a>
+    <a class="shot" href="hm-01.html"><span class="ph"><iframe src="hm-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-01 Home</div><div class="d">수면 점수 · 코치 팁</div></a>
+    <a class="shot" href="hm-02.html"><span class="ph"><iframe src="hm-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-02 Sleep Tracking</div><div class="d">측정 중 다크 화면</div></a>
+    <a class="shot" href="hm-03.html"><span class="ph"><iframe src="hm-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-03 Wake-up</div><div class="d">스마트 알람 기상</div></a>
+  </div>
+
+  <h2>SOUNDS · REPORT</h2>
+  <div class="grid">
+    <a class="shot" href="sd-01.html"><span class="ph"><iframe src="sd-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">SD-01 Sounds</div><div class="d">사운드 라이브러리</div></a>
+    <a class="shot" href="sd-02.html"><span class="ph"><iframe src="sd-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">SD-02 Sound Mixer</div><div class="d">사운드 레이어 믹서</div></a>
+    <a class="shot" href="sd-03.html"><span class="ph"><iframe src="sd-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">SD-03 Now Playing</div><div class="d">플레이어 · 슬립 타이머</div></a>
+    <a class="shot" href="rp-01.html"><span class="ph"><iframe src="rp-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">RP-01 Daily Report</div><div class="d">수면 단계 · 행동 가이드</div></a>
+    <a class="shot" href="rp-02.html"><span class="ph"><iframe src="rp-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">RP-02 Weekly</div><div class="d">주간 트렌드</div></a>
+    <a class="shot" href="rp-03.html"><span class="ph"><iframe src="rp-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">RP-03 Monthly</div><div class="d">월간 캘린더</div></a>
+  </div>
+
+  <h2>COACH · PROFILE</h2>
+  <div class="grid">
+    <a class="shot" href="co-01.html"><span class="ph"><iframe src="co-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">CO-01 Coach</div><div class="d">CBT-I 플랜 · 미션</div></a>
+    <a class="shot" href="co-02.html"><span class="ph"><iframe src="co-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">CO-02 Breathing</div><div class="d">4-7-8 호흡 세션</div></a>
+    <a class="shot" href="co-03.html"><span class="ph"><iframe src="co-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">CO-03 AI Coach</div><div class="d">데이터 기반 대화</div></a>
+    <a class="shot" href="my-01.html"><span class="ph"><iframe src="my-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">MY-01 Profile</div><div class="d">프로필 · 설정</div></a>
+    <a class="shot" href="my-02.html"><span class="ph"><iframe src="my-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">MY-02 Privacy & Data</div><div class="d">온디바이스 · 데이터 주권</div></a>
+    <a class="shot" href="pl-01.html"><span class="ph"><iframe src="pl-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">PL-01 Plus Paywall</div><div class="d">투명한 유료화</div></a>
+  </div>
+</div></body></html>
