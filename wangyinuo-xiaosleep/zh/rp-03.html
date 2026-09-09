@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小睡眠 · 月历</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Poppins:wght@300;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>body{font-family:'Inter','Noto Sans SC',sans-serif}.nav h1,.gauge .num{font-family:'Plus Jakarta Sans','Noto Sans SC',sans-serif}</style>
+<style>
+.cal{display:grid;grid-template-columns:repeat(7,1fr);row-gap:8px;text-align:center}
+.cal .wd{font-size:11px;font-weight:500;color:var(--n500);margin-bottom:2px}
+.day{display:flex;flex-direction:column;align-items:center;gap:3px}
+.day .n{width:26px;height:26px;line-height:26px;border-radius:50%;font-size:13px}
+.day.sel .n{background:var(--brand);color:var(--ink);font-weight:600}
+.day .b{width:14px;height:3px;border-radius:1.5px;background:var(--n100)}
+</style>
+</head><body><div class="stage"><div class="screen">
+
+<div class="statusbar"><span class="t">9:41</span><svg width="68" height="14" viewBox="0 0 68 14" fill="var(--n900)"><rect y="5" width="3" height="9" rx="1"/><rect x="5" y="3.5" width="3" height="10.5" rx="1"/><rect x="10" y="1.5" width="3" height="12.5" rx="1"/><rect x="15" width="3" height="14" rx="1"/><path d="M28.5 5.5a8.5 8.5 0 0 1 11 0l-1.8 2a5.8 5.8 0 0 0-7.4 0Z"/><circle cx="34" cy="11" r="2"/><rect x="46" y="1.5" width="19" height="11" rx="3.5" fill="none" stroke="var(--n900)" stroke-opacity=".4"/><rect x="48" y="3.5" width="13" height="7" rx="2"/><rect x="66" y="5" width="2" height="4" rx="1" fill-opacity=".4"/></svg></div>
+
+<div class="content">
+  <div class="nav"><h1>报告</h1><span class="aux">2026年9月</span></div>
+
+  <div class="seg">
+    <a href="rp-01.html">日</a>
+    <a href="rp-02.html">周</a>
+    <a class="on" href="rp-03.html">月</a>
+  </div>
+
+  <div class="card" style="padding:16px 14px">
+    <div class="cal">
+      <span class="wd">日</span><span class="wd">一</span><span class="wd">二</span><span class="wd">三</span><span class="wd">四</span><span class="wd">五</span><span class="wd">六</span>
+      <span></span><span></span>
+      <span class="day"><span class="n">1</span><i class="b" style="background:#e8cffc"></i></span>
+      <span class="day"><span class="n">2</span><i class="b" style="background:var(--brand)"></i></span>
+      <span class="day"><span class="n">3</span><i class="b" style="background:var(--n300)"></i></span>
+      <span class="day"><span class="n">4</span><i class="b" style="background:var(--brand)"></i></span>
+      <span class="day"><span class="n">5</span><i class="b" style="background:#e8cffc"></i></span>
+      <span class="day"><span class="n">6</span><i class="b" style="background:var(--brand)"></i></span>
+      <span class="day"><span class="n">7</span><i class="b" style="background:#e8cffc"></i></span>
+      <span class="day sel"><span class="n">8</span><i class="b" style="background:var(--brand)"></i></span>
+      <span class="day"><span class="n">9</span><i class="b"></i></span>
+      <span class="day"><span class="n">10</span><i class="b"></i></span>
+      <span class="day"><span class="n">11</span><i class="b"></i></span>
+      <span class="day"><span class="n">12</span><i class="b"></i></span>
+      <span class="day"><span class="n">13</span><i class="b"></i></span>
+      <span class="day"><span class="n">14</span><i class="b"></i></span>
+      <span class="day"><span class="n">15</span><i class="b"></i></span>
+      <span class="day"><span class="n">16</span><i class="b"></i></span>
+      <span class="day"><span class="n">17</span><i class="b"></i></span>
+      <span class="day"><span class="n">18</span><i class="b"></i></span>
+      <span class="day"><span class="n">19</span><i class="b"></i></span>
+      <span class="day"><span class="n">20</span><i class="b"></i></span>
+      <span class="day"><span class="n">21</span><i class="b"></i></span>
+      <span class="day"><span class="n">22</span><i class="b"></i></span>
+      <span class="day"><span class="n">23</span><i class="b"></i></span>
+      <span class="day"><span class="n">24</span><i class="b"></i></span>
+      <span class="day"><span class="n">25</span><i class="b"></i></span>
+      <span class="day"><span class="n">26</span><i class="b"></i></span>
+      <span class="day"><span class="n">27</span><i class="b"></i></span>
+      <span class="day"><span class="n">28</span><i class="b"></i></span>
+      <span class="day"><span class="n">29</span><i class="b"></i></span>
+      <span class="day"><span class="n">30</span><i class="b"></i></span>
+    </div>
+  </div>
+
+  <a class="card-tint row" href="rp-01.html" style="margin-top:12px">
+    <div style="flex:1">
+      <div style="font-size:15px;font-weight:600">9月8日 周一</div>
+      <div class="small muted" style="margin-top:3px">评分82 · 睡眠6小时24分 · 0:42就寝</div>
+    </div>
+    <span style="font-size:13px;font-weight:500;color:var(--brand)">日报 →</span>
+  </a>
+
+  <div style="display:flex;gap:8px;margin-top:12px">
+    <div class="cell" style="flex:1"><div class="l">月平均</div><div class="v">78</div></div>
+    <div class="cell" style="flex:1"><div class="l">最佳一晚</div><div class="v">9月6日 · 91</div></div>
+    <div class="cell" style="flex:1"><div class="l">达成目标</div><div class="v">8天中6天</div></div>
+  </div>
+</div>
+
+<nav class="tabbar">
+  <a class="tab" href="hm-01.html"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1Z"/></svg><span>首页</span></a>
+  <a class="tab" href="sd-01.html"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg><span>曲库</span></a>
+  <a class="tab active" href="rp-01.html"><svg viewBox="0 0 24 24"><path d="M5 20v-8"/><path d="M12 20V5"/><path d="M19 20v-11"/></svg><span>报告</span></a>
+  <a class="tab" href="co-01.html"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 6.2L20 11l-6.2 1.8L12 19l-1.8-6.2L4 11l6.2-1.8Z"/></svg><span>教练</span></a>
+  <a class="tab" href="my-01.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/></svg><span>我的</span></a>
+</nav>
+<div class="homebar"></div>
+</div></div></body></html>

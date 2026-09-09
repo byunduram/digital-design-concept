@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小睡眠 · 屏幕地图</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#101116;color:#f7f7f7;font-family:'Inter','Noto Sans SC',sans-serif;padding:56px 32px 80px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-family:'Plus Jakarta Sans','Noto Sans SC',sans-serif;font-size:34px;font-weight:800}
+.sub{color:#a7acc1;font-size:15px;margin:12px 0 8px;line-height:1.6}
+.meta{color:#6b6f8c;font-size:13px;margin-bottom:44px}
+h2{font-size:15px;font-weight:600;color:#b179f4;letter-spacing:1px;margin:40px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:20px}
+.shot{display:block;background:#1e2028;border-radius:18px;padding:14px 14px 12px;transition:transform .15s,background .15s}
+.shot:hover{transform:translateY(-3px);background:#282a36}
+.ph{display:block;position:relative;width:100%;aspect-ratio:375/812;border-radius:12px;overflow:hidden;background:#000}
+.ph iframe{position:absolute;top:0;left:0;width:375px;height:812px;transform-origin:0 0;border:0;pointer-events:none}
+.shot .t{font-size:13px;font-weight:600;margin-top:12px}
+.shot .d{font-size:11px;color:#a7acc1;margin-top:3px}
+a{color:inherit;text-decoration:none}
+.back{display:inline-block;font-size:13px;color:#a7acc1;margin-bottom:22px;margin-right:16px}
+.back:hover{color:#b179f4}
+.lang{color:#b179f4;font-weight:500}
+</style>
+<script>
+addEventListener('load',()=>{
+  document.querySelectorAll('.ph').forEach(ph=>{
+    const s=ph.clientWidth/375;
+    ph.querySelector('iframe').style.transform=`scale(${s})`;
+  });
+});
+</script>
+</head><body><div class="wrap">
+  <a class="back" href="../../index.html">← INHA UI/UX Showcase</a>
+  <a class="back lang" href="../index.html">English version →</a>
+  <h1>小睡眠 <span style="color:#a7acc1;font-weight:700">Redesign 中文版</span></h1>
+  <p class="sub">基于「小睡眠」UX 调研的重设计 — 深色模式 · 智能闹钟 · CBT-I 教练 · 端侧隐私。<br>设计调研 王一诺（WANG YINUO）· Pegasus Design System · 18 屏。</p>
+  <div class="meta">点击任意屏幕以实际尺寸打开，可通过标签栏和按钮在屏幕间跳转。</div>
+
+  <h2>引导 · 首页</h2>
+  <div class="grid">
+    <a class="shot" href="on-01.html"><span class="ph"><iframe src="on-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">ON-01 欢迎</div><div class="d">品牌 · 开始</div></a>
+    <a class="shot" href="on-02.html"><span class="ph"><iframe src="on-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">ON-02 睡眠问卷</div><div class="d">睡眠困扰诊断</div></a>
+    <a class="shot" href="on-03.html"><span class="ph"><iframe src="on-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">ON-03 睡眠方案</div><div class="d">个性化方案</div></a>
+    <a class="shot" href="hm-01.html"><span class="ph"><iframe src="hm-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-01 首页</div><div class="d">睡眠评分 · 教练建议</div></a>
+    <a class="shot" href="hm-02.html"><span class="ph"><iframe src="hm-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-02 睡眠监测</div><div class="d">监测中深色界面</div></a>
+    <a class="shot" href="hm-03.html"><span class="ph"><iframe src="hm-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-03 早安</div><div class="d">智能闹钟唤醒</div></a>
+  </div>
+
+  <h2>曲库 · 报告</h2>
+  <div class="grid">
+    <a class="shot" href="sd-01.html"><span class="ph"><iframe src="sd-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">SD-01 曲库</div><div class="d">助眠声音库</div></a>
+    <a class="shot" href="sd-02.html"><span class="ph"><iframe src="sd-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">SD-02 声音混合器</div><div class="d">多层声音调节</div></a>
+    <a class="shot" href="sd-03.html"><span class="ph"><iframe src="sd-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">SD-03 正在播放</div><div class="d">播放器 · 睡眠定时</div></a>
+    <a class="shot" href="rp-01.html"><span class="ph"><iframe src="rp-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">RP-01 日报</div><div class="d">睡眠阶段 · 行动建议</div></a>
+    <a class="shot" href="rp-02.html"><span class="ph"><iframe src="rp-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">RP-02 周报</div><div class="d">每周趋势</div></a>
+    <a class="shot" href="rp-03.html"><span class="ph"><iframe src="rp-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">RP-03 月历</div><div class="d">月度日历</div></a>
+  </div>
+
+  <h2>教练 · 我的</h2>
+  <div class="grid">
+    <a class="shot" href="co-01.html"><span class="ph"><iframe src="co-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">CO-01 教练</div><div class="d">CBT-I 计划 · 任务</div></a>
+    <a class="shot" href="co-02.html"><span class="ph"><iframe src="co-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">CO-02 呼吸练习</div><div class="d">4-7-8 呼吸</div></a>
+    <a class="shot" href="co-03.html"><span class="ph"><iframe src="co-03.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">CO-03 AI 教练</div><div class="d">数据驱动对话</div></a>
+    <a class="shot" href="my-01.html"><span class="ph"><iframe src="my-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">MY-01 我的</div><div class="d">个人资料 · 设置</div></a>
+    <a class="shot" href="my-02.html"><span class="ph"><iframe src="my-02.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">MY-02 隐私与数据</div><div class="d">端侧处理 · 数据主权</div></a>
+    <a class="shot" href="pl-01.html"><span class="ph"><iframe src="pl-01.html" loading="lazy" tabindex="-1"></iframe></span><div class="t">PL-01 Plus 订阅</div><div class="d">透明付费</div></a>
+  </div>
+</div></body></html>
