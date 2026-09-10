@@ -23,7 +23,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* ---------- iOS chrome ---------- */
 .statusbar{position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 24px 0 28px;z-index:40}
-.statusbar .t{font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;letter-spacing:.2px}
+.statusbar .t{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue','Segoe UI',sans-serif;font-size:15.5px;font-weight:600}
 .statusbar svg{display:block}
 .homebar{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:var(--n900);opacity:.9;z-index:40}
 .homebar.dim{background:#fff}
