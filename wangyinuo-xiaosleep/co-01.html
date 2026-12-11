@@ -4,43 +4,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/skeleton.css">
 </head><body><div class="stage"><div class="screen">
 
 <div class="statusbar"><span class="t">9:41</span><svg width="78" height="13" viewBox="0 0 78 13"><rect x="0" y="8" width="3" height="4.5" rx="1" fill="var(--n900)"/><rect x="4.6" y="6" width="3" height="6.5" rx="1" fill="var(--n900)"/><rect x="9.2" y="3.5" width="3" height="9" rx="1" fill="var(--n900)"/><rect x="13.8" y="1" width="3" height="11.5" rx="1" fill="var(--n900)"/><path d="M23.2 5.4a9.4 9.4 0 0 1 12.6 0" stroke="var(--n900)" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M26 8.5a5.4 5.4 0 0 1 7 0" stroke="var(--n900)" stroke-width="2.1" fill="none" stroke-linecap="round"/><circle cx="29.5" cy="11.2" r="1.7" fill="var(--n900)"/><rect x="52" y="0.5" width="22" height="12" rx="3.8" stroke="var(--n900)" stroke-opacity=".38" fill="none"/><rect x="54" y="2.5" width="15" height="8" rx="2" fill="var(--n900)"/><path d="M75.5 4.3v4.4c1.1-.35 1.8-1.2 1.8-2.2 0-1-.7-1.85-1.8-2.2Z" fill="var(--n900)" fill-opacity=".38"/></svg></div>
 
-<div class="content">
+<p class="loading-status" role="status"></p>
+<div class="content skeleton">
   <div class="nav"><h1>Coach</h1></div>
 
   <div class="card">
     <div style="display:flex;align-items:center;justify-content:space-between">
-      <span style="font-size:17px;font-weight:600">CBT-I Sleep Program</span>
+      <span class="sk-text" style="font-size:17px;font-weight:600">CBT-I Sleep Program</span>
       <span class="badge">7-DAY STREAK</span>
     </div>
-    <div class="muted" style="font-size:13px;margin:6px 0 12px">Week 2 of 4 · Sleep restriction</div>
+    <div class="muted sk-text sk-w-65" style="font-size:13px;margin:6px 0 12px">Week 2 of 4 · Sleep restriction</div>
     <div class="progress"><i style="width:50%"></i></div>
   </div>
 
-  <div class="sec-head"><h2>Today's missions</h2><span class="muted" style="font-size:13px">1 of 3 done</span></div>
+  <div class="sec-head"><h2 class="sk-text">Today's missions</h2><span class="muted sk-text" style="font-size:13px">1 of 3 done</span></div>
 
   <div class="card row" style="margin-bottom:8px;padding:14px 16px">
-    <span style="flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand);display:flex;align-items:center;justify-content:center"><svg width="12" height="10" viewBox="0 0 12 10"><path d="M1 5.2 4.2 8.4 11 1.6" stroke="#14161f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
-    <span class="muted" style="font-size:15px;text-decoration:line-through">No caffeine after 2 PM</span>
+    <span class="sk-circle" style="flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand);display:flex;align-items:center;justify-content:center"><svg width="12" height="10" viewBox="0 0 12 10"><path d="M1 5.2 4.2 8.4 11 1.6" stroke="#14161f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+    <span class="muted sk-text" style="font-size:15px;text-decoration:line-through">No caffeine after 2 PM</span>
   </div>
   <div class="card row" style="margin-bottom:8px;padding:14px 16px">
-    <span style="flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--n300)"></span>
-    <span style="font-size:15px">Screens off 1 hour before bed</span>
+    <span class="sk-circle" style="flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--n300)"></span>
+    <span class="sk-text" style="font-size:15px">Screens off 1 hour before bed</span>
   </div>
   <div class="card row" style="padding:14px 16px">
-    <span style="flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--n300)"></span>
-    <span style="font-size:15px">5-minute wind-down stretch</span>
+    <span class="sk-circle" style="flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--n300)"></span>
+    <span class="sk-text" style="font-size:15px">5-minute wind-down stretch</span>
   </div>
 
-  <a href="co-02.html" style="position:relative;display:block;height:96px;border-radius:16px;overflow:hidden;margin-top:14px;background:linear-gradient(120deg,#1a7080,#082639)">
+  <a href="co-02.html" class="sk-surface" style="position:relative;display:block;height:96px;border-radius:16px;overflow:hidden;margin-top:14px;background:linear-gradient(120deg,#1a7080,#082639)">
     <div style="position:absolute;left:20px;top:24px;color:#fff">
-      <div style="font-size:10px;font-weight:600;letter-spacing:1.2px;opacity:.7">WIND-DOWN</div>
-      <div style="font-size:16px;font-weight:600;margin-top:5px">4-7-8 breathing · 5 min</div>
+      <div class="sk-text sk-w-45" style="font-size:10px;font-weight:600;letter-spacing:1.2px;opacity:.7">WIND-DOWN</div>
+      <div class="sk-text" style="font-size:16px;font-weight:600;margin-top:5px">4-7-8 breathing · 5 min</div>
     </div>
-    <span class="play-circle white" style="position:absolute;right:20px;top:28px;width:40px;height:40px"><svg width="12" height="14" viewBox="0 0 12 14"><path d="M11 5.5a1.8 1.8 0 0 1 0 3L2.7 13.4A1.8 1.8 0 0 1 0 11.9V2.1A1.8 1.8 0 0 1 2.7.6L11 5.5Z" fill="#0a2633"/></svg></span>
+    <span class="play-circle white sk-circle" style="position:absolute;right:20px;top:28px;width:40px;height:40px"><svg width="12" height="14" viewBox="0 0 12 14"><path d="M11 5.5a1.8 1.8 0 0 1 0 3L2.7 13.4A1.8 1.8 0 0 1 0 11.9V2.1A1.8 1.8 0 0 1 2.7.6L11 5.5Z" fill="#0a2633"/></svg></span>
   </a>
 
   <a class="btn" href="co-03.html" style="margin-top:14px">
@@ -57,4 +59,4 @@
   <a class="tab" href="my-01.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/></svg><span>Profile</span></a>
 </nav>
 <div class="homebar"></div>
-</div></div></body></html>
+</div></div><script src="js/skeleton.js"></script></body></html>

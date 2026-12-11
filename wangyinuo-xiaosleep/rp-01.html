@@ -4,12 +4,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/skeleton.css">
 </head><body><div class="stage"><div class="screen">
 
 <div class="statusbar"><span class="t">9:41</span><svg width="78" height="13" viewBox="0 0 78 13"><rect x="0" y="8" width="3" height="4.5" rx="1" fill="var(--n900)"/><rect x="4.6" y="6" width="3" height="6.5" rx="1" fill="var(--n900)"/><rect x="9.2" y="3.5" width="3" height="9" rx="1" fill="var(--n900)"/><rect x="13.8" y="1" width="3" height="11.5" rx="1" fill="var(--n900)"/><path d="M23.2 5.4a9.4 9.4 0 0 1 12.6 0" stroke="var(--n900)" stroke-width="2.1" fill="none" stroke-linecap="round"/><path d="M26 8.5a5.4 5.4 0 0 1 7 0" stroke="var(--n900)" stroke-width="2.1" fill="none" stroke-linecap="round"/><circle cx="29.5" cy="11.2" r="1.7" fill="var(--n900)"/><rect x="52" y="0.5" width="22" height="12" rx="3.8" stroke="var(--n900)" stroke-opacity=".38" fill="none"/><rect x="54" y="2.5" width="15" height="8" rx="2" fill="var(--n900)"/><path d="M75.5 4.3v4.4c1.1-.35 1.8-1.2 1.8-2.2 0-1-.7-1.85-1.8-2.2Z" fill="var(--n900)" fill-opacity=".38"/></svg></div>
 
-<div class="content">
-  <div class="nav"><h1>Report</h1><span class="aux">Mon, Sep 8</span></div>
+<p class="loading-status" role="status"></p>
+<div class="content skeleton">
+  <div class="nav"><h1>Report</h1><span class="aux sk-text">Mon, Sep 8</span></div>
 
   <div class="seg">
     <a class="on" href="rp-01.html">Daily</a>
@@ -25,42 +27,42 @@
           <circle cx="60" cy="60" r="48" fill="none" stroke="var(--brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="185 302"/>
         </g>
       </svg>
-      <div class="num" style="font-size:23px;top:44%">82</div>
+      <div class="num sk-text sk-center" style="font-size:23px;top:44%">82</div>
     </div>
     <div>
-      <div style="font-size:20px;font-weight:600">Good</div>
-      <div class="muted" style="font-size:13px;margin:3px 0 6px">Better than last week</div>
+      <div class="sk-text sk-w-45" style="font-size:20px;font-weight:600">Good</div>
+      <div class="muted sk-text sk-w-85" style="font-size:13px;margin:3px 0 6px">Better than last week</div>
       <div class="row" style="gap:5px">
-        <svg width="14" height="14" viewBox="0 0 24 24" class="i-line" style="stroke:var(--brand)"><path d="M4 17 10 11l4 4 6-7"/><path d="M20 13V8h-5"/></svg>
-        <span class="small" style="color:var(--brand);font-weight:500">+6 pts vs. 7-day avg</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" class="i-line sk-hide" style="stroke:var(--brand)"><path d="M4 17 10 11l4 4 6-7"/><path d="M20 13V8h-5"/></svg>
+        <span class="small sk-text" style="color:var(--brand);font-weight:500">+6 pts vs. 7-day avg</span>
       </div>
     </div>
   </div>
 
   <div class="card" style="margin-top:12px;padding:16px 18px 14px">
-    <div style="font-size:14px;font-weight:600">Sleep stages</div>
+    <div class="sk-text sk-w-35" style="font-size:14px;font-weight:600">Sleep stages</div>
     <div class="bars">
       <i style="height:26px;background:#803cf2"></i><i style="height:38px"></i><i style="height:38px"></i><i style="height:14px;background:#e8cffc"></i><i style="height:27px;background:#803cf2"></i><i style="height:38px"></i><i style="height:14px;background:#e8cffc"></i><i style="height:8px;background:#4d5168"></i><i style="height:26px;background:#803cf2"></i><i style="height:35px"></i><i style="height:14px;background:#e8cffc"></i><i style="height:22px;background:#803cf2"></i>
     </div>
-    <div class="axis"><span>12:42 AM</span><span>3:30</span><span>7:12 AM</span></div>
+    <div class="axis"><span class="sk-text">12:42 AM</span><span class="sk-text">3:30</span><span class="sk-text">7:12 AM</span></div>
     <div class="legend">
-      <span><b style="background:#803cf2"></b>Deep</span>
-      <span><b style="background:#b179f4"></b>Core</span>
-      <span><b style="background:#e8cffc"></b>REM</span>
-      <span><b style="background:#4d5168"></b>Awake</span>
+      <span class="sk-text"><b style="background:#803cf2"></b>Deep</span>
+      <span class="sk-text"><b style="background:#b179f4"></b>Core</span>
+      <span class="sk-text"><b style="background:#e8cffc"></b>REM</span>
+      <span class="sk-text"><b style="background:#4d5168"></b>Awake</span>
     </div>
   </div>
 
   <div class="grid2" style="margin-top:12px">
-    <div class="cell"><div class="l">Time in bed</div><div class="v">7h 2m</div></div>
-    <div class="cell"><div class="l">Time asleep</div><div class="v">6h 24m</div></div>
-    <div class="cell"><div class="l">Efficiency</div><div class="v">91%</div></div>
-    <div class="cell"><div class="l">Avg heart rate</div><div class="v">58 bpm</div></div>
+    <div class="cell"><div class="l sk-text sk-w-65">Time in bed</div><div class="v sk-text sk-w-45">7h 2m</div></div>
+    <div class="cell"><div class="l sk-text sk-w-65">Time asleep</div><div class="v sk-text sk-w-55">6h 24m</div></div>
+    <div class="cell"><div class="l sk-text sk-w-55">Efficiency</div><div class="v sk-text sk-w-35">91%</div></div>
+    <div class="cell"><div class="l sk-text sk-w-75">Avg heart rate</div><div class="v sk-text sk-w-55">58 bpm</div></div>
   </div>
 
   <div class="card-tint" style="margin-top:12px">
-    <div class="eyebrow">TODAY'S ACTION</div>
-    <div style="font-size:15px;line-height:1.5">Deep sleep ran short. Swap your nap for a 20-minute evening walk.</div>
+    <div class="eyebrow sk-text sk-w-45">TODAY'S ACTION</div>
+    <div class="sk-text sk-lines-2" style="font-size:15px;line-height:1.5">Deep sleep ran short. Swap your nap for a 20-minute evening walk.</div>
   </div>
 </div>
 
@@ -72,4 +74,4 @@
   <a class="tab" href="my-01.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/></svg><span>Profile</span></a>
 </nav>
 <div class="homebar"></div>
-</div></div></body></html>
+</div></div><script src="js/skeleton.js"></script></body></html>
