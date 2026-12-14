@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>舒骨 Body Map · 居家康复</title>
+<meta name="description" content="舒骨 Body Map — 以安全为核心的居家肌骨康复 App 原型（ZHANG SONGYUAN）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <div class="device" id="device">
+    <div class="statusbar"><span>9:41</span><span class="sb-icons"><i></i><i></i><b></b></span></div>
+    <div class="viewport" id="viewport"></div>
+    <nav class="tabbar" id="tabbar" aria-label="主导航"></nav>
+    <div class="sheet-layer" id="sheetLayer" hidden>
+      <div class="sheet-dim" data-close></div>
+      <div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <aside class="credit">
+    <strong>舒骨 Body Map</strong>
+    <span>居家肌骨康复 App 原型 · ZHANG SONGYUAN</span>
+    <span>Digital Concept Design 2026 · INHA</span>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
