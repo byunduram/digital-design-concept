@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>哔哩哔哩 体验改版 · 概念设计</title>
+<meta name="description" content="哔哩哔哩 App 体验改版概念原型（Digital Concept Design 2026 · INHA）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <div class="device">
+    <div class="viewport" id="viewport"></div>
+    <nav class="tabbar" id="tabbar" aria-label="主导航"></nav>
+    <div class="dock" id="dock"></div>
+    <div class="layer" id="layer" hidden>
+      <div class="dim" data-close></div>
+      <div class="panel" id="panel" role="dialog" aria-modal="true" tabindex="-1"></div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <aside class="credit">
+    <strong>哔哩哔哩 体验改版</strong>
+    <span>视频 App 概念原型</span>
+    <span>Digital Concept Design 2026 · INHA</span>
+    <small>学生课程作业，与哔哩哔哩官方无关。</small>
+  </aside>
+</main>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
