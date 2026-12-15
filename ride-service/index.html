@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>滴滴出行 体验改版 · 概念设计</title>
+<meta name="description" content="打车出行 App 体验改版概念原型（Digital Concept Design 2026 · INHA）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0&display=block" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <div class="device" id="device">
+    <div class="viewport" id="viewport"></div>
+    <nav class="tabbar" id="tabbar" aria-label="主导航"></nav>
+    <div class="layer" id="layer" hidden><div class="dim" data-do="close"></div><div class="dialog" id="dialog" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <aside class="credit">
+    <strong>滴滴出行 体验改版</strong>
+    <span>打车出行 App 概念原型</span>
+    <span>Digital Concept Design 2026 · INHA</span>
+    <small>学生课程作业，与滴滴出行官方无关。不会真实叫车、付款或报警。</small>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
