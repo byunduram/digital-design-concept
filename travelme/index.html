@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F1F1F1">
+<title>TRAVEL ME · 灵感旷野</title>
+<meta name="description" content="从旅行人格出发，找到属于自己的目的地与路线。旅行 App 概念原型（Digital Concept Design 2026 · INHA）">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23244735'/%3E%3Cpath d='M7 23 14 11l4 6 3-4 5 10z' fill='%23E1E7D4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-idea" viewBox="37 797 22 23"><path d="M44.2 811.583C43.2422 810.767 42.5503 809.662 42.219 808.42C41.8877 807.178 41.9332 805.859 42.3494 804.645C42.7655 803.431 43.5319 802.381 44.5435 801.638C45.5551 800.895 46.7624 800.497 48 800.497C49.2376 800.497 50.4449 800.895 51.4565 801.638C52.4681 802.381 53.2345 803.431 53.6506 804.645C54.0668 805.859 54.1123 807.178 53.781 808.42C53.4497 809.662 52.7578 810.767 51.8 811.583C50.9 812.312 50.5 813.146 50.4 813.979H45.6C45.5 813.146 45.1 812.312 44.2 811.583ZM45.7998 816.583H50.1998M46.4998 818.667H49.4998M48 798.667V800.75M39.9 802.104L41.4 803.563M56.1 802.104L54.6 803.563M38 809.292H40M56 809.292H58"/></symbol>
+<symbol id="i-dna" viewBox="136 797 22 23"><path d="M141.167 798.667C141.167 803.636 151.167 805.086 151.167 808.503C151.167 811.92 141.167 813.369 141.167 818.339M153.056 798.995C153.056 803.964 143.056 805.414 143.056 808.831C143.056 812.247 153.056 813.697 153.056 818.667M142.367 801.98H151.967M141.467 805.811H152.867M141.467 811.195H152.867M142.367 815.026H151.967"/></symbol>
+<symbol id="i-note" viewBox="235 797 22.5 23"><path d="M235.962 802.266C239.598 801.408 243.121 801.944 245.962 803.874V818.667C243.121 816.737 239.598 816.201 235.962 817.059V802.266ZM255.962 802.266C252.326 801.408 248.803 801.944 245.962 803.874V818.667C248.803 816.737 252.326 816.201 255.962 817.059V802.266ZM239.144 806.446H242.78M239.144 809.662H242.78M249.371 806.446H252.78M249.371 809.662H252.78M254.058 798.667L256.482 799.607L250 806.151L245.734 808.805L248.121 804.736L254.058 798.667Z"/></symbol>
+<symbol id="i-me" viewBox="334 798 22.5 23"><path d="M349.82 803.884C349.82 806.212 347.811 808.1 345.333 808.1C342.855 808.1 340.846 806.212 340.846 803.884C340.846 801.555 342.855 799.667 345.333 799.667C347.811 799.667 349.82 801.555 349.82 803.884ZM335.333 819.667C336.102 814.847 339.82 812.197 345.333 812.197C350.846 812.197 354.564 814.847 355.333 819.667"/></symbol>
+<symbol id="i-share" viewBox="305.5 26 18 18"><path d="M310 34.5V42.6667H319.333V33.9167M314.5 38V28M317.5 31.2917L314.5 28L311.5 31.2917"/></symbol>
+<symbol id="i-mark" viewBox="350.3 26 18 18"><path d="M354.083 27.6667H364.583V42.5417L359.333 39.0417L354.083 42.5417V27.6667Z"/></symbol>
+<symbol id="i-back" viewBox="0 0 18 18"><path d="M11 4 6.5 9l4.500 5"/></symbol>
+<symbol id="i-go" viewBox="0 0 18 18"><path d="M4 14 14 4M6.500 4H14v7.500"/></symbol>
+</defs></svg>
+<div class="app">
+  <header class="bar"><span id="barL"></span><a class="logo" href="#home">TRAVEL ME</a><span id="barR"></span></header>
+  <main id="view" tabindex="-1"></main>
+  <nav class="tabs" aria-label="主导航">
+    <a href="#home" data-tab="home"><svg><use href="#i-idea"/></svg>灵感</a>
+    <a href="#dna" data-tab="dna"><svg><use href="#i-dna"/></svg>DNA</a>
+    <a href="#notes" data-tab="notes"><svg><use href="#i-note"/></svg>手札</a>
+    <a href="#me" data-tab="me"><svg><use href="#i-me"/></svg>我的</a>
+  </nav>
+  <div class="layer" id="layer" hidden><button class="dim" data-do="close" aria-label="关闭" tabindex="-1"></button><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetT" tabindex="-1"></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
