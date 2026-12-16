@@ -19,7 +19,7 @@ const PLACES={
 };
 const THEMES={
  m:{c:"向山而行",lead:"循着向往，走向山野。",k:"THEME 01 / 山野",en:"Into the Mountains.",body:"在山野之间，让时间慢下来，让自由重新发生。",tags:["山野","自由","徒步","自然疗愈"],img:"erhai",list:["dali","huangshan","shangrila"],place:"dali",
-   w:["Spring & Autumn.","春季看花与新绿，秋季适合徒步与观云；为日出、山路和林间休憩各留半天。"],home:["wall","dali","valley","guilin"]},
+   w:["Spring & Autumn.","春季看花与新绿，秋季适合徒步与观云；为日出、山路和林间休憩各留半天。"],home:["dali","dali","valley","guilin"]},
  w:{c:"枕水入梦",lead:"循着水声，慢慢入梦。",k:"THEME 02 / 水岸",en:"Beside the Water.",body:"住在水边，听一夜水声，让第二天没有闹钟。",tags:["水岸","安静","慢生活","倒影"],img:"lijiang",list:["guilin","dali","xiamen"],place:"guilin",
    w:["April to October.","春夏水色最绿，清晨常有薄雾；把早晨留给江岸，午后找个阴凉处休息。"],home:["lijiang","guilin","erhai","dali"]},
  s:{c:"追一阵海风",lead:"循着海风，走到岸边。",k:"THEME 03 / 海岸",en:"Follow the Sea Breeze.",body:"沿着海岸走一段，让风替你把心事吹远一点。",tags:["海岸","日落","散步","小岛"],img:"gulangyu",list:["xiamen","dali","guilin"],place:"xiamen",

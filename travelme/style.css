@@ -126,3 +126,4 @@ select.chip{appearance:none;background:transparent;padding-right:24px;min-height
 .grow{animation:grow 1.4s ease-out both;transform-origin:172px 120px}@keyframes grow{from{transform:scale(.05);opacity:0}}
 .seq>*{animation:up .5s both}.seq>:nth-child(2){animation-delay:.6s}.seq>:nth-child(3){animation-delay:1.2s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+img[src="img/dali.jpg"]{object-position:50% 38%}
