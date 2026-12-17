@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>心旅 MindPath</title>
+<meta name="description" content="心旅 MindPath · 情绪漫步陪伴 App 概念原型 · Digital Concept Design 2026">
+<meta name="theme-color" content="#FFE08D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500&family=Palanquin+Dark:wght@400;700&family=PT+Sans:wght@400;700&family=Source+Code+Pro&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="stage">
+    <div id="phone" class="phone" aria-live="polite">
+      <div id="toast" class="toast" hidden></div>
+    </div>
+  </div>
+  <aside class="info">
+    <p class="kicker">Digital Concept Design 2026 · INHA University</p>
+    <h1>心旅 <span>MindPath</span></h1>
+    <p class="lead">A walking companion for quiet moods.<br>情绪漫步陪伴 App 概念原型</p>
+    <p class="how">点击画面里的按钮即可操作。<br>Tap the buttons on the screen.</p>
+    <label class="show"><input type="checkbox" id="showHot"> 显示可点击区域 · Show tap areas</label>
+    <nav aria-label="Screens">
+      <ol id="list"></ol>
+    </nav>
+    <p class="note">课程作业概念原型，并非正式应用。录音、收藏等均为演示，不会保存任何资料。</p>
+  </aside>
+</main>
+<script src="screens.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
