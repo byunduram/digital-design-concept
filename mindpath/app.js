@@ -3,10 +3,10 @@ const NS = "http://www.w3.org/2000/svg";
 const $ = (s, r = document) => r.querySelector(s);
 const phone = $("#phone");
 const NAMES = {
-  login: ["登录", "Welcome"], checkin: ["情绪签到", "Mood"], quiz: ["情绪测试", "Quick check-in"], result: ["测试结果", "Emotion result"],
-  routes: ["路线推荐", "Recommend"], corner: ["角落详情", "Corner details"], guide: ["轻柔引导", "Gentle guide"], moss: ["Moss 伴息", "With Moss"],
-  sound: ["声音手账", "Sound journal"], recdone: ["录音完成", "Recording complete"], memory: ["漫步记忆", "Walk memories"], review: ["行后复盘", "After the walk"],
-  profile: ["个人档案", "My profile"], saved: ["心灵收藏", "Saved places"], seaside: ["临海小憩", "Seaside rest"]
+  login: ["시작", "Welcome"], checkin: ["감정 체크", "Mood"], quiz: ["감정 테스트", "Quick check-in"], result: ["테스트 결과", "Emotion result"],
+  routes: ["장소 추천", "Recommend"], corner: ["장소 상세", "Corner details"], guide: ["걷기 안내", "Gentle guide"], moss: ["Moss와 쉬기", "With Moss"],
+  sound: ["소리 기록", "Sound journal"], recdone: ["녹음 완료", "Recording complete"], memory: ["걷기 기억", "Walk memories"], review: ["걷기 회고", "After the walk"],
+  profile: ["내 프로필", "My profile"], saved: ["저장한 장소", "Saved places"], seaside: ["바닷가 쉼터", "Seaside rest"]
 };
 
 // 화면 넣기
