@@ -127,3 +127,4 @@ select.chip{appearance:none;background:transparent;padding-right:24px;min-height
 .seq>*{animation:up .5s both}.seq>:nth-child(2){animation-delay:.6s}.seq>:nth-child(3){animation-delay:1.2s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 img[src="img/dali.jpg"]{object-position:50% 38%}
+img[src="img/xiamen.jpg"]{object-position:50% 14%}
