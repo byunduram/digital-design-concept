@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="11.5412" height="2.7348" viewBox="0 0 11.5412 2.7348" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="rolled-lip">
+<path id="Vector" d="M0.0946 1.161C0.0946 0.3354 1.6082 0.0946 5.7706 0.0946C9.933 0.0946 11.4466 0.3354 11.4466 1.161V1.5394C11.4466 2.3994 9.761 2.6402 5.7706 2.6402C1.7802 2.6402 0.0946 2.3994 0.0946 1.5394V1.161Z" fill="url(#paint0_linear_0_20)" stroke-width="0.1892" stroke="#E5C1BA" stroke-opacity="0.54"/>
+<path id="Vector_2" d="M5.77069 1.41214C8.3925 1.41214 10.5179 1.1842 10.5179 0.903022C10.5179 0.621843 8.3925 0.393902 5.77069 0.393902C3.14889 0.393902 1.02349 0.621843 1.02349 0.903022C1.02349 1.1842 3.14889 1.41214 5.77069 1.41214Z" fill="#E4BDB7" fill-opacity="0.43" stroke-width="0.2064" stroke="#FFF8F2" stroke-opacity="0.82"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_20" x1="5.7706" y1="0.0946" x2="5.7706" y2="2.6402" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF5ED" stop-opacity="0.84"/>
+<stop offset="0.55" stop-color="#FAE7DF" stop-opacity="0.81"/>
+<stop offset="1" stop-color="#E9C5C0" stop-opacity="0.68"/>
+</linearGradient>
+</defs>
+</svg>

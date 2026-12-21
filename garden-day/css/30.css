@@ -1,0 +1,18 @@
+/* 30 흔들기 움직임: 운세 화면(덮개)이 흔들린 뒤 사라지고 아래의 결과가 드러남 */
+@property --shake-x{syntax:'<length>';initial-value:0px;inherits:false}
+@property --shake-r{syntax:'<angle>';initial-value:0rad;inherits:false}
+@property --shake-s{syntax:'<number>';initial-value:1;inherits:false}
+
+.intro{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;background:var(--paper);cursor:pointer;overflow:hidden;animation:intro-out 2s linear both;animation-delay:var(--at,0s)}
+@keyframes intro-out{0%{opacity:1;transform:translateY(0)}35%{opacity:1;animation-timing-function:ease-out}48%{opacity:0;transform:translateY(0);animation-timing-function:step-end}49%,100%{opacity:0;transform:translateY(894px)}}
+
+.intro .tube-photo img{transform-origin:49% 79%;transform:translateX(var(--shake-x)) rotate(var(--shake-r)) scale(var(--shake-s));animation:shake-r 2s linear both,shake-x 2s linear both,shake-s 2s linear both;animation-delay:var(--at,0s)}
+@keyframes shake-r{0%{--shake-r:0rad;animation-timing-function:ease-in-out}8.5%{--shake-r:-0.047124rad;animation-timing-function:ease-in-out}14.5%{--shake-r:.062832rad;animation-timing-function:ease-in-out}20.5%{--shake-r:-0.05236rad;animation-timing-function:ease-in-out}26%{--shake-r:.036652rad;animation-timing-function:ease-in-out}31.5%{--shake-r:-0.015708rad;animation-timing-function:ease-in-out}36%,100%{--shake-r:0rad}}
+@keyframes shake-x{0%{--shake-x:0px;animation-timing-function:ease-in-out}8.5%{--shake-x:-4px;animation-timing-function:ease-in-out}14.5%{--shake-x:6px;animation-timing-function:ease-in-out}20.5%{--shake-x:-5px;animation-timing-function:ease-in-out}26%{--shake-x:3px;animation-timing-function:ease-in-out}31.5%{--shake-x:-1px;animation-timing-function:ease-in-out}36%,100%{--shake-x:0px}}
+@keyframes shake-s{0%{--shake-s:1;animation-timing-function:ease-in-out}6.5%{--shake-s:1.115}32.5%{--shake-s:1.115;animation-timing-function:ease-in-out}41.5%,100%{--shake-s:1.08}}
+
+/* ?hold=1 이면 멈춘 채로 보여 줌 */
+.is-hold .intro,.is-hold .intro .tube-photo img{animation-play-state:paused}
+
+/* 움직임 줄이기 설정 */
+@media (prefers-reduced-motion:reduce){.intro,.intro .tube-photo img{animation:none}}

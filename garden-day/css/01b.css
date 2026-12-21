@@ -1,0 +1,59 @@
+/* 01B 안내 2 · 붓꽃 */
+.app[data-screen^="01"]{background:#fff9ee}
+/* 머리말: 뒤로 · 로고 · 오른쪽 */
+.topbar{height:76px;padding:0 24px;background:none;backdrop-filter:none}
+.topbar .side{width:60px;height:42px;display:flex;align-items:center}
+.topbar .side.right{justify-content:flex-end}
+.topbar .logo{font-family:var(--serif);font-size:16px;line-height:22px;letter-spacing:1.4px;color:#466655;white-space:nowrap}
+.topbar .skip{font-size:13px;line-height:19px;font-weight:500;color:#4b6b58}
+.topbar .step{font-size:11px;line-height:16px;font-weight:700;letter-spacing:.75px;color:#4b6b58;white-space:nowrap}
+
+/* 꽃 그림 틀 */
+.stage{flex:none;height:454px;padding-top:4px;display:flex;justify-content:center}
+.plate{position:relative;width:354px;height:430px;border-radius:27px;overflow:hidden;background:var(--plate)}
+.plate > *{position:absolute}
+.plate img{max-width:none}
+.art{inset:0}
+.art > *{position:absolute}
+.glow{border-radius:32px;background:var(--glow);animation:glow .65s ease-in-out both}
+.ring{border-radius:20px;border:1px solid var(--ring);opacity:var(--ring-o);animation:ring .96s cubic-bezier(.18,.65,.3,1) .44s both}
+.inner-frame{left:13px;top:13px;width:328px;height:404px;border-radius:18px;border:1px solid var(--frame)}
+.speck{animation:speck .55s cubic-bezier(.18,.65,.3,1) var(--d) both}
+.shadow{left:118px;top:357px}
+.stem{left:0;top:0;transform-origin:50.282% 82.326%;animation:stem var(--stem-t) cubic-bezier(.18,.65,.3,1) .09s both}
+.leaf-wrap{transform:translate(-50%,-50%) rotate(var(--r))}
+.leaf-wrap img{animation:grow .5s cubic-bezier(.18,.65,.3,1) var(--d) both;--s:scale(.55,.52)}
+.leaf-wrap.l img{transform-origin:88% 60%;--mr:18deg}
+.leaf-wrap.r img{transform-origin:14% 60%;--mr:-19deg}
+.tag{left:50%;top:385px;transform:translateX(-50%);padding:5px 10px;border-radius:20px;background:#fffdf8eb;display:flex;align-items:center;gap:7px;font-size:11px;line-height:16px;color:#4e6455;white-space:nowrap}
+.tag b{font-weight:700;letter-spacing:.75px}
+.tag span{font-weight:500}
+
+@keyframes glow{from{opacity:.3}to{opacity:1}}
+@keyframes ring{from{opacity:0;transform:scale(.86)}36%{opacity:1}to{opacity:var(--ring-o);transform:none}}
+@keyframes speck{from{opacity:0;transform:translate(var(--tx),var(--ty))}60%{opacity:1}to{opacity:1;transform:none}}
+@keyframes stem{from{opacity:0;transform:scale(.85,.15)}30%{opacity:1}to{opacity:1;transform:none}}
+/* 잎·꽃이 뿌리 쪽에서 펴지며 자람 */
+@keyframes grow{from{opacity:0;transform:translateY(var(--ty,0px)) rotate(var(--mr)) var(--s)}55%{opacity:1}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.plate *{animation:none !important}}
+
+/* 설명 */
+.copy{flex:none;height:158px;padding-top:8px;display:flex;flex-direction:column;align-items:center;gap:7px}
+.progress{display:flex;align-items:center;gap:6px;font-size:11px;line-height:16px;font-weight:700;letter-spacing:.7px;color:#4b6b58;white-space:pre}
+.progress i{width:8px;height:5px;border-radius:3px;background:#d8dcd0}
+.progress i.on{width:22px;background:#50765f}
+.copy h1{font-size:29px;line-height:39px;font-weight:700;color:#293c33;white-space:nowrap}
+.copy p{font-size:14px;line-height:22px;color:#657168;text-align:center;white-space:nowrap}
+
+/* 아래 버튼 */
+.options{flex:none;height:186px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.btn{width:354px;border-radius:26px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;line-height:21px;font-weight:500;white-space:nowrap}
+.btn-primary{height:50px;background:#46705a;color:#fff}
+.btn-ghost{height:45px;background:#fffdf8;border:1px solid #e6e6da;color:#426b57}
+
+.plate{--plate:#eee8f2;--glow:#f7eff6;--ring:#cbb8d594;--ring-o:.57;--frame:#c8b2db75;--stem-t:.48s}
+.glow{left:56px;top:60px;width:242px;height:242px}
+.ring{left:37px;top:41px;width:280px;height:280px}
+.iris > img{position:absolute;transform-origin:50% 77%;--mr:11deg;--s:scale(.57,.48);animation:grow .47s cubic-bezier(.18,.65,.3,1) var(--d) both}
+.iris > img.petals{--mr:-11deg}
+.options{padding-top:28px}

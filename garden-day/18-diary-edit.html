@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今日花园 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/18.css">
+</head>
+<body>
+<div class="app" data-screen="18-diary-edit">
+  <div class="detail">
+    <div class="top-stack">
+      <header class="detail-bar">
+        <a class="icon-btn js-back" href="17-record-shortcuts.html" aria-label="返回"><img src="assets/894bc8ea04fe0fcf.svg" alt="" width="22" height="22"></a>
+        <h1>日记编辑</h1>
+        <button class="icon-btn js-mark" type="button" aria-label="收藏" aria-pressed="false"><img src="assets/ad76682e7e39a2a8.svg" alt="" width="22" height="22"></button>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow">4月24日 · 星期四</p>
+        <h2>今天，什么值得被记住？</h2>
+        <p class="lead">写下此刻，或添加照片、天气和地点。</p>
+      </section>
+
+      <div class="chips meta-chips">
+        <span class="chip" style="background:#f4ead6">☀️ 晴朗 22°C</span>
+        <span class="chip" style="background:#e8f0e4;color:#46705a">📍 上海 · 静安</span>
+        <span class="chip is-on">🍃 平静</span>
+      </div>
+
+      <!-- 일기 종이: 제목과 본문을 바로 고쳐 쓸 수 있음 -->
+      <section class="paper">
+        <input class="paper-title" type="text" value="在阳台看书的温柔午后" placeholder="给今天起个标题" aria-label="日记标题" maxlength="30">
+        <i class="divider"></i>
+        <div class="paper-body" contenteditable="true" role="textbox" aria-multiline="true" aria-label="日记正文" data-max="500">
+          <p>午后四点的阳光穿过百叶窗落在书桌上，给窗台的小苍兰换了清水，发现最顶端那朵花苞又饱满了些。泡了一杯热乌龙茶，什么都不赶，只听窗外风吹树叶的声音。</p>
+          <p>晚风吹过阳台的时候突然想到，比起追赶清单上的每一项，把当下这件小事认真做好就已经很足够。</p>
+        </div>
+        <div class="paper-status">
+          <span>🔒 仅自己可见</span>
+          <span class="count"><b id="count">78</b> / 500 字</span>
+        </div>
+      </section>
+
+      <section class="media">
+        <h3>今日照片与标签</h3>
+        <div class="photo-row">
+          <span class="photo"></span>
+          <label class="add-photo js-photo"><input type="file" accept="image/*"><b>+</b><span>添加照片</span></label>
+        </div>
+        <div class="chips tag-chips">
+          <button class="chip js-toggle" type="button" aria-pressed="true">#日常碎片</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false">#植物生长</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false">#慢生活</button>
+          <button class="chip chip-add" type="button">+ 自定义</button>
+        </div>
+      </section>
+
+      <div class="toolbar">
+        <button class="chip" type="button">📷 相册</button>
+        <button class="chip" type="button">🎙️ 语音备忘</button>
+        <button class="chip" type="button">📍 定位</button>
+        <button class="chip" type="button">🌤️ 天气</button>
+      </div>
+    </div>
+
+    <div class="bottom-stack">
+      <a class="save" href="08-my-garden.html">保存这次记录 (+12 成长值)</a>
+      <div class="home-indicator"><i></i></div>
+    </div>
+  </div>
+</div>
+<script src="js/18.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>自然声音 · 今日花园</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/26.css">
+</head>
+<body>
+<div class="app" data-screen="26-nature-audio">
+
+  <header class="player-bar">
+    <a class="back" href="24-wellness-space.html" data-back aria-label="返回">‹</a>
+    <h1>自然声音</h1>
+    <span class="timer-tag" id="timerTag">定时 30m</span>
+  </header>
+
+  <div class="body">
+    <div class="top-stack">
+
+      <section class="cover">
+        <div class="disc" id="disc"><img src="assets/a5ea164c2237b0a3.svg" alt="" width="44" height="44"></div>
+        <h2>雨落窗台</h2>
+        <p>轻雨滴答 · 搭配微风与暖炉白噪音</p>
+        <div class="progress">
+          <div class="progress-bar"><i id="progFill"></i></div>
+          <div class="times"><span id="timeNow">12:30</span><span>24:00</span></div>
+        </div>
+      </section>
+
+      <section class="mixer">
+        <h3>多轨环境音混音台</h3>
+          <div class="track">
+            <div class="track-top"><span>🌧️ 细雨落叶</span><b>75%</b></div>
+            <button type="button" class="track-bar" aria-label="细雨落叶 音量"><i style="width:75%;background:#46705a"></i></button>
+          </div>
+          <div class="track">
+            <div class="track-top"><span>🍃 清晨微风</span><b>40%</b></div>
+            <button type="button" class="track-bar" aria-label="清晨微风 音量"><i style="width:40%;background:#648b73"></i></button>
+          </div>
+          <div class="track">
+            <div class="track-top"><span>🔥 室内壁炉</span><b>20%</b></div>
+            <button type="button" class="track-bar" aria-label="室内壁炉 音量"><i style="width:20%;background:#f39aa8"></i></button>
+          </div>
+      </section>
+
+      <a class="pairing" href="25-breathing.html"><span>✨ 推荐疗愈组合：雨落窗台 + 3分钟呼吸</span><b>去呼吸 ›</b></a>
+    </div>
+
+    <div class="bottom-stack">
+      <div class="sleep" role="radiogroup" aria-label="定时">
+        <button type="button" class="pill" role="radio" aria-checked="false" data-min="15">15m</button>
+        <button type="button" class="pill" role="radio" aria-checked="true" data-min="30">30m 定时</button>
+        <button type="button" class="pill" role="radio" aria-checked="false" data-min="60">60m</button>
+        <button type="button" class="pill" id="loopBtn" aria-pressed="false">循环播放</button>
+      </div>
+      <div class="player">
+        <button type="button" class="pill pill-ink" id="prevBtn">⏮ 上一首</button>
+        <button type="button" class="play" id="playBtn" aria-pressed="true" aria-label="暂停">
+          <img class="ico-pause" src="assets/34961f937abbd911.svg" alt="" width="20" height="20">
+          <i class="ico-play"></i>
+        </button>
+        <button type="button" class="pill pill-warm" id="favBtn" aria-pressed="false">★ 收藏混音</button>
+      </div>
+      <div class="home-ind"><i></i></div>
+    </div>
+  </div>
+</div>
+<script src="js/26.js"></script>
+</body>
+</html>

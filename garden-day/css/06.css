@@ -1,0 +1,32 @@
+/* 06 个人设置 · 머리말과 바닥 띠는 05 와 같은 모양 */
+.n-app{background:#fff9ee}
+.n-top{flex:none;padding:12px 16px 10px;display:flex;align-items:center;justify-content:space-between;background:#fff9eef2}
+.n-top h1{font-size:15px;line-height:22px;font-weight:700;white-space:nowrap}
+.n-back{width:36px;height:36px;border-radius:99px;background:#fff;border:1px solid #ebe7de;display:grid;place-items:center;font-size:18px;line-height:26px;font-weight:500}
+.n-action{padding:6px 10px;border-radius:99px;background:#fff;border:1px solid #ebe7de;font-size:12px;line-height:15px;font-weight:500;color:#657168;white-space:nowrap}
+.n-body{padding:10px 16px;display:flex;flex-direction:column;justify-content:space-between}
+.n-stack{flex:none;display:flex;flex-direction:column;gap:12px}
+.n-bottom{flex:none;padding-top:8px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.home-ind{width:100%;padding:10px 0 4px;display:flex;justify-content:center}
+.home-ind i{width:134px;height:5px;border-radius:99px;background:#293c3338}
+
+.s-profile{padding:14px;border-radius:18px;background:#e8f0e4;border:1px solid #ebe7de;display:flex;align-items:center;justify-content:space-between}
+.s-who{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.s-who div{display:flex;flex-direction:column;gap:2px}
+.s-who strong{font-size:15px;line-height:19px;font-weight:700}
+.s-who p{font-size:13px;line-height:18px;color:#657168}
+.s-edit{padding:6px 12px;border-radius:99px;background:#fff;border:1px solid #ebe7de;font-size:12px;line-height:15px;font-weight:500;color:#46705a;white-space:nowrap}
+
+.s-group{padding:14px;border-radius:18px;background:#fff;border:1px solid #ebe7de;display:flex;flex-direction:column;gap:10px}
+.s-group h2{font-size:13px;line-height:16px;font-weight:700;color:#8b948e;white-space:nowrap}
+.s-group hr{width:100%;height:1px;margin:0;border:0;background:#ebe7de}
+.s-row{min-height:38px;padding:4px 0;display:flex;align-items:center;justify-content:space-between;font-size:14px;line-height:18px;font-weight:500;white-space:nowrap}
+.s-row small{font-size:13px;line-height:16px;font-weight:400;color:#657168;white-space:pre}
+.s-row small.s-big{font-size:14px;line-height:20px}
+
+/* 켜고 끄기: 켠 모양 그림을 뒤집고 회색으로 만들어 끈 모양으로 */
+.s-toggle{flex:none;width:40px;height:22px}
+.s-toggle img{transition:transform .2s,filter .2s}
+.s-toggle[aria-checked="false"] img{transform:scaleX(-1);filter:grayscale(1) opacity(.45)}
+
+.s-logout{width:100%;padding:13px 20px;border-radius:99px;background:#fff;border:1px solid #f39aa8;text-align:center;font-size:14px;line-height:18px;font-weight:700;white-space:nowrap}

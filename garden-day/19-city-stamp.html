@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今日花园 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/19.css">
+</head>
+<body>
+<div class="app" data-screen="19-city-stamp">
+  <div class="detail">
+    <div class="top-stack">
+      <header class="detail-bar">
+        <a class="icon-btn js-back" href="17-record-shortcuts.html" aria-label="返回"><img src="assets/894bc8ea04fe0fcf.svg" alt="" width="22" height="22"></a>
+        <h1>拍照打卡</h1>
+        <button class="icon-btn js-mark" type="button" aria-label="收藏" aria-pressed="false"><img src="assets/ad76682e7e39a2a8.svg" alt="" width="22" height="22"></button>
+      </header>
+
+      <label class="shot js-photo">
+        <input type="file" accept="image/*" aria-label="更换照片">
+        <i class="shade"></i>
+        <span class="shot-tag"><img src="assets/290c340b7791a9fa.svg" alt="" width="17" height="17">生活记录</span>
+      </label>
+
+      <section class="intro">
+        <p class="eyebrow">此刻在这里</p>
+        <h2>收下一枚城市印章</h2>
+        <p class="lead">添加照片、地点和当下的心情。</p>
+      </section>
+
+      <section class="stamp">
+        <div class="seal"><span>SHANGHAI</span><b>05 · 20</b></div>
+        <div class="stamp-text">
+          <strong>城市印章已就绪 · 复兴西路梧桐道</strong>
+          <small>保存打卡即可点亮「春日街巷」系列印章</small>
+        </div>
+      </section>
+
+      <section class="caption">
+        <div class="caption-text" contenteditable="true" role="textbox" aria-multiline="true" aria-label="打卡文字">把午后风里的花香装进口袋，走过这排梧桐树时，心情突然轻盈起来。</div>
+        <div class="chips">
+          <button class="chip js-toggle" type="button" aria-pressed="true">📍 静安/徐汇</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false" style="--c:#fff9ee">🍃 微风 21°C</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false" style="--c:#f4ced5">😊 开心</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="bottom-stack">
+      <a class="save" href="08-my-garden.html">生成城市印章并保存 (+12 成长值)</a>
+      <div class="home-indicator"><i></i></div>
+    </div>
+  </div>
+</div>
+<script src="js/19.js"></script>
+</body>
+</html>

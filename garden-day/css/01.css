@@ -1,0 +1,39 @@
+/* 01 시작 화면 */
+.app[data-screen="01-welcome"]{background:#fff9ee}
+.splash{flex:1;min-height:0;padding:54px 24px 38px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.hero{flex:none;width:100%;height:625px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+ul{margin:0;padding:0;list-style:none}
+
+/* 앱 아이콘 (수국) */
+.app-icon{width:168px;height:168px;border-radius:36px;background:#e8f0e4;border:1px solid #f0ece3;display:grid;place-items:center;overflow:hidden}
+.hydrangea{position:relative;width:136px;height:136px;overflow:hidden}
+.hydrangea img{position:absolute;max-width:none}
+.leaf{animation:leaf-open .5s cubic-bezier(.18,.65,.3,1) both}
+.leaf-l{left:15.99px;top:98.18px;transform-origin:85% 70%;--mr:-12deg;animation-delay:.06s}
+.leaf-r{left:74px;top:97.14px;transform-origin:15% 70%;--mr:12deg;animation-delay:.135s}
+.floret{transform:rotate(var(--r));animation:bloom .46s cubic-bezier(.18,.65,.3,1) var(--d) both}
+/* 꽃잎이 가운데에서 제자리로 퍼지며 피어남 */
+@keyframes bloom{
+  from{opacity:0;transform:translate(var(--tx),var(--ty)) rotate(calc(var(--r) + var(--mr))) scale(.34)}
+  55%{opacity:1}
+  to{opacity:1;transform:rotate(var(--r))}
+}
+@keyframes leaf-open{
+  from{opacity:0;transform:rotate(var(--mr)) scale(.65,.6)}
+  70%{opacity:1}
+  to{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){.leaf,.floret{animation:none}}
+
+.brand-copy{display:flex;flex-direction:column;align-items:center;gap:6px;white-space:nowrap}
+.brand-copy .en{font-family:var(--serif);font-size:13px;line-height:19px;color:#46705a}
+.brand-copy h1{font-size:30px;line-height:44px;font-weight:700;color:#293c33}
+.brand-copy p{font-size:15px;line-height:19px;color:#657168}
+
+.pills{display:flex;gap:8px}
+.pills li{padding:6px 12px;border-radius:99px;background:#fff;border:1px solid #ebe7de;font-size:12px;line-height:15px;font-weight:500;color:#293c33;white-space:nowrap}
+
+.actions{flex:none;width:100%;display:flex;flex-direction:column;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;border-radius:99px;white-space:pre}
+.btn-primary{padding:14px 20px;background:#46705a;color:#fff;font-size:15px;line-height:19px;font-weight:700}
+.btn-ghost{padding:12px 20px;background:#fff;border:1px solid #ebe7de;color:#293c33;font-size:14px;line-height:18px;font-weight:500}

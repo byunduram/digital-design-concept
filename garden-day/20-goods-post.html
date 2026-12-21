@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今日花园 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/20.css">
+</head>
+<body>
+<div class="app" data-screen="20-goods-post">
+  <div class="detail">
+    <div class="top-stack">
+      <header class="detail-bar">
+        <a class="icon-btn js-back" href="17-record-shortcuts.html" aria-label="返回"><img src="assets/894bc8ea04fe0fcf.svg" alt="" width="22" height="22"></a>
+        <h1>好物发布</h1>
+        <button class="icon-btn js-mark" type="button" aria-label="收藏" aria-pressed="false"><img src="assets/ad76682e7e39a2a8.svg" alt="" width="22" height="22"></button>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow">分享好物</p>
+        <h2>记录真实的使用感受</h2>
+        <p class="lead">照片、优缺点和购买渠道，让分享更有参考价值。</p>
+      </section>
+
+      <div class="gallery">
+        <span class="photo"></span>
+        <label class="add-photo js-photo"><input type="file" accept="image/*"><b>+</b><span>添加实拍图</span></label>
+      </div>
+
+      <section class="info">
+        <label class="name"><span>好物名称：</span><input type="text" value="手工苔藓釉陶瓷花器" placeholder="写下好物的名字" maxlength="24"></label>
+        <div class="chips" style="gap:8px">
+          <span class="chip is-on">家居器物</span>
+          <label class="chip price">参考价 ¥<input type="text" inputmode="numeric" value="168" maxlength="6" aria-label="参考价"></label>
+          <button class="chip rating" type="button" aria-label="评分 4.8，点按调整"><span class="stars">★★★★★</span>&nbsp;<span class="score">4.8</span></button>
+        </div>
+      </section>
+
+      <section class="compare">
+        <h3>真实体验对比</h3>
+        <label class="pro-row"><b>优点</b><input type="text" value="釉面温润柔和，插小苍兰和雏菊都很衬桌角光线" placeholder="它最打动你的地方" aria-label="优点"></label>
+        <label class="con-row"><b>注意</b><input type="text" value="手工拉坯每只口径略微不同，下单前可备注偏好" placeholder="需要提醒大家的地方" aria-label="注意"></label>
+        <div class="chips channel" role="radiogroup" aria-label="购买渠道">
+          <button class="chip" type="button" role="radio" aria-checked="true">独立手作工作室</button>
+          <button class="chip" type="button" role="radio" aria-checked="false">线上旗舰店</button>
+          <button class="chip" type="button" role="radio" aria-checked="false">线下买手店</button>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="scene-head"><h3>推荐指数与适用场景</h3><b>100% 愿意回购</b></div>
+        <div class="chips">
+          <button class="chip js-toggle" type="button" aria-pressed="false">桌面花艺</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false">乔迁礼物</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false">阳台绿植角</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="bottom-stack">
+      <a class="save" href="08-my-garden.html">发布好物笔记 (+12 成长值)</a>
+      <div class="home-indicator"><i></i></div>
+    </div>
+  </div>
+</div>
+<script src="js/20.js"></script>
+</body>
+</html>

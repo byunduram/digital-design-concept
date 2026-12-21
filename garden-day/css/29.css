@@ -1,0 +1,35 @@
+/* 29 별자리 운세 · 오늘의 별 */
+.zodiac-page{padding:10px 16px 96px;display:flex;flex-direction:column;gap:10px}
+
+/* 별자리 고르기 */
+.sign-switch{padding:4px;border-radius:12px;background:#e8f0e4;display:flex}
+.sign-chip{flex:1 0 0;min-width:1px;height:33px;border-radius:8px;display:grid;place-items:center;font-size:12px;line-height:15px;font-weight:500;color:#657168;white-space:nowrap}
+.sign-chip[aria-checked="true"]{background:#fffdf8;font-weight:700;color:#46705a}
+
+/* 제비 뽑기 카드 */
+.tube-card{padding:16px;border-radius:22px;background:#e8f0e4;display:flex;flex-direction:column;align-items:center;gap:10px}
+.tube-head{display:flex;flex-direction:column;align-items:center;gap:6px}
+.tube-head h1{font-size:16px;line-height:20px;font-weight:700;white-space:nowrap}
+.pill{padding:5px 11px;border-radius:99px;border:1px solid #ebe7de;background:#fff;font-size:12px;line-height:15px;font-weight:500;white-space:nowrap}
+.pill-sand{background:#f4ead6;color:var(--ink)}
+.pill-link{color:#46705a}
+.shake-stage{align-self:stretch;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px}
+.shake-cue{padding:4px 10px;border-radius:99px;border:1px solid #e8f0e4;background:#fffdf8;display:flex;align-items:center;gap:6px;font-size:12px;line-height:15px;font-weight:500;color:#657168;white-space:nowrap}
+.tube-photo{align-self:stretch;height:198px;border-radius:12px;overflow:hidden}
+.tube-photo img{width:100%;height:100%;object-fit:cover}
+.shake-stage small{font-size:13px;line-height:18px;color:#657168;white-space:nowrap}
+.shake-btn{align-self:stretch;padding:12px 20px;border-radius:99px;background:#46705a;text-align:center;font-size:14px;line-height:18px;font-weight:700;color:#fff;white-space:nowrap}
+
+/* 오늘의 별 요약 */
+.star-top{display:flex;align-items:center;justify-content:space-between}
+.star-top h2{font-size:15px;line-height:21px;font-weight:700;white-space:nowrap}
+.fortune-strip{display:flex;gap:8px}
+.fortune{flex:1 0 0;min-width:1px;padding:9px;border-radius:14px;border:1px solid #ebe7de;background:#fff;display:flex;flex-direction:column;align-items:center;gap:3px}
+.fortune span{font-size:11px;line-height:14px;font-weight:500;color:#657168}
+.fortune b{font-size:14px;line-height:18px;font-weight:700;color:#46705a}
+.fortune i{width:36px;height:4px;border-radius:99px;background:var(--c)}
+.advice{padding:10px;border-radius:12px;border:1px solid #f0ece3;background:#fffdf8;display:flex;align-items:center;gap:10px}
+.advice img{flex:none;width:78px;height:88px;border-radius:12px;object-fit:cover}
+.advice-text{flex:1 0 0;min-width:1px;display:flex;flex-direction:column;gap:6px}
+.advice-text strong{font-size:14px;line-height:20px;font-weight:700;color:#46705a}
+.advice-text p{font-size:13px;line-height:18px;color:#657168;white-space:pre-wrap;word-break:break-word}

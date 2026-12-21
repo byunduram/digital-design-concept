@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="66.8" height="13.0483" viewBox="0 0 66.8 13.0483" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="rolled-lip">
+<path id="&#230;&#149;&#158;&#229;&#143;&#163;&#231;&#142;&#187;&#231;&#146;&#131;&#229;&#137;&#141;&#231;&#188;&#152;" d="M0.4 0.648311C10.96 5.94831 22.84 7.84831 33.4 7.84831C43.96 7.84831 55.84 5.94831 66.4 0.648311V3.84831C57.16 10.6483 44.62 12.6483 33.4 12.6483C22.18 12.6483 9.64 10.6483 0.4 3.84831V0.648311Z" fill="url(#paint0_linear_0_90)" stroke-width="0.8" stroke="#E4BDB7" stroke-opacity="0.67"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_90" x1="33.4" y1="0.648311" x2="33.4" y2="12.6483" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF5ED" stop-opacity="0.84"/>
+<stop offset="0.55" stop-color="#FAE7DF" stop-opacity="0.81"/>
+<stop offset="1" stop-color="#E9C5C0" stop-opacity="0.68"/>
+</linearGradient>
+</defs>
+</svg>

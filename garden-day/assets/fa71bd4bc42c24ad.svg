@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="50.0239" height="55.4684" viewBox="0 0 50.0239 55.4684" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="glass-reflections">
+<path id="Vector" d="M10.386 17.78C11.996 16.59 13.606 17.64 12.766 19.6C11.366 22.75 7.726 26.88 6.116 32.83C4.016 40.25 4.856 48.58 3.806 53.62C3.316 56.14 0.936002 56.14 0.586002 53.27C-0.393998 46.62 -0.253999 37.59 1.846 30.59C3.456 25.48 6.676 20.65 10.386 17.78Z" fill="url(#paint0_linear_0_174)"/>
+<path id="Vector_2" opacity="0.78" d="M43.7059 19.25C45.6659 19.39 49.6559 24.57 50.0059 27.79C50.2159 29.61 48.5359 30.1 47.4159 28.35C46.2259 26.46 44.2659 23.1 43.2159 21.28C42.6559 20.23 42.7959 19.25 43.7059 19.25Z" fill="url(#paint1_linear_0_174)"/>
+<mask id="stroke0_0_174" fill="white">
+<path d="M13.0741 8.54492e-05C21.8877 3.73342 31.4357 4.20009 41.7181 1.40009Z"/>
+</mask>
+<path id="&#229;&#137;&#141;&#231;&#188;&#152;&#229;&#143;&#141;&#229;&#133;&#137;" opacity="0.61" d="M13.0741 8.54492e-05C21.8877 3.73342 31.4357 4.20009 41.7181 1.40009" stroke-width="1.61" stroke="white" stroke-opacity="0.72" mask="url(#stroke0_0_174)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_174" x1="5.19854" y1="17.2774" x2="22.549" y2="46.7988" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFDFB" stop-opacity="0.86"/>
+<stop offset="0.52" stop-color="#FFFAF6" stop-opacity="0.56"/>
+<stop offset="1" stop-color="#FFFAF6" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_174" x1="45.7401" y1="19.25" x2="48.5359" y2="29.047" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFDFB" stop-opacity="0.86"/>
+<stop offset="0.52" stop-color="#FFFAF6" stop-opacity="0.56"/>
+<stop offset="1" stop-color="#FFFAF6" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

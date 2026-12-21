@@ -1,0 +1,26 @@
+/* 제목 글꼴: 숫자·영문만 세리프, 한자는 본문 글꼴 (원본과 같게) */
+.app{--serif:"DM Serif Display","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.heal{padding:10px 16px 112px}
+/* 위 두 칸 전환 */
+.seg{height:41px;padding:4px;border-radius:15px;background:#f0eee7;display:grid;grid-template-columns:1fr 1fr}
+.seg a{border-radius:11px;display:grid;place-items:center;font-size:11px;line-height:14px;color:#858d87;white-space:nowrap}
+.seg .is-active{background:#fff;color:var(--green-deep);font-weight:700;filter:drop-shadow(0 3px 4.5px #394c4014)}
+/* 호흡 안내 카드 */
+.calm{margin-top:18px;padding:26px 20px 22px;border-radius:26px;background:linear-gradient(160.65deg,#dce9e2 8.49%,#eef2dc 91.51%);text-align:center}
+.eyebrow{font-weight:700;font-size:12px;line-height:15px;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.calm h1{height:80px;padding-top:10px;font-family:var(--serif);font-weight:400;font-size:24px;line-height:34.8px;white-space:nowrap}
+.orb-wrap{padding:18px 0;display:flex;justify-content:center}
+.orb{position:relative;width:130px;height:130px;border-radius:38px;background:#ffffff8c;box-shadow:0 0 0 14px #ffffff38,0 0 0 28px #ffffff1f;display:grid;place-items:center}
+.orb i{position:absolute;left:20px;top:20px;width:90px;height:90px;border-radius:26px;border:1px solid #648b7340}
+.calm-cta{position:relative;height:48px;display:flex;justify-content:center}
+.calm-cta a{height:48px;padding:0 21px;border-radius:24px;background:var(--green);color:#fff;font-weight:600;font-size:14px;line-height:18px;display:grid;place-items:center;white-space:nowrap;filter:drop-shadow(0 8px 9px #44675033)}
+/* 자연 소리 목록 */
+.sounds{padding-top:26px}
+.sounds .eyebrow{font-size:11px;line-height:14px}
+.sounds h2{height:32px;padding-top:5px;font-size:18px;line-height:27px;font-weight:600;white-space:nowrap}
+.sound-list{padding-top:14px;display:flex;flex-direction:column;gap:8px}
+.sound{padding:8px;border-radius:17px;background:#fffefa;display:grid;grid-template-columns:54px 1fr 20px;gap:12px;align-items:center}
+.sound-pic{width:54px;height:54px;border-radius:13px;background:url(../assets/2656bcf840d27b5e.jpg) no-repeat;background-size:200% 200%;display:grid;place-items:center}
+.sound-text{display:flex;flex-direction:column;gap:4px;min-width:0}
+.sound-text b{font-size:14px;line-height:18px;white-space:nowrap}
+.sound-text small{font-size:12px;line-height:15px;color:#738078;white-space:nowrap}

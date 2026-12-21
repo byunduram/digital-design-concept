@@ -1,0 +1,75 @@
+/* 09·10 大花圃 (낮/밤 공통). 밤 색은 css/10.css 에서 덮어씀 */
+.bg-page{position:relative;padding:0 16px 42px;background:var(--paper)}
+.bg-top{position:sticky;top:0;z-index:5;height:65px;display:flex;align-items:center;justify-content:space-between;background:#fff9eeed;backdrop-filter:blur(14px)}
+.bg-top strong{font-size:15px;line-height:19px;font-weight:700}
+
+.bg-intro{height:149px;padding:17px 4px 15px}
+.bg-intro-head{display:flex;align-items:center;justify-content:space-between}
+.bg-intro h1{width:250px;padding:7px 0 14px;font-family:"DM Serif Display",var(--sans);font-weight:400;font-size:21px;line-height:31.5px}
+.sky-chip{padding:5px 8px;border-radius:10px;background:#f7ebc7;color:#896f2f;font-size:11px;line-height:14px;white-space:nowrap}
+.bg-count{height:21px;display:flex;align-items:flex-start;justify-content:space-between}
+.planted{display:flex;align-items:center;font-size:8px;line-height:12px;color:#738078;white-space:pre}
+.planted b{font-size:14px;line-height:21px;font-weight:700;color:var(--green-deep)}
+.capacity{font-size:11px;line-height:14px;color:#738078;white-space:nowrap}
+.bg-intro .bar{margin-top:7px;height:5px;border-radius:10px;background:#dce5dc;overflow:hidden}
+.bg-intro .bar i{display:block;height:5px;border-radius:10px;background:var(--green);transition:width .3s}
+
+/* 꽃밭 */
+.bed{--sky:#dff1ec;--lawn:#a8c993;--ground:#78a874;position:relative;height:380px;border-radius:26px;overflow:hidden;background:linear-gradient(var(--sky) 91px,var(--lawn) 91px 228px,var(--ground) 228px);box-shadow:0 12px 26px #46584b1c}
+.bed-art{position:absolute;left:0;top:0;width:370px;height:380px}
+.bed-art>i{position:absolute;display:block}
+.ground{left:-37px;top:250.8px;width:444px;height:190px;border-radius:145.224px;background:var(--ground)}
+.fence{position:absolute;left:0;top:82px;width:370px;height:62px;border-top:5px solid #fffae6e6;border-bottom:5px solid #fffae6e6;display:flex}
+.fence i{position:relative;flex:none;width:9px;height:64px;margin:0 10.9167px}
+.fence i::before{content:"";position:absolute;left:0;top:-11px;width:9px;height:75px;border-radius:5px 5px 2px 2px;background:#fff9e8;box-shadow:0 3px 6px #43524224}
+/* 꽃 한 송이: --s 가 기준 크기 */
+.fl{width:var(--s);height:var(--s)}
+.fl img{position:absolute;left:calc(var(--s)*-.06);top:calc(var(--s)*-.03024);width:calc(var(--s)*1.12);height:calc(var(--s)*1.12);max-width:none}
+.st{width:calc(var(--s)*.05952);height:calc(var(--s)*.83333);background:#557f58}
+.st::after{content:"";position:absolute;left:50%;top:35.7%;width:calc(var(--s)*.3869);height:calc(var(--s)*.2381);border-radius:0 7.139px 0 7.139px;background:#699c68}
+/* 옮겨 심을 빈자리 (심으면 js 가 채움) */
+.slot{height:36px}
+.slot img{position:absolute;left:50%;top:0;width:22px;height:22px;margin-left:-11px;max-width:none;z-index:1}
+.slot.is-new img{animation:plant-pop .45s cubic-bezier(.3,1.5,.5,1)}
+.slot.is-on::before{content:"";position:absolute;left:50%;top:15px;width:1.4px;height:21px;margin-left:-.7px;background:#557f58}
+.slot.is-on::after{content:"";position:absolute;left:50%;top:22px;width:9px;height:5.6px;border-radius:0 7px 0 7px;background:#699c68}
+@keyframes plant-pop{from{transform:translateY(8px) scale(.3);opacity:0}to{transform:none;opacity:1}}
+.bed-mark{position:absolute;left:15px;top:338px;width:35px;height:29px;border-radius:12px;background:#fffdf8de;display:grid;place-items:center}
+.sky-toggle{position:absolute;left:301px;top:20px;width:49px;height:49px;border-radius:24.5px;background:#fffbdbd1;box-shadow:0 6px 18px #5c573426;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:11px;line-height:14px;color:#8d7739}
+
+.legend{height:32.5px;padding:11px 0;display:flex;justify-content:center;gap:15px;font-size:11px;line-height:14px;color:#738078;white-space:nowrap}
+.legend>span{height:10.5px;display:flex;align-items:center;gap:4px}
+.legend em{font-style:normal}
+.legend .dot{width:7px;height:7px;border-radius:3.5px;flex:none}
+.dot-bloom{background:#f39aa8}
+.dot-empty{background:#fff;border:1px dashed #9baa9b}
+.dot-sand{background:#eedfb9}
+
+.panel{background:#fff;border:1px solid #ede8dd;border-radius:21px;padding:17px}
+.panel+.panel{margin-top:12px}
+.eyebrow{font-size:12px;line-height:15px;font-weight:700;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.panel h2{font-size:16px;line-height:24px;font-weight:400;white-space:nowrap}
+.transplant h2{padding-top:5px}
+.memory h2{padding-top:4px}
+
+.seeds{margin:13px -2px 0;height:93px;padding:3px 2px 7px;display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.seeds::-webkit-scrollbar{display:none}
+.seed{flex:none;width:70px;height:83px;padding:8px 4px;border-radius:15px;border:1px solid #ece8df;background:#faf8f2;display:flex;flex-direction:column;align-items:center;transition:background .15s,border-color .15s}
+.seed[aria-checked="true"]{background:#edf4e9;border-color:#86a88c;filter:drop-shadow(0 4px 6px #44634b1a)}
+.seed-art{width:40px;height:40px;display:grid;place-items:center}
+.seed b{padding-top:2px;font-size:11px;line-height:14px;font-weight:700;white-space:nowrap}
+.seed small{padding-top:2px;font-size:11px;line-height:14px;color:#738078;white-space:nowrap}
+
+.plant-strip{margin-top:9px;height:56px;padding:8px 10px;border-radius:14px;background:#f3f6ed;display:flex;align-items:center;justify-content:space-between}
+.plant-flow{display:flex;align-items:center;gap:12px}
+.plant-pick{width:40px;height:40px;display:grid;place-items:center}
+.plant-pot{width:34px;height:34px;border-radius:14px;background:#e3efdf;display:grid;place-items:center}
+.plant-strip p{font-size:11px;line-height:14px;color:var(--green);white-space:nowrap}
+.go-studio{margin-top:13px;height:48px;border-radius:24px;background:#b9c4bb;display:grid;place-items:center;font-size:14px;line-height:18px;font-weight:600;color:#fff}
+
+.memory-list{list-style:none;margin:15px 0 0;padding:0}
+.memory-list li{height:52px;border-top:1px solid #eeeae3;display:grid;grid-template-columns:45px 1fr auto;align-items:center}
+.memory-list p{display:flex;flex-direction:column;gap:3px}
+.memory-list b{font-size:11px;line-height:14px;font-weight:700}
+.memory-list small{font-size:11px;line-height:14px;color:#738078;white-space:nowrap}
+.memory-list em{font-style:normal;font-size:11px;line-height:14px;color:var(--green);white-space:nowrap}

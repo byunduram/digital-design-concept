@@ -1,0 +1,16 @@
+/* 28 위로의 꽃다발 카드 */
+.bin{margin-bottom:0}
+.bouquet-wrap{align-self:stretch;padding:6px 14px 14px}
+.bouquet{padding:14px;border-radius:18px;background:#fffdf8e6;box-shadow:0 9px 22px #4a40511a;display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;align-items:center}
+/* 꽃 그림 (조각을 겹쳐 놓음) */
+.bouquet-art{position:relative;width:86px;height:78px}
+.bouquet-art i{position:absolute;display:block}
+.bouquet-art .stem{width:2px;height:45px;background:#6f9c73}
+.bouquet-art .stem:nth-child(1){left:41px;top:24px;transform:rotate(-8deg)}
+.bouquet-art .stem:nth-child(2){left:28px;top:35px;transform:rotate(13deg)}
+.bouquet-art .stem:nth-child(3){left:54px;top:35px;transform:rotate(-18deg)}
+.bouquet-art .pot{left:21px;top:50px;width:44px;height:28px;background:#d7b180}
+.bouquet-art .flower{width:var(--d);height:var(--d);border-radius:50%;background:radial-gradient(circle calc(var(--d)*.7071),var(--core) 0 20%,var(--petal) 23% 48%,transparent 51%)}
+.bouquet-text{height:52px}
+.bouquet-text strong{display:block;font-size:12px;line-height:15px;font-weight:700;color:#67586f;white-space:nowrap}
+.bouquet-text p{padding-top:5px;font-size:12px;line-height:17px;color:#817789;word-break:break-word}

@@ -1,0 +1,47 @@
+.app{background:#fff9ee}
+h3{margin:0}
+/* 머리말 */
+.player-bar{flex:none;padding:12px 16px 10px;display:flex;align-items:center;justify-content:space-between;background:#fff9eef2}
+.player-bar h1{margin:0;font-size:15px;line-height:22px;font-weight:700;white-space:nowrap}
+.back{width:36px;height:36px;border:1px solid #ebe7de;border-radius:99px;background:#fff;display:grid;place-items:center;font-weight:500;font-size:18px;line-height:26px}
+.timer-tag{padding:6px 10px;border:1px solid #ebe7de;border-radius:99px;background:#fff;font-weight:500;font-size:12px;line-height:15px;color:#657168;white-space:nowrap}
+.body{flex:1;min-height:0;padding:10px 16px;display:flex;flex-direction:column;justify-content:space-between;overflow-y:auto;scrollbar-width:none}
+.body::-webkit-scrollbar{display:none}
+.top-stack{flex:none;display:flex;flex-direction:column;gap:14px}
+/* 표지 */
+.cover{position:relative;height:355px;padding:24px 20px;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(#162a2070,#162a2070),url(../assets/07c848437529fc45.jpg) center/cover no-repeat;color:#fff}
+.disc{flex:none;width:112px;height:112px;border:8px solid #e8f0e47a;border-radius:34px;background:#2c4738c7;background-clip:padding-box;display:grid;place-items:center}
+.is-playing .disc{animation:disc-pulse 3s ease-in-out infinite}
+@keyframes disc-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.cover h2{font-size:20px;line-height:29px;font-weight:700;white-space:nowrap}
+.cover p{font-size:13px;line-height:18px;color:#e8f0e4;white-space:nowrap}
+.progress{width:100%;display:flex;flex-direction:column;gap:5px}
+.progress-bar{height:5px;border-radius:99px;background:#ffffff33;overflow:hidden}
+.progress-bar i{display:block;width:52.08%;height:5px;border-radius:99px;background:#e8f0e4}
+.times{display:flex;justify-content:space-between;font-weight:500;font-size:12px;line-height:15px;color:#e8f0e4}
+/* 소리 섞기 */
+.mixer{height:218px;padding:14px;border:1px solid #ebe7de;border-radius:18px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.mixer h3{font-size:14px;line-height:18px;font-weight:700}
+.track{display:flex;flex-direction:column;gap:5px}
+.track-top{display:flex;align-items:flex-start;justify-content:space-between;white-space:nowrap}
+.track-top span{font-weight:500;font-size:13px;line-height:16px}
+.track-top b{font-size:12px;line-height:15px;color:#46705a}
+.track-bar{display:block;width:100%;height:7px;border-radius:99px;background:#f4ead6;overflow:hidden;cursor:pointer}
+.track-bar i{display:block;height:7px;border-radius:99px;transition:width .15s}
+.pairing{height:59px;padding:12px;border:1px solid #ebe7de;border-radius:16px;background:#f4ead6;display:flex;align-items:flex-start;justify-content:space-between;font-weight:700;font-size:13px;white-space:nowrap}
+.pairing span{line-height:18px}
+.pairing b{line-height:16px;color:#46705a;padding-top:1px}
+/* 아래 조작부 */
+.bottom-stack{flex:none;padding-top:8px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.sleep{width:100%;display:flex;gap:8px}
+.player{width:100%;display:flex;align-items:center;justify-content:center;gap:16px}
+.pill{padding:6px 12px;border:1px solid #ebe7de;border-radius:99px;background:#fff;font-weight:500;font-size:12px;line-height:15px;color:#657168;white-space:nowrap}
+.pill-ink{color:var(--ink)}
+.pill-warm{background:#f4ead6;color:var(--ink)}
+.pill[aria-checked="true"],#loopBtn[aria-pressed="true"]{padding:7px 13px;border:0;background:#46705a;color:#fff;font-weight:700}
+.play{width:56px;height:56px;border-radius:18px;background:#46705a;display:grid;place-items:center}
+.ico-play{display:none;width:0;height:0;margin-left:4px;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.play[aria-pressed="false"] .ico-pause{display:none}
+.play[aria-pressed="false"] .ico-play{display:block}
+.home-ind{width:100%;padding:10px 0 4px;display:flex;justify-content:center}
+.home-ind i{width:134px;height:5px;border-radius:99px;background:#293c3338}

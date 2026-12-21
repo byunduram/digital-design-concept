@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>情绪日历 · 今日花园</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/22.css">
+</head>
+<body>
+<div class="app" data-screen="22-mood-calendar">
+  <div class="page">
+
+    <header class="dbar">
+      <a class="icon-btn" href="21-mood-select.html" aria-label="返回"><img src="assets/894bc8ea04fe0fcf.svg" alt="" width="22" height="22"></a>
+      <h1 class="dbar-title">情绪日历</h1>
+      <a class="icon-btn" href="#" aria-label="菜单"><img src="assets/ed9240e18731c408.svg" alt="" width="22" height="22"></a>
+    </header>
+
+    <section class="hero">
+      <h2>五月的心情，<br>正在慢慢流动。</h2>
+      <p>前15天已完成心情记录，其中平静出现得最多。</p>
+      <ul class="legend">
+        <li><i style="background:#a9d7d1"></i>平静 7天</li>
+        <li><i style="background:#f4d78b"></i>开心 5天</li>
+        <li><i style="background:#c9b9df"></i>其他 3天</li>
+      </ul>
+    </section>
+
+    <div class="gap">
+      <section class="cal">
+        <div class="cal-head">
+          <button type="button" class="cal-nav" aria-label="上个月"><img src="assets/6ac9900d3cd76cb4.svg" alt="" width="17" height="17"></button>
+          <a class="cal-month" href="23-mood-report.html">2025年 5月</a>
+          <button type="button" class="cal-nav" aria-label="下个月"><img src="assets/3953fe0b92976bb3.svg" alt="" width="17" height="17"></button>
+        </div>
+        <div class="week" aria-hidden="true"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+        <div class="days">
+            <span class="day-empty"></span>
+            <span class="day-empty"></span>
+            <span class="day-empty"></span>
+            <span class="day-empty"></span>
+            <button type="button" class="day" data-day="1" data-mood="happy" data-name="开心" aria-pressed="false"><small>1</small><i class="face face-happy"></i></button>
+            <button type="button" class="day" data-day="2" data-mood="calm" data-name="平静" aria-pressed="false"><small>2</small><i class="face face-calm"></i></button>
+            <button type="button" class="day" data-day="3" data-mood="calm" data-name="平静" aria-pressed="false"><small>3</small><i class="face face-calm"></i></button>
+            <button type="button" class="day" data-day="4" data-mood="anxious" data-name="焦虑" aria-pressed="false"><small>4</small><i class="face face-anxious"></i></button>
+            <button type="button" class="day" data-day="5" data-mood="happy" data-name="开心" aria-pressed="false"><small>5</small><i class="face face-happy"></i></button>
+            <button type="button" class="day" data-day="6" data-mood="tender" data-name="敏感" aria-pressed="false"><small>6</small><i class="face face-tender"></i></button>
+            <button type="button" class="day" data-day="7" data-mood="calm" data-name="平静" aria-pressed="false"><small>7</small><i class="face face-calm"></i></button>
+            <button type="button" class="day" data-day="8" data-mood="low" data-name="低落" aria-pressed="false"><small>8</small><i class="face face-low"></i></button>
+            <button type="button" class="day" data-day="9" data-mood="happy" data-name="开心" aria-pressed="false"><small>9</small><i class="face face-happy"></i></button>
+            <button type="button" class="day" data-day="10" data-mood="calm" data-name="平静" aria-pressed="false"><small>10</small><i class="face face-calm"></i></button>
+            <button type="button" class="day" data-day="11" data-mood="anxious" data-name="焦虑" aria-pressed="false"><small>11</small><i class="face face-anxious"></i></button>
+            <button type="button" class="day" data-day="12" data-mood="happy" data-name="开心" aria-pressed="false"><small>12</small><i class="face face-happy"></i></button>
+            <button type="button" class="day" data-day="13" data-mood="tender" data-name="敏感" aria-pressed="false"><small>13</small><i class="face face-tender"></i></button>
+            <button type="button" class="day" data-day="14" data-mood="calm" data-name="平静" aria-pressed="false"><small>14</small><i class="face face-calm"></i></button>
+            <button type="button" class="day" data-day="15" data-mood="happy" data-name="开心" aria-pressed="true"><small>15</small><i class="face face-happy"></i></button>
+            <button type="button" class="day" data-day="16" aria-pressed="false"><small>16</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="17" aria-pressed="false"><small>17</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="18" aria-pressed="false"><small>18</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="19" aria-pressed="false"><small>19</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="20" aria-pressed="false"><small>20</small><i class="none"></i><em>今日</em></button>
+            <button type="button" class="day" data-day="21" aria-pressed="false"><small>21</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="22" aria-pressed="false"><small>22</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="23" aria-pressed="false"><small>23</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="24" aria-pressed="false"><small>24</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="25" aria-pressed="false"><small>25</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="26" aria-pressed="false"><small>26</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="27" aria-pressed="false"><small>27</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="28" aria-pressed="false"><small>28</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="29" aria-pressed="false"><small>29</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="30" aria-pressed="false"><small>30</small><i class="none"></i></button>
+            <button type="button" class="day" data-day="31" aria-pressed="false"><small>31</small><i class="none"></i></button>
+        </div>
+      </section>
+    </div>
+
+    <div class="gap">
+      <section class="picked" aria-live="polite">
+        <div class="picked-info">
+          <i class="face face-happy" id="pickedFace"></i>
+          <div>
+            <small id="pickedDate">5月15日</small>
+            <b id="pickedMood">开心</b>
+          </div>
+        </div>
+        <a class="picked-link" href="23-mood-report.html">查看记录<img src="assets/68461c963a91a7be.svg" alt="" width="14" height="14"></a>
+      </section>
+    </div>
+
+    <div class="home-ind"><i></i></div>
+  </div>
+</div>
+<script src="js/22.js"></script>
+</body>
+</html>

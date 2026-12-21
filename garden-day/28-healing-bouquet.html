@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>治愈花束 · 今日花园</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/27.css">
+<link rel="stylesheet" href="css/28.css">
+</head>
+<body>
+<div class="app" data-screen="28-healing-bouquet">
+
+  <header class="topbar">
+    <a class="icon-btn" href="03-page-map.html" aria-label="打开全部页面"><img src="assets/ed9240e18731c408.svg" alt="" width="22" height="22"></a>
+    <div class="brand">
+      <strong>疗愈</strong>
+      <span>GARDEN DAY</span>
+    </div>
+    <a class="icon-btn" href="05-notifications.html" aria-label="通知"><img src="assets/897b28202b8fde2c.svg" alt="" width="22" height="22"><i class="dot"></i></a>
+  </header>
+
+  <main class="scroll">
+    <div class="healing">
+      <div class="seg">
+        <a class="seg-item" href="24-wellness-space.html">放松空间</a>
+        <span class="seg-item is-active" aria-current="page">情绪垃圾桶</span>
+      </div>
+
+      <section class="bin-card">
+        <h1>把坏情绪写下来，<br>然后丢掉它。</h1>
+
+        <div class="paper-wrap">
+          <div class="paper">
+            <label class="paper-label" for="worry">今天想丢掉的是……</label>
+            <textarea class="paper-input" id="worry" maxlength="120" placeholder="写下让你烦恼、委屈或疲惫的事……"></textarea>
+            <span class="paper-count"><span id="worry-count">0</span>/120</span>
+          </div>
+        </div>
+
+        <div class="bin" aria-hidden="true">
+          <div class="bin-lid">
+            <i class="rim"></i>
+            <img class="handle" src="assets/7f850458dc1ac05c.svg" alt="" width="39" height="17">
+            <img class="slope" src="assets/c8394e5bc59a7020.svg" alt="" width="128" height="13">
+            <img class="shine" src="assets/00a8de06af498c02.svg" alt="" width="107" height="2.6">
+          </div>
+          <div class="bin-body">
+            <img class="shadow" src="assets/b292fb5e658dc834.svg" alt="" width="125" height="12">
+            <img class="shape" src="assets/2ba895e248ec6b98.svg" alt="" width="126" height="87">
+            <img class="inner" src="assets/861b9d4fef23594f.svg" alt="" width="126" height="11">
+            <img class="side" src="assets/141bd843216b8d03.svg" alt="" width="32" height="87">
+            <i class="rib"></i><i class="rib"></i><i class="rib"></i>
+          </div>
+        </div>
+
+        <!-- 위로의 꽃다발 -->
+        <div class="bouquet-wrap">
+          <div class="bouquet">
+            <div class="bouquet-art" aria-hidden="true">
+              <i class="stem"></i><i class="stem"></i><i class="stem"></i>
+              <i class="pot"></i>
+              <i class="flower" style="left:30px;top:3px;--d:26px;--core:#e4aa45;--petal:#f39aa8"></i>
+              <i class="flower" style="left:9px;top:18px;--d:26px;--core:#d9aa48;--petal:#fff0b0"></i>
+              <i class="flower" style="left:51px;top:20px;--d:26px;--core:#d9aa48;--petal:#c9b9df"></i>
+              <i class="flower" style="left:23.25px;top:39.25px;--d:19.5px;--core:#d9aa48;--petal:#a9d7d1"></i>
+              <i class="flower" style="left:49.9px;top:43.9px;--d:18.2px;--core:#e4aa45;--petal:#f39aa8"></i>
+            </div>
+            <div class="bouquet-text">
+              <strong>送你一束重新出发的花</strong>
+              <p>你已经很努力了。那些让你难过的事，不需要今天全部解决。先抱抱此刻的自己，明天会有新的风吹来。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="send-row">
+          <a class="send" id="send" href="#"><img src="assets/bc475ef3aa796076.svg" alt="" width="17" height="17">丢掉这份坏情绪</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <nav class="tabbar" aria-label="主导航">
+    <a class="tab" href="07-home.html"><img src="assets/fdc03801cd80e080.svg" alt="" width="22" height="22">花园</a>
+    <a class="tab" href="11-discover-home.html"><img src="assets/ad05e8c639736585.svg" alt="" width="22" height="22">发现</a>
+    <a class="tab tab-record" href="17-record-shortcuts.html"><span class="fab"><img src="assets/b838d1bded58e4ea.svg" alt="" width="27" height="27"></span>记录</a>
+    <a class="tab is-active" href="24-wellness-space.html" aria-current="page"><img src="assets/dd552da9f0bac1fc.svg" alt="" width="22" height="22">疗愈</a>
+    <a class="tab" href="04-profile.html"><img src="assets/252af7bc04b1b1ed.svg" alt="" width="22" height="22">我的</a>
+  </nav>
+
+</div>
+<script src="js/28.js"></script>
+</body>
+</html>

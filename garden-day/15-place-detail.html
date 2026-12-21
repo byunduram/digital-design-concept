@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>探店笔记 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/discover.css">
+<link rel="stylesheet" href="css/15.css">
+</head>
+<body>
+<div class="app" data-screen="15-place-detail">
+
+  <header class="detail-bar">
+    <a class="back" href="11-discover-home.html" data-back aria-label="返回">‹</a>
+    <h1>探店笔记</h1>
+    <button class="bar-action share-btn" type="button">分享</button>
+  </header>
+
+  <main class="detail-body">
+    <div class="hero-photo"><img src="assets/afce568c4b24e88b.jpg" alt="植物园旁的蛋糕店"></div>
+
+    <div class="author-row">
+      <a class="author-link" href="32-creator-profile.html">
+        <img src="assets/90f85a8c27cc3678.png" alt="" width="34" height="34">
+        <span><b>晚风 · 花园号 018</b><small>5月18日 发布于上海</small></span>
+      </a>
+      <button class="chip chip--green follow-btn" type="button" aria-pressed="true">已关注</button>
+    </div>
+
+    <article class="box post">
+      <h2 class="big">藏在植物园旁的蛋糕店，午后阳光刚好</h2>
+      <div class="chips">
+        <span class="chip chip--sand">📍 徐汇区龙吴路</span>
+        <span class="chip chip--green">☕ 人均 ¥68</span>
+        <span class="chip chip--pink">🍰 开心果塔</span>
+      </div>
+      <p>窗外就是成片绿意，点一份酸甜开心果树莓塔配手冲浅烘美式。靠窗木桌下午两点半光影最温柔，适合带本书坐一整个下午。</p>
+    </article>
+
+    <section class="box comments">
+      <h2>精选评论 (<span class="comment-count">18</span>)</h2>
+      <div class="comment-list">
+        <div class="comment">
+          <div class="comment-head"><b>林间小鹿</b><span>2小时前 · ♥&#xFE0E; 16</span></div>
+          <p>上周刚去过！二楼露台还能看到一排小苍兰盆栽。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><b>云朵茶室</b><span>昨天 · ♥&#xFE0E; 9</span></div>
+          <p>已加入周末探店清单，谢谢分享具体坐窗时间～</p>
+        </div>
+      </div>
+      <form class="comment-form">
+        <input type="text" name="comment" placeholder="写下你的探店想法或提问..." aria-label="写评论" autocomplete="off">
+        <button type="submit">发送</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="action-foot">
+    <div class="action-bar">
+      <button class="chip" type="button" data-kind="like" aria-pressed="true" aria-label="喜欢">♥&#xFE0E; <span>246</span></button>
+      <button class="chip" type="button" data-kind="star" aria-pressed="false" aria-label="收藏">★&#xFE0E; <span>89</span></button>
+      <a class="cta" href="19-city-stamp.html">去同款地点打卡</a>
+    </div>
+    <div class="home-ind"><i></i></div>
+  </footer>
+
+</div>
+<script src="js/15.js"></script>
+</body>
+</html>

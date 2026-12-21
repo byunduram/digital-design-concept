@@ -1,0 +1,21 @@
+/* 15 探店详情 · 笔记与评论 */
+.app{background:#fff9ee}
+.author-row{display:flex;align-items:center;justify-content:space-between}
+.author-link{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.author-link img{border-radius:17px}
+.author-link span{display:flex;flex-direction:column;gap:1px}
+.author-link b{font-size:13px;line-height:16px;font-weight:700}
+.author-link small{font-size:12px;line-height:15px;color:#8b948e}
+.follow-btn[aria-pressed="false"]{background:var(--moss);color:#fff}
+.post p{font-size:14px;line-height:20px}
+.comments{gap:10px;background:#fffdf8}
+.comment-list{display:flex;flex-direction:column;gap:10px}
+.comment{padding:8px 10px;border-radius:12px;background:#fff9ee;display:flex;flex-direction:column;gap:3px}
+.comment-head{display:flex;justify-content:space-between;font-size:12px;line-height:15px;white-space:nowrap}
+.comment-head b{font-weight:700;color:var(--moss)}
+.comment-head span{color:#8b948e}
+.comment p{font-size:13px;line-height:18px;overflow-wrap:anywhere}
+.comment-form{padding:10px 12px;border:1px solid var(--line);border-radius:99px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.comment-form input{flex:1;min-width:0;height:16px;padding:0;border:0;outline:0;background:none;font:inherit;font-size:13px;line-height:16px;color:var(--ink)}
+.comment-form input::placeholder{color:#8b948e;opacity:1}
+.comment-form button{font-size:12px;line-height:15px;font-weight:700;color:var(--moss)}

@@ -1,0 +1,60 @@
+/* 제목 글꼴: 숫자·영문만 세리프, 한자는 본문 글꼴 (원본과 같게) */
+.app{--serif:"DM Serif Display","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+/* 상세 화면 머리말 */
+.page{flex:1;min-height:0;padding:0 16px 10px;display:flex;flex-direction:column;justify-content:space-between;overflow-y:auto;scrollbar-width:none}
+.page::-webkit-scrollbar{display:none}
+.dbar{flex:none;height:65px;display:flex;align-items:center;justify-content:space-between;background:#fff9eeed;backdrop-filter:blur(14px)}
+.dbar-title{margin:0;font-size:14px;line-height:18px;font-weight:600;white-space:nowrap}
+.top-stack{flex:none;display:flex;flex-direction:column;gap:12px}
+.bottom-stack{flex:none;padding-top:8px;display:flex;flex-direction:column;gap:6px}
+.home-ind{flex:none;padding:10px 0 4px;display:flex;justify-content:center}
+.home-ind i{width:134px;height:5px;border-radius:99px;background:#293c3338}
+h3{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.intro{padding:24px 5px 18px}
+.eyebrow{font-weight:700;font-size:12px;line-height:17px;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.intro h2{height:49px;padding-top:9px;font-family:var(--serif);font-weight:400;font-size:29px;line-height:39.15px;white-space:nowrap}
+.lead{padding-top:9px;font-size:14px;line-height:20px;color:#68736c;white-space:nowrap}
+
+.page{padding-bottom:36px}
+/* 위 요약 카드 */
+.hero{flex:none;padding:18px;border-radius:22px;background:linear-gradient(162.7deg,#e8f0e3 6.17%,#f3ebf6 93.83%)}
+.hero h2{height:81px;padding-top:8px;font-family:var(--serif);font-weight:400;font-size:25px;line-height:36.25px;white-space:nowrap}
+.hero p{padding-top:8px;font-size:12px;line-height:17px;color:#738078;white-space:nowrap}
+.legend{height:22.5px;padding-top:12px;display:flex;gap:13px}
+.legend li{display:flex;align-items:center;gap:4px;font-size:11px;line-height:14px;white-space:nowrap}
+.legend i{width:7px;height:7px;border-radius:3.5px}
+.gap{flex:none;padding-top:12px}
+/* 달력 */
+.cal{padding:15px 12px 18px;border:1px solid #eee9df;border-radius:22px;background:#fff}
+.cal-head{height:38px;display:flex;align-items:center;justify-content:space-between}
+.cal-nav{width:34px;height:34px;display:grid;place-items:center}
+.cal-month{font-size:14px;line-height:18px;font-weight:700;white-space:nowrap}
+.week,.days{display:grid;grid-template-columns:repeat(7,1fr)}
+.week{height:26.5px}
+.week span{padding:8px 0;font-size:11px;line-height:14px;color:#999f9b;text-align:center}
+.days{grid-auto-rows:49px}
+.day{position:relative;height:49px;border-radius:13px;display:flex;flex-direction:column;align-items:center;transition:background .15s}
+.day small{padding:3px;font-size:11px;line-height:14px}
+.day .none{margin-top:10px;width:3px;height:3px;border-radius:1.5px;background:#ddd9d1}
+.day em{position:absolute;left:50%;top:40.5px;transform:translateX(-50%);font-style:normal;font-size:11px;line-height:14px;color:#c66274;white-space:nowrap}
+.day[aria-pressed="true"]{background:#edf3e8}
+/* 표정 동그라미 */
+.face{position:relative;flex:none;display:block;width:25px;height:25px;border-radius:12.5px;background:#eee9df}
+.face::before{content:"";position:absolute;left:7px;top:8px;width:3px;height:3px;border-radius:1.5px;background:#42675c;box-shadow:8px 0 0 #42675c}
+.face::after{content:"";position:absolute;left:8px;top:15px;width:9px;height:4px;border-radius:3px;border-bottom:1px solid #42675c}
+.face-happy{background:#f4d78b}
+.face-happy::after{height:5px;border-radius:3.354px}
+.face-calm{background:#a9d7d1}
+.face-low{background:#bad3cf}
+.face-tender{background:#f2c5ce}
+.face-anxious{background:#d8cbe7}
+.face-anxious::after{border-bottom:0;border-top:1px solid #655c73}
+.face-none::before,.face-none::after{display:none}
+/* 고른 날 */
+.picked{padding:13px 14px;border:1px solid #eee9df;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:space-between}
+.picked-info{display:flex;align-items:center;gap:10px}
+.picked-info div{display:flex;flex-direction:column;gap:3px}
+.picked-info small{font-size:11px;line-height:14px;color:#738078;white-space:nowrap}
+.picked-info b{font-size:12px;line-height:15px;white-space:nowrap}
+.picked-link{display:flex;align-items:center;gap:3px;font-size:11px;line-height:14px;color:var(--green);white-space:nowrap}

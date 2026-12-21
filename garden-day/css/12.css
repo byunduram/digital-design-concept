@@ -1,0 +1,14 @@
+/* 12 发现 · AI灵感浮层 */
+.banner--wide{padding-bottom:13px}
+.banner--wide span{font-size:12px;line-height:17px}
+
+/* 더 많은 채널 띄움창 */
+.pop{position:absolute;right:16px;top:146px;z-index:5;width:245px;padding:7px 12px;border:1px solid #ece7dd;border-radius:17px;background:#fffdf8fa;backdrop-filter:blur(15px);box-shadow:0 14px 35px #30423629;transform-origin:100% 0;animation:pop-in .18s ease-out}
+.pop[hidden]{display:none}
+@keyframes pop-in{from{opacity:0;transform:scale(.96) translateY(-4px)}}
+.pop-head{height:34px;border-bottom:1px solid #eeeae2;display:flex;align-items:center;justify-content:space-between}
+.pop-head h2{font-size:12px;line-height:15px;font-weight:700;white-space:nowrap}
+.pop-close{width:30px;height:30px;display:grid;place-items:center}
+.pop-grid{padding:12px 0 6px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:55px;gap:10px}
+.pop-grid a{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11px;line-height:14px;color:#59665e;white-space:nowrap}
+.pop-grid span{width:38px;height:38px;border-radius:13px;background:var(--c);display:grid;place-items:center}

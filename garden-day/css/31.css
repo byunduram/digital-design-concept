@@ -1,0 +1,40 @@
+/* 31 별자리 자세히 · 황소자리 */
+.detail{padding:0 16px 10px;display:flex;flex-direction:column;gap:12px}
+.detail-bar{height:65px;flex:none;background:#fff9eeed;backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:space-between}
+.detail-bar h2{font-size:14px;line-height:18px;font-weight:600;white-space:nowrap}
+
+.detail-intro{padding:24px 5px 18px}
+.detail-intro em{display:block;font-style:normal;font-size:12px;line-height:15px;font-weight:700;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.detail-intro h1{height:49px;padding-top:9px;font-family:"DM Serif Display",var(--sans);font-weight:400;font-size:29px;line-height:39.15px;white-space:nowrap}
+.detail-intro p{padding-top:9px;font-size:14px;line-height:20px;color:#68736c;white-space:nowrap}
+
+.box{padding:14px;border-radius:18px;border:1px solid #ebe7de;display:flex;flex-direction:column;gap:10px}
+.box h2{font-size:14px;line-height:18px;font-weight:700;white-space:nowrap}
+.summary{gap:8px;background:#e8f0e4}
+.summary-row{display:flex;align-items:center;gap:10px}
+.sign-badge{padding:6px 10px;border-radius:99px;background:#fff;font-size:12px;line-height:17px;font-weight:700;color:#46705a;white-space:nowrap}
+.score-chip{padding:6px 12px;border-radius:99px;background:#46705a;font-size:12px;line-height:15px;font-weight:700;color:#fff;white-space:nowrap}
+.summary p{font-size:14px;line-height:20px;word-break:break-word}
+
+.energy{background:#fff}
+.metric{display:flex;flex-direction:column;gap:4px}
+.metric-head{display:flex;align-items:flex-start;justify-content:space-between;white-space:nowrap}
+.metric-head span{font-size:13px;line-height:16px;font-weight:500;color:#657168}
+.metric-head b{font-size:12px;line-height:15px;font-weight:700;color:#46705a}
+.track{height:7px;border-radius:99px;background:#f4ead6;overflow:hidden}
+.track i{display:block;height:7px;border-radius:99px;background:var(--c)}
+
+.guide{background:#fffdf8}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.guide-cell{min-width:0;padding:10px 12px;border-radius:12px;background:var(--c);display:flex;flex-direction:column;gap:3px}
+.guide-cell span{font-size:11px;line-height:14px;font-weight:500;color:#657168;white-space:nowrap}
+.guide-cell b{font-size:14px;line-height:20px;font-weight:700;word-break:break-word}
+
+.quote{padding:12px;border-radius:14px;border:1px solid #ebe7de;background:#f4ead6;font-size:13px;line-height:18px;font-weight:500}
+.quote span{display:block;max-width:330px}
+
+.detail-bottom{margin-top:-4px;display:flex;flex-direction:column;gap:6px}
+.collect{padding:14px 20px;border-radius:99px;background:#46705a;text-align:center;font-size:15px;line-height:19px;font-weight:700;color:#fff;white-space:nowrap;transition:background .2s}
+.collect[aria-pressed="true"]{background:var(--green)}
+.detail-bottom .home-indicator{padding:10px 0 4px;display:flex;justify-content:center}
+.detail-bottom .home-indicator i{display:block;width:134px;height:5px;border-radius:99px;background:#293c3338}

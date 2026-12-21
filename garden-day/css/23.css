@@ -1,0 +1,47 @@
+/* 제목 글꼴: 숫자·영문만 세리프, 한자는 본문 글꼴 (원본과 같게) */
+.app{--serif:"DM Serif Display","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+/* 상세 화면 머리말 */
+.page{flex:1;min-height:0;padding:0 16px 10px;display:flex;flex-direction:column;justify-content:space-between;overflow-y:auto;scrollbar-width:none}
+.page::-webkit-scrollbar{display:none}
+.dbar{flex:none;height:65px;display:flex;align-items:center;justify-content:space-between;background:#fff9eeed;backdrop-filter:blur(14px)}
+.dbar-title{margin:0;font-size:14px;line-height:18px;font-weight:600;white-space:nowrap}
+.top-stack{flex:none;display:flex;flex-direction:column;gap:12px}
+.bottom-stack{flex:none;padding-top:8px;display:flex;flex-direction:column;gap:6px}
+.home-ind{flex:none;padding:10px 0 4px;display:flex;justify-content:center}
+.home-ind i{width:134px;height:5px;border-radius:99px;background:#293c3338}
+h3{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.intro{padding:24px 5px 18px}
+.eyebrow{font-weight:700;font-size:12px;line-height:17px;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.intro h2{height:49px;padding-top:9px;font-family:var(--serif);font-weight:400;font-size:29px;line-height:39.15px;white-space:nowrap}
+.lead{padding-top:9px;font-size:14px;line-height:20px;color:#68736c;white-space:nowrap}
+
+.icon-btn[aria-pressed="true"]{background:#e8f0e4}
+/* 숫자 세 칸 */
+.kpi{display:flex;gap:8px}
+.kpi li{flex:1 0 0;min-width:1px;padding:10px 12px;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:2px;white-space:nowrap;overflow:hidden}
+.kpi b{font-size:16px;line-height:23px}
+.kpi span{font-weight:500;font-size:12px;line-height:15px;color:#657168}
+.kpi .s11{font-size:11px;line-height:14px}
+.box{border:1px solid #ebe7de;border-radius:18px;background:#fff;padding:14px;display:flex;flex-direction:column;overflow:hidden}
+/* 기분 구성 그래프 */
+.mix{gap:10px}
+.mix h3{font-size:14px;line-height:18px;font-weight:700}
+.stack{display:flex;gap:3px;overflow:hidden}
+.stack i{flex:none;height:14px;border-radius:6px}
+.mix-list{display:flex;flex-direction:column;gap:10px}
+.mix-list li{display:flex;align-items:center;justify-content:space-between}
+.mix-list span{display:flex;align-items:center;gap:6px;font-weight:500;font-size:13px;line-height:16px;white-space:nowrap}
+.mix-list b{font-size:12px;line-height:15px;color:#46705a}
+.note{gap:8px;background:#e8f0e4}
+.note h3,.peak h3{font-size:13px;line-height:16px;font-weight:700}
+.note h3{color:#46705a}
+.chips{display:flex;gap:6px}
+.chips li,.peak-row em{flex:none;padding:6px 12px;border:1px solid #ebe7de;border-radius:99px;background:#fff;font-style:normal;font-weight:500;font-size:12px;line-height:15px;white-space:nowrap}
+.note p{font-size:13px;line-height:18px}
+.peak{gap:6px;padding:12px;border-radius:16px}
+.peak-row{display:flex;align-items:flex-start;justify-content:space-between}
+.peak-row span{font-weight:500;font-size:13px;line-height:16px;color:#46705a;white-space:nowrap}
+.peak-row em{background:#f4ead6}
+.cta{width:100%;padding:14px 20px;border-radius:99px;background:#46705a;color:#fff;font-weight:700;font-size:15px;line-height:19px;white-space:nowrap}
+.cta.is-done{background:#648b73}

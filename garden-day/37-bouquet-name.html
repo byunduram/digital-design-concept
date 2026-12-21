@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>为作品取名 · 今日花园</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/37.css">
+</head>
+<body>
+<div class="app" data-screen="37-bouquet-name">
+
+  <!-- 어두운 배경 위에 대화상자 하나 -->
+  <div class="dim">
+    <form class="dialog" role="dialog" aria-modal="true" aria-labelledby="name-title" action="36-bouquet-detail.html">
+      <div class="dialog-head">
+        <h1 id="name-title">为花束取个名字</h1>
+        <p>点选一个名称，即可保存到这件作品。</p>
+      </div>
+      <label class="current">
+        <span>当前名称</span>
+        <input class="name-input" type="text" value="未命名花束" maxlength="12" autocomplete="off" enterkeyhint="done" aria-label="当前名称">
+      </label>
+      <div class="name-grid">
+        <button type="button" class="name-opt" data-name="窗边春信"><img src="assets/84fdb61f77d4316b.svg" alt="" width="8" height="8">窗边春信</button>
+        <button type="button" class="name-opt" data-name="一束好心情"><img src="assets/42e1db25bdb1c7ac.svg" alt="" width="8" height="8">一束好心情</button>
+        <button type="button" class="name-opt" data-name="暮色花语"><img src="assets/2e3d06ebcc98134e.svg" alt="" width="8" height="8">暮色花语</button>
+        <button type="button" class="name-opt" data-name="雾里微光"><img src="assets/d55e999250772452.svg" alt="" width="8" height="8">雾里微光</button>
+        <button type="button" class="name-opt" data-name="晴日花间"><img src="assets/d296a4e55c625f76.svg" alt="" width="8" height="8">晴日花间</button>
+        <button type="button" class="name-opt" data-name="花园来信"><img src="assets/a42fe8d66bea6c5d.svg" alt="" width="8" height="8">花园来信</button>
+      </div>
+      <a class="cancel" href="36-bouquet-detail.html">取消</a>
+    </form>
+  </div>
+
+</div>
+<script src="js/37.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* 05 通知中心 */
+.n-app{background:#fff9ee}
+.n-top{flex:none;padding:12px 16px 10px;display:flex;align-items:center;justify-content:space-between;background:#fff9eef2}
+.n-top h1{font-size:15px;line-height:22px;font-weight:700;white-space:nowrap}
+.n-back{width:36px;height:36px;border-radius:99px;background:#fff;border:1px solid #ebe7de;display:grid;place-items:center;font-size:18px;line-height:26px;font-weight:500}
+.n-action{padding:6px 10px;border-radius:99px;background:#fff;border:1px solid #ebe7de;font-size:12px;line-height:15px;font-weight:500;color:#657168;white-space:nowrap}
+
+.n-body{padding:10px 16px;display:flex;flex-direction:column;justify-content:space-between}
+.n-stack{flex:none;display:flex;flex-direction:column;gap:12px}
+.n-chips{display:flex;gap:8px}
+.n-chips button{padding:6px 12px;border-radius:99px;background:#fff;border:1px solid #ebe7de;font-size:12px;line-height:15px;font-weight:500;color:#657168;white-space:nowrap}
+.n-chips button[aria-selected="true"]{background:#46705a;border-color:#46705a;color:#fff;font-weight:700}
+
+.n-card{width:100%;padding:22px 14px;border-radius:18px;background:#fff;border:1px solid #ebe7de;display:flex;align-items:flex-start;gap:12px;text-align:left;transition:border-color .2s}
+.n-card.is-unread{border-color:var(--green)}
+.n-card[hidden]{display:none}
+.n-icon{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:16px;line-height:23px}
+.n-main{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:4px}
+.n-head{display:flex;align-items:center;justify-content:space-between}
+.n-head strong{font-size:14px;line-height:18px;font-weight:700;white-space:nowrap}
+.n-time{display:flex;align-items:center;gap:5px;font-size:12px;line-height:15px;color:#8b948e;white-space:nowrap}
+.n-card:not(.is-unread) .n-dot{display:none}
+.n-text{font-size:13px;line-height:18px;color:#657168}
+
+.n-bottom{flex:none;padding-top:8px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.n-foot{width:100%;padding:12px;border-radius:14px;background:#e8f0e4;border:1px solid #ebe7de;font-size:13px;line-height:16px;font-weight:700;color:#46705a}
+.home-ind{width:100%;padding:10px 0 4px;display:flex;justify-content:center}
+.home-ind i{width:134px;height:5px;border-radius:99px;background:#293c3338}

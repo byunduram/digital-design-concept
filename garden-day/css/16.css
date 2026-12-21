@@ -1,0 +1,13 @@
+/* 16 好物详情 · 器物测评 */
+.app{background:#fff9ee}
+.price-row{display:flex;align-items:center;justify-content:space-between}
+.price{font-family:var(--serif);font-weight:400;font-size:22px;line-height:32px;color:var(--moss)}
+.eval{background:#fffdf8}
+.point{padding:9px 12px;border-radius:12px;display:flex;align-items:flex-start;gap:8px}
+.point b{flex:none;font-size:12px;line-height:15px;font-weight:700;white-space:nowrap}
+.point p{flex:1;min-width:0;font-size:13px;line-height:18px}
+.pro{background:#e8f0e4}
+.pro b{color:var(--moss)}
+.con{background:#f4ced5}
+.pairing p{font-size:13px;line-height:18px;color:#657168}
+.list-btn[aria-pressed="true"]{background:#e8f0e4;color:var(--moss)}

@@ -1,0 +1,44 @@
+/* 27·27a·28 「情绪垃圾桶」 공통 모양 */
+.healing{padding:10px 16px 124px}
+
+/* 위쪽 두 칸 전환 */
+.seg{height:41px;padding:4px;border-radius:15px;background:#f0eee7;display:grid;grid-template-columns:1fr 1fr}
+.seg-item{border-radius:11px;display:grid;place-items:center;font-size:11px;line-height:14px;color:#858d87;white-space:nowrap}
+.seg-item.is-active{background:#fff;font-weight:700;color:var(--green-deep);filter:drop-shadow(0 3px 4.5px #394c4014)}
+
+/* 큰 카드 */
+.bin-card{position:relative;margin-top:6px;min-height:625px;padding:20px 6px 10px;border-radius:25px;background:linear-gradient(#eee9f5,#f8f2e8 70%);display:flex;flex-direction:column;align-items:center}
+.bin-card h1{height:81px;padding-top:8px;font-family:"DM Serif Display",var(--sans);font-weight:400;font-size:25px;line-height:36.25px;text-align:center;white-space:nowrap}
+
+/* 쪽지 */
+.paper-wrap{margin-top:24px;width:285px;height:180px;transform:rotate(-1deg)}
+.paper{position:relative;width:285px;height:180px;background:#fffdf6;box-shadow:0 10px 12px #42384d1f}
+.paper::before{content:"";position:absolute;left:0;top:36px;width:100%;height:1px;background:#eee9db;box-shadow:0 28px 0 #eee9db,0 56px 0 #eee9db,0 84px 0 #eee9db}
+.paper-label{position:absolute;left:18px;top:25px;font-size:11px;line-height:14px;color:#978f84;white-space:nowrap}
+.paper-input{position:absolute;left:18px;top:51px;width:249px;height:110px;margin:0;padding:0;border:0;outline:0;resize:none;overflow:hidden;background:none;font:400 13px/18px var(--sans);color:var(--ink);word-break:break-word;white-space:pre-wrap}
+.paper-input::placeholder{color:#293c3380}
+.paper-input.is-empty{color:#293c3380}
+.paper-count{position:absolute;right:2px;top:161px;font-size:11px;line-height:14px;color:#aaa298;white-space:nowrap}
+
+/* 쓰레기통 그림 (조각을 겹쳐 놓음) */
+.bin{position:relative;margin:10px 0;width:148px;height:133px;flex:none}
+.bin img,.bin i{position:absolute;display:block}
+.bin-lid{position:absolute;left:0;top:0;width:148px;height:32px}
+.bin-lid .rim{left:0;top:23px;width:148px;height:12px;border-radius:6px;background:#738c7d}
+.bin-lid .handle{left:54.5px;top:1px}
+.bin-lid .slope{left:10px;top:13px}
+.bin-lid .shine{left:20.5px;top:24.3px}
+.bin-body{position:absolute;left:0;top:32px;width:148px;height:101px}
+.bin-body .shadow{left:11.5px;top:88px}
+.bin-body .shape{left:11px;top:4px}
+.bin-body .inner{left:11px;top:4px}
+.bin-body .side{left:105px;top:4px}
+.bin-body .rib{top:29px;width:4px;height:39px;border-radius:2px;background:#e5eee3ab}
+.bin-body .rib:nth-of-type(1){left:49px}
+.bin-body .rib:nth-of-type(2){left:72px;top:27px;height:43px}
+.bin-body .rib:nth-of-type(3){left:95px}
+
+/* 버리기 버튼 */
+.send-row{height:48px;flex:none}
+.send{height:48px;padding:0 24px;border-radius:24px;background:#aeb7b1;display:flex;align-items:center;justify-content:center;gap:7px;font-size:14px;line-height:18px;font-weight:600;color:#fff;white-space:nowrap;transition:background .2s}
+.send.is-ready{background:var(--green)}

@@ -1,0 +1,46 @@
+/* 04 我的 · 개인 홈 */
+.p-page{padding-bottom:128px}
+
+/* 배경 사진(살짝 흐리게) */
+.p-hero{position:relative;height:210px;overflow:hidden}
+.p-hero::before{content:"";position:absolute;inset:-12px;background:url(../assets/738b825f3076e799.png) center/cover no-repeat;filter:blur(3.5px)}
+.p-hero-btn{position:absolute;top:14px;height:34px;border-radius:17px;background:#2b3e3240;backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;line-height:14px;white-space:nowrap}
+.p-change{right:46px;padding:0 11px;gap:5px}
+.p-menu{right:14px;width:34px}
+.p-id{position:absolute;left:18px;top:117px;display:flex;align-items:center;gap:12px;color:#fff}
+.p-avatar{flex:none;width:76px;height:76px;border-radius:38px;border:3px solid #fff;box-shadow:0 8px 20px #2b3e3233;background:url(../assets/2656bcf840d27b5e.jpg) 100% 0/200% 200% no-repeat}
+.p-id h1{font-family:"DM Serif Display",var(--sans);font-weight:400;font-size:25px;line-height:37.5px;white-space:nowrap}
+.p-id p{padding-top:5px;font-size:11px;line-height:14px;white-space:nowrap}
+
+.p-bio{padding:13px 17px 8px;display:flex;align-items:center;justify-content:space-between}
+.p-bio p{font-size:12px;line-height:15px;color:#657168;white-space:nowrap}
+.p-garden{height:30px;padding:0 10px;border-radius:15px;background:#e8f0e4;display:flex;align-items:center;gap:4px;font-size:11px;line-height:14px;color:var(--green);white-space:nowrap}
+
+.p-stats{padding:9px 17px 14px;display:grid;grid-template-columns:2fr 2fr 3fr;grid-auto-rows:37.5px}
+.p-stats button{display:flex;flex-direction:column;align-items:center;gap:3px;white-space:nowrap}
+.p-stats button+button{border-left:1px solid #ece8df}
+.p-stats b{font-size:15px;line-height:22.5px;font-weight:700}
+.p-stats span{font-size:11px;line-height:14px;color:#738078}
+
+/* 분류 탭 */
+.p-tabs{height:61px;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #eeeae3;border-bottom:1px solid #eeeae3}
+.p-tabs button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;line-height:14px;color:#8b948e;white-space:nowrap}
+.p-tabs button[aria-selected="true"]{color:var(--green-deep)}
+.p-tabs button[aria-selected="true"]::after{content:"";position:absolute;left:50%;bottom:-1px;width:22px;height:2px;margin-left:-11px;background:var(--green)}
+
+.p-title{height:44px;padding:16px 17px 10px}
+
+/* 폭포형 카드 */
+.p-fall{padding:0 12px;display:flex;align-items:flex-start;gap:10px}
+.p-col{flex:1 0 0;min-width:0;display:flex;flex-direction:column;gap:10px}
+.p-card{display:flex;flex-direction:column;background:#fff;border:1px solid #ebe7de;border-radius:16px;overflow:hidden}
+.p-cover-img{position:relative;display:block;overflow:hidden}
+.p-cover-img img{width:100%;height:100%;object-fit:cover}
+.p-cover-img em{position:absolute;left:8px;top:8px;padding:3px 8px;border-radius:99px;background:#fff9eeeb;font-style:normal;font-weight:700;font-size:11px;line-height:14px;color:#46705a}
+.p-card-body{padding:9px 10px 10px;display:flex;flex-direction:column;gap:6px}
+.p-card-body strong{font-size:14px;line-height:20px;font-weight:700}
+.p-card-foot{display:flex;align-items:center;justify-content:space-between;font-size:11px;line-height:14px;color:#657168;white-space:nowrap}
+.p-author{display:flex;align-items:center;gap:5px}
+.p-author i{width:16px;height:16px;border-radius:99px;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:10px;line-height:12px;color:#46705a}
+.p-likes{display:flex;align-items:center;gap:3px;font-weight:500}
+.p-likes i{font-style:normal;font-weight:400;color:#f39aa8}

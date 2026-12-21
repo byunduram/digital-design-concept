@@ -1,0 +1,61 @@
+/* 기록 상세 화면 공통 틀: 위쪽 묶음 + 아래 저장 단추 */
+.detail{height:100%;padding:0 16px 10px;display:flex;flex-direction:column;gap:6px}
+.top-stack{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.bottom-stack{flex:none;padding-top:8px;display:flex;flex-direction:column;gap:6px}
+.detail-bar{flex:none;height:65px;display:flex;align-items:center;justify-content:space-between;background:#fff9eeed;backdrop-filter:blur(14px)}
+.detail-bar h1{font-size:14px;line-height:18px;font-weight:600;white-space:nowrap}
+.icon-btn[aria-pressed="true"]{background:#e8f0e4}
+.intro{flex:none;padding:12px 5px 10px}
+.intro .eyebrow{font-weight:700;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.intro h2{margin:0;height:49px;padding-top:9px;font-family:"DM Serif Display",var(--sans);font-weight:400;font-size:29px;line-height:39.15px;white-space:nowrap}
+.intro .lead{padding-top:9px;font-size:14px;color:#68736c;white-space:nowrap}
+.chips{display:flex;align-items:flex-start;flex-wrap:nowrap;overflow:hidden}
+.chip{flex:none;display:inline-flex;align-items:center;padding:6px 12px;border-radius:99px;border:1px solid #ebe7de;font-size:12px;line-height:15px;font-weight:500;white-space:nowrap;transition:background .15s,color .15s}
+.chip.is-on,.chip[aria-pressed="true"],.chip[aria-checked="true"]{border:0;background:#46705a;color:#fff;font-weight:700}
+.save{display:flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:99px;background:#46705a;color:#fff;font-size:15px;line-height:19px;font-weight:700;white-space:nowrap}
+.save:active{background:#3d624f}
+.home-indicator{padding:10px 0 4px;display:flex;justify-content:center}
+.home-indicator i{width:134px;height:5px;border-radius:99px;background:#293c3338}
+[contenteditable]{outline:none}
+input,textarea{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;outline:none;min-width:0}
+
+.add-photo{position:relative;flex:1;min-width:0;align-self:stretch;border:1px dashed var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;background-size:cover;background-position:center;white-space:nowrap}
+.add-photo input{position:absolute;width:1px;height:1px;opacity:0}
+.add-photo b{color:#46705a}
+.add-photo span{font-weight:500;color:#657168}
+.add-photo.has-photo{border-style:solid}
+.add-photo.has-photo b,.add-photo.has-photo span{display:none}
+.add-photo:focus-within{outline:2px solid #46705a55;outline-offset:2px}
+
+/* 18 일기 쓰기 */
+h3{margin:0}
+.intro .eyebrow{font-size:12px;line-height:15px}
+.intro .lead{line-height:20px}
+.meta-chips{flex:none;gap:8px}
+
+.paper{flex:none;padding:16px;border-radius:18px;border:1px solid #ebe7de;background:#fff;display:flex;flex-direction:column;gap:10px}
+.paper-title{width:100%;height:22px;font-size:15px;line-height:22px;font-weight:700}
+.divider{display:block;height:1px;background:#ebe7de}
+.paper-body{display:flex;flex-direction:column;gap:10px;max-height:150px;overflow-y:auto;scrollbar-width:none;font-size:14px;line-height:20px;word-break:break-word}
+.paper-body::-webkit-scrollbar{display:none}
+.paper-body p,.paper-body div{margin:0;min-height:20px}
+.paper-status{display:flex;justify-content:space-between;font-size:13px;line-height:16px;color:#8b948e;white-space:nowrap}
+.count{font-weight:500}
+.count b{font-weight:inherit}
+.count.is-over{color:#c0566a}
+
+.media{flex:1;min-height:0;padding:12px;border-radius:16px;border:1px solid #ebe7de;background:var(--paper);display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.media h3{font-size:13px;line-height:16px;font-weight:700}
+.photo-row{flex:1;min-height:0;display:flex;gap:10px}
+.photo{flex:1;min-width:0;border-radius:12px;background:url(../assets/43e62bd8a0553de0.jpg) center/cover no-repeat}
+.add-photo{border-radius:12px;background-color:#fff9ee}
+.add-photo b{font-size:18px;line-height:26px}
+.add-photo span{font-size:11px;line-height:14px}
+.tag-chips{flex:none;gap:6px}
+.tag-chips .chip{background:#e8f0e4;color:#46705a}
+.tag-chips .chip[aria-pressed="true"]{background:#46705a;color:#fff}
+.tag-chips .chip-add{background:#fff;color:#657168}
+.tag-input{width:64px;font-size:12px;line-height:15px}
+
+.toolbar{flex:none;padding:10px;border-radius:14px;border:1px solid #ebe7de;background:#fff;display:flex;justify-content:space-between;overflow:hidden}
+.toolbar .chip{background:#fff9ee}

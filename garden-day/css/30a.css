@@ -1,0 +1,40 @@
+/* 30a 뽑기 결과 · 행운의 별자리 제비 (머리말 줄이 화면 맨 아래에 놓인 디자인) */
+.app[data-screen^="30"]{background:#fff9ee}
+.result-body{flex:1 0 0;min-height:1px;padding:8px 16px 10px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.result-top{flex:1 0 0;min-height:1px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+
+.stick-banner{flex:none;padding:10px 14px;border-radius:16px;border:1px solid #46705a;background:#e8f0e4;display:flex;align-items:center;justify-content:space-between}
+.stick-banner p{font-size:13px;line-height:16px;font-weight:500;color:#46705a;white-space:nowrap}
+.stick-banner strong{display:block;margin-top:2px;font-size:15px;line-height:21px;font-weight:700;white-space:nowrap}
+.luck-chip{flex:none;padding:5px 11px;border-radius:99px;background:#46705a;font-size:12px;line-height:15px;font-weight:700;color:#fff;white-space:nowrap}
+
+.oracle{flex:1 0 0;min-height:1px;padding:22px 20px;border-radius:22px;background:#46705a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;overflow:hidden;text-align:center}
+.oracle h1{align-self:stretch;font-size:15px;line-height:18px;font-weight:700;color:#fff9ee}
+.oracle img{flex:none;width:174px;height:222px;border-radius:16px;border:2px solid #e6c97a;object-fit:cover}
+.oracle p{align-self:stretch;font-size:13px;line-height:18px;color:#e8f0e4;word-break:break-word}
+
+.lucky-list{flex:none;margin:0;padding:8px 14px;border-radius:18px;border:1px solid #f0ece3;background:#fffdf8}
+.lucky-list div{padding:8px 0;display:flex;align-items:center;justify-content:space-between;white-space:nowrap}
+.lucky-list dt{font-size:11px;line-height:14px;color:#657168}
+.lucky-list dd{margin:0;font-size:13px;line-height:16px;font-weight:700;color:#46705a}
+.lucky-list div:nth-child(2) dd{font-size:12px;line-height:15px}
+
+.lucky-action{flex:none;padding:12px 14px;border-radius:16px;background:#f4ead6;display:flex;flex-direction:column;gap:6px}
+.lucky-action-head{display:flex;align-items:center;justify-content:space-between}
+.lucky-action h2{font-size:13px;line-height:16px;font-weight:700;white-space:nowrap}
+.reward{padding:3px 9px;border-radius:99px;background:#e8f0e4;font-size:11px;line-height:14px;font-weight:700;color:#46705a;white-space:nowrap}
+.lucky-action ul{margin:0;padding:0;list-style:none;font-size:13px;line-height:18px;color:#657168}
+
+.result-bottom{flex:none;padding-top:8px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.cta-row{align-self:stretch;display:flex;align-items:flex-start;gap:10px}
+.cta{padding:13px 16px;border-radius:99px;text-align:center;font-size:14px;line-height:18px;font-weight:700;white-space:nowrap}
+.cta-ghost{flex:none;border:1px solid #ebe7de;background:#fff;color:var(--ink)}
+.cta-main{flex:1 0 0;min-width:1px;background:#46705a;color:#fff}
+.home-indicator{padding:6px 0 4px}
+.home-indicator i{display:block;width:134px;height:5px;border-radius:99px;background:#293c3338}
+
+.result-bar{flex:none;padding:14px 16px 10px;background:#fff9eef2;display:flex;align-items:center;justify-content:space-between}
+.back-btn{width:36px;height:36px;border-radius:99px;border:1px solid #ebe7de;background:#fff;display:grid;place-items:center}
+.result-bar h2{font-size:15px;line-height:21px;font-weight:700;white-space:nowrap}
+.save-chip{padding:5px 11px;border-radius:99px;border:1px solid #ebe7de;background:#fff;font-size:12px;line-height:15px;font-weight:500;color:#657168;white-space:nowrap}
+.save-chip[aria-pressed="true"]{background:#e8f0e4;color:#46705a}

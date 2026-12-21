@@ -1,0 +1,90 @@
+/* 「发现」 탭 계열(11~16) 공통 모양 */
+:root{ --moss:#46705a; --line:#ebe7de; --serif-cn:"DM Serif Display",var(--sans); }
+h3{margin:0}
+
+/* ── 목록 화면(11·12·13) ── */
+.discover{position:relative;padding:12px 16px 124px}
+
+/* 검색 */
+.search{height:42px;padding:0 5px 0 13px;border-radius:14px;background:#f4f2eb;display:flex;align-items:center;gap:9px}
+.search input{flex:1;min-width:0;height:32px;padding:0;border:0;outline:0;background:none;font:inherit;font-size:12px;line-height:15px;color:var(--ink);-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:#97a099;opacity:1}
+.search input::-webkit-search-cancel-button{display:none}
+.ai-btn{flex:none;width:44px;height:32px;border-radius:11px;background:var(--green);display:flex;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:11px;line-height:14px;letter-spacing:.4px;color:#fff}
+
+/* 关注 / 发现 / 同城 */
+.scope{margin-top:2px;height:45px;border-bottom:1px solid #eeebe4;display:flex;justify-content:center;align-items:flex-end;gap:42px}
+.scope a{position:relative;height:42px;display:flex;align-items:center;gap:3px;font-size:14px;line-height:18px;color:#8b928d;white-space:nowrap}
+.scope a.is-active{font-weight:700;color:var(--ink)}
+.scope a.is-active::after{content:"";position:absolute;left:9.8px;top:41px;width:29.4px;height:2px;border-radius:2px;background:var(--green)}
+.scope small{padding:2px 4px;border-radius:5px;background:#e5eee2;font-size:11px;line-height:14px;font-weight:700;color:var(--green)}
+
+/* 채널 탭 */
+.channels{display:grid;grid-template-columns:minmax(0,1fr) 52px;align-items:center;border-bottom:1px solid #ebe9e1}
+.channel-list{height:48px;display:flex;align-items:center;gap:23px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.channel-list::-webkit-scrollbar{display:none}
+.channel-list a{position:relative;flex:none;height:48px;display:flex;align-items:center;font-size:14px;line-height:18px;color:#818982;white-space:nowrap}
+.channel-list a.is-active{font-weight:700;color:var(--ink)}
+.channel-list a.is-active::after{content:"";position:absolute;left:50%;bottom:-1px;width:13px;height:2px;margin-left:-6.5px;border-radius:2px;background:var(--green)}
+.more-btn{height:34px;border-left:1px solid #e6e3dc;background:var(--paper);display:flex;align-items:center;justify-content:center;gap:2px}
+.turn{transform:rotate(90deg)}
+
+/* 큰 배너 */
+.banner{position:relative;margin-top:14px;height:116px;padding:0 18px 16px;border-radius:19px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:#8fa596 0 0/200% 200% no-repeat}
+.banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#1f3d2bb8,#1f3d2b0d)}
+.banner strong,.banner span{position:relative;z-index:2;white-space:nowrap}
+.banner strong{font-family:var(--serif-cn);font-weight:400;font-size:20px;line-height:30px}
+.banner span{margin-top:3px;font-size:11px;line-height:14px}
+
+/* 구역 머리 */
+.sec-head{height:53px;padding:14px 3px 10px;display:flex;align-items:center;justify-content:space-between}
+.filter{height:29px;padding:0 9px;border:1px solid #dce5dc;border-radius:14px;background:#f0f5ed;display:flex;align-items:center;gap:4px;font-size:11px;line-height:14px;font-weight:600;color:var(--green-deep);white-space:nowrap}
+
+/* 두 줄 폭포 카드 */
+.waterfall{display:flex;align-items:flex-start;gap:10px}
+.wf-col{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.note{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.note-cover{position:relative;display:block;overflow:hidden}
+.note-cover img{width:100%;height:100%;object-fit:cover}
+.note-tag{position:absolute;font-style:normal;left:8px;top:8px;padding:3px 8px;border-radius:99px;background:#fff9eeeb;font-size:11px;line-height:14px;font-weight:700;color:var(--moss);white-space:nowrap}
+.note-body{padding:9px 10px 10px;display:flex;flex-direction:column;gap:6px}
+.note-body b{font-size:14px;line-height:20px;font-weight:700}
+.note-foot{display:flex;align-items:center;justify-content:space-between;font-size:11px;line-height:14px;color:#657168;white-space:nowrap}
+.note-author{display:flex;align-items:center;gap:5px}
+.note-author i{width:16px;height:16px;border-radius:8px;background:var(--c);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:10px;line-height:12px;color:var(--moss)}
+.note-likes{display:flex;align-items:center;gap:3px;font-weight:500}
+.note-likes i{font-style:normal;font-weight:400;color:#f39aa8}
+
+/* ── 상세 화면(14·15·16) ── */
+.chip{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:#fff;font-size:12px;line-height:15px;font-weight:500;color:var(--ink);white-space:nowrap}
+.chip--green{background:#e8f0e4;color:var(--moss)}
+.chip--sand{background:#f4ead6}
+.chip--pink{background:#f4ced5}
+.chip--cream{background:#fff9ee;color:#657168}
+button.chip{gap:3px;transition:background .15s}
+button.chip[data-kind="like"][aria-pressed="true"]{background:#f4ced5}
+button.chip[data-kind="star"][aria-pressed="true"]{background:#f4ead6}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+
+.box{padding:14px;border:1px solid var(--line);border-radius:18px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.box h2{font-size:14px;line-height:18px;font-weight:700;white-space:nowrap}
+.box h2.big{font-size:16px;line-height:23px}
+
+/* 머리말(15·16) */
+.detail-bar{flex:none;padding:12px 16px 10px;display:flex;align-items:center;justify-content:space-between;background:#fff9eef2}
+.detail-bar h1{font-size:15px;line-height:22px;font-weight:700;white-space:nowrap}
+.back{width:36px;height:36px;border:1px solid var(--line);border-radius:18px;background:#fff;display:grid;place-items:center;font-size:18px;line-height:26px;font-weight:500}
+.bar-action{padding:6px 10px;border:1px solid var(--line);border-radius:99px;background:#fff;font-size:12px;line-height:15px;font-weight:500;color:#657168;white-space:nowrap;transition:background .15s}
+.bar-action[aria-pressed="true"]{background:#e8f0e4;color:var(--moss)}
+.detail-body{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;padding:8px 16px 0;display:flex;flex-direction:column;gap:12px}
+.detail-body::-webkit-scrollbar{display:none}
+.detail-body>*{flex:none}
+.detail-body>.hero-photo{position:relative;flex:1 0 180px;border-radius:20px;overflow:hidden}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* 아래 고정 줄 */
+.action-foot{flex:none;padding:12px 16px 10px}
+.action-bar{display:flex;align-items:flex-start;gap:8px}
+.cta{flex:1;min-width:0;padding:14px 20px;border-radius:99px;background:var(--moss);text-align:center;font-size:15px;line-height:19px;font-weight:700;color:#fff;white-space:nowrap}
+.home-ind{margin-top:6px;padding:10px 0 4px;display:flex;justify-content:center}
+.home-ind i{width:134px;height:5px;border-radius:99px;background:#293c3338}

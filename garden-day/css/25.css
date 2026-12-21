@@ -1,0 +1,38 @@
+/* 제목 글꼴: 숫자·영문만 세리프, 한자는 본문 글꼴 (원본과 같게) */
+.app{--serif:"DM Serif Display","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+/* 상세 화면 머리말 */
+.page{flex:1;min-height:0;padding:0 16px 10px;display:flex;flex-direction:column;justify-content:space-between;overflow-y:auto;scrollbar-width:none}
+.page::-webkit-scrollbar{display:none}
+.dbar{flex:none;height:65px;display:flex;align-items:center;justify-content:space-between;background:#fff9eeed;backdrop-filter:blur(14px)}
+.dbar-title{margin:0;font-size:14px;line-height:18px;font-weight:600;white-space:nowrap}
+.top-stack{flex:none;display:flex;flex-direction:column;gap:12px}
+.bottom-stack{flex:none;padding-top:8px;display:flex;flex-direction:column;gap:6px}
+.home-ind{flex:none;padding:10px 0 4px;display:flex;justify-content:center}
+.home-ind i{width:134px;height:5px;border-radius:99px;background:#293c3338}
+h3{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.intro{padding:24px 5px 18px}
+.eyebrow{font-weight:700;font-size:12px;line-height:17px;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.intro h2{height:49px;padding-top:9px;font-family:var(--serif);font-weight:400;font-size:29px;line-height:39.15px;white-space:nowrap}
+.lead{padding-top:9px;font-size:14px;line-height:20px;color:#68736c;white-space:nowrap}
+
+.icon-btn[aria-pressed="true"]{background:#e8f0e4}
+/* 호흡 원 */
+.stage{padding:65px 0 45px;display:flex;flex-direction:column;align-items:center}
+.orb-btn{display:block;border-radius:52px;-webkit-tap-highlight-color:transparent}
+.orb{width:180px;height:180px;border-radius:52px;background:#dbe9df;box-shadow:0 0 0 18px #e8efe2,0 0 0 36px #f0f1df;display:grid;place-items:center;transform-origin:50% 50%;will-change:transform}
+.phase{height:90px;padding-top:52px;font-family:var(--serif);font-size:25px;line-height:37.5px;text-align:center;white-space:nowrap}
+.clock{height:24px;padding-top:3px;font-size:13px;line-height:16px;color:#738078;text-align:center;white-space:nowrap}
+.intro .eyebrow{font-size:11px;line-height:14px}
+/* 단계 표시 */
+.phases{padding:12px;border:1px solid #ebe7de;border-radius:16px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.phase-chips{display:flex;gap:8px}
+.phase-chips li{padding:6px 12px;border:1px solid #ebe7de;border-radius:99px;background:#e8f0e4;color:#46705a;font-weight:500;font-size:12px;line-height:15px;white-space:nowrap;transition:background .2s,color .2s}
+.phase-chips li.is-on{padding:7px 13px;border:0;background:#46705a;color:#fff;font-weight:700}
+.phase-chips li.is-on::before{content:"● "}
+.pair{display:flex;align-items:center;justify-content:space-between;white-space:nowrap}
+.pair span{font-weight:500;font-size:13px;line-height:18px;color:#657168}
+.pair b{font-size:12px;line-height:15px;color:#46705a}
+.controls{display:flex;align-items:center;justify-content:center;gap:12px}
+.pill{padding:6px 12px;border:1px solid #ebe7de;border-radius:99px;background:#fff;font-weight:500;font-size:12px;line-height:15px;white-space:nowrap}
+.pill-warm{background:#f4ead6}

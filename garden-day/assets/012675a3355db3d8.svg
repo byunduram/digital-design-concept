@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="11.8852" height="3.1132" viewBox="0 0 11.8852 3.1132" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="rolled-mouth">
+<path id="Vector" d="M0.0946 0.9202C0.0946 0.3354 2.3306 0.0946 5.9426 0.0946C9.5546 0.0946 11.7906 0.3354 11.7906 0.9202V1.677C11.7906 2.4338 11.2402 2.709 10.449 2.8122C8.3162 3.0874 3.569 3.0874 1.4362 2.8122C0.645001 2.709 0.0946 2.4338 0.0946 1.677V0.9202Z" fill="url(#paint0_linear_0_76)" stroke-width="0.1892" stroke="#B4D5E7" stroke-opacity="0.52"/>
+<path id="Vector_2" d="M5.94262 1.31574C8.77341 1.31574 11.0682 1.07702 11.0682 0.782543C11.0682 0.488065 8.77341 0.249343 5.94262 0.249343C3.11183 0.249343 0.817018 0.488065 0.817018 0.782543C0.817018 1.07702 3.11183 1.31574 5.94262 1.31574Z" fill="#9EC8DD" fill-opacity="0.45" stroke-width="0.2752" stroke="#F6FCFF" stroke-opacity="0.85"/>
+<path id="Vector_3" d="M0.885801 1.78017C1.6426 2.08977 3.0186 2.12417 4.1538 2.15857" stroke-width="0.3268" stroke-linecap="round" stroke="white" stroke-opacity="0.75"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_76" x1="0.0946" y1="0.0946" x2="0.0946" y2="3.0186" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E9F6FC" stop-opacity="0.86"/>
+<stop offset="0.5" stop-color="#D2E9F5" stop-opacity="0.7"/>
+<stop offset="1" stop-color="#A7CBDF" stop-opacity="0.65"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,140 @@
+/* 08 我的花园 · 식물 키우기 */
+.g-top{flex:none;height:65px;margin:0 16px;display:flex;align-items:center;justify-content:space-between;background:#fff9eeed;backdrop-filter:blur(14px)}
+.g-top h1{font-size:15px;line-height:19px;font-weight:700;white-space:nowrap}
+.g-page{padding:0 16px 128px;display:flex;flex-direction:column}
+
+/* 화분 그림 영역 */
+.g-hero{position:relative;height:330px;border-radius:25px;overflow:hidden;box-shadow:0 15px 34px #41694e29;background:linear-gradient(166.56deg,#d9f0ea 7.735%,#d9f0ea 45.774%,#edf1cf 45.774%,#edf1cf 61.834%,#9ac28d 61.834%)}
+.g-hero::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff73;pointer-events:none}
+.g-scene{position:absolute;left:0;top:0;width:370px;height:330px}
+.g-scene i,.g-scene img,.g-scene div{position:absolute}
+.g-scene .glow{left:259px;top:-40px;width:145px;height:145px;border-radius:50%;background:radial-gradient(circle closest-side,#fff8bedb,#fff8be00 96%)}
+.g-scene .sun{left:22px;top:22px}
+.cloud{background:#ffffffad;border-radius:20px}
+.cloud i{background:#ffffffad;border-radius:50%}
+.cloud.c1{left:80px;top:42px;width:48px;height:16px}
+.cloud.c1 i:first-child{left:8px;top:-9px;width:21px;height:21px}
+.cloud.c1 i:last-child{left:16px;top:-13px;width:27px;height:27px}
+.cloud.c2{left:299.2px;top:78.4px;width:33.6px;height:11.2px}
+.cloud.c2 i:first-child{left:5.6px;top:-6.3px;width:14.7px;height:14.7px}
+.cloud.c2 i:last-child{left:11.2px;top:-9.1px;width:18.9px;height:18.9px}
+.hill{left:-25.89px;top:211px;width:421.78px;height:86px;border-radius:95.228px 95.228px 0 0;background:#82ad7c}
+.hill i{width:9px;height:9px;border-radius:50%}
+.plant{left:230px;top:105px;width:105px;height:170px}
+.p-seed{left:49px;top:123px;width:10px;height:8px;border-radius:4.472px;background:#96663e}
+.p-stem{left:52px;top:46px;width:4px;height:86px;border-radius:5px;background:#5b9365}
+.p-leaf{width:33px;height:19px;background:#76a96f}
+.p-leaf.l1{left:20px;top:82px;rotate:14deg;border-radius:25.04px 0 25.04px 0}
+.p-leaf.l2{left:55px;top:65px;rotate:-13deg;border-radius:0 25.04px 0 25.04px}
+.p-bud{left:38.58px;top:9.92px;rotate:-4deg}
+.p-pot{left:28px;top:131px;width:50px;height:39px;border-radius:5px;background:#dc9d70}
+.p-pot i{left:-4px;top:-5px;width:58px;height:10px;border-radius:7px;background:#c9885e}
+
+.g-head{position:absolute;left:20px;top:24px}
+.g-head h2{font-family:"DM Serif Display",var(--sans);font-weight:400;font-size:21px;line-height:31.5px;white-space:nowrap}
+.g-head p{padding:3px 0 8px;font-size:11px;line-height:14px;color:#6f7c75;white-space:nowrap}
+.g-lv{display:inline-block;margin-top:4px;height:26px;padding:6px 10px;border-radius:12px;background:#ffffffb8;box-shadow:0 4px 10px #3e5b4714;font-size:11px;line-height:14px;color:var(--green-deep);white-space:nowrap}
+.g-grow{position:absolute;left:14px;top:258.5px;width:342px;padding:10px 12px;border-radius:14px;background:#fffdf8eb;backdrop-filter:blur(9px);font-size:11px;line-height:14px}
+.g-grow span{color:#738078}
+.g-grow b{color:var(--green-deep)}
+.g-bar{margin-top:6px;height:5px;border-radius:10px;background:#dce5dc;overflow:hidden}
+.g-bar i{display:block;height:5px;border-radius:10px;background:var(--green);transition:width .6s ease-out .6s}
+
+/* 경험치 말풍선 */
+.g-exp{position:absolute;left:184px;top:139.86px;min-width:74px;height:48px;padding:6px 9px;display:grid;grid-template-columns:18px 38px;grid-template-rows:18px 18px;align-items:center;border-radius:17px 17px 5px 17px;background:#fff2f6f0;box-shadow:0 8px 18px #60435229;font-size:11px;line-height:14px;white-space:nowrap}
+.g-exp img{grid-row:1/span 2}
+.g-exp b{color:#76596b;text-align:center}
+.g-exp small{font-size:11px;color:#9a7b8b;text-align:center}
+.g-exp .tail{position:absolute;left:66px;top:39px;width:13px;height:13px;background:#fff2f6f0}
+.g-exp:disabled{cursor:default}
+.g-fly{position:absolute;left:220.5px;top:134.86px;transform:translateX(-50%);scale:.85;opacity:0;font-size:11px;line-height:14px;color:#76596b;white-space:nowrap;pointer-events:none}
+
+/* 받기 움직임 (2초, 한 번) */
+.is-collect .g-exp{animation:g-pop 2s linear both}
+.is-collect .g-fly{animation:g-fly-o 2s linear both,g-fly-s 2s linear both,g-fly-t 2s linear both}
+.is-collect .g-bar i{animation:g-bar 2s linear both}
+@keyframes g-pop{0%{scale:1;animation-timing-function:ease-out}4%{scale:.92;animation-timing-function:ease-out}11%{scale:1.05;animation-timing-function:ease-out}19%,100%{scale:1}}
+@keyframes g-fly-o{0%,5%{opacity:0;animation-timing-function:ease-out}11.5%,26%{opacity:1}26%{animation-timing-function:ease-out}37%,100%{opacity:0}}
+@keyframes g-fly-s{0%{scale:.85;animation-timing-function:ease-out}12%{scale:1.08;animation-timing-function:ease-in-out}26.5%{scale:1;animation-timing-function:ease-out}37%,100%{scale:.65}}
+@keyframes g-fly-t{0%,6%{translate:0 0}6%{animation-timing-function:ease-out}15%{translate:10px -20px;animation-timing-function:ease-in-out}35%,100%{translate:90px 123px}}
+@keyframes g-bar{0%,31%{scale:1 1;animation-timing-function:ease-out}38%{scale:1.022 1.25;animation-timing-function:ease-out}47%,100%{scale:1 1}}
+@media (prefers-reduced-motion:reduce){.is-collect .g-exp,.is-collect .g-fly,.is-collect .g-bar i{animation:none}}
+
+/* 오늘 상태 3칸 */
+.g-stats{margin-top:11px;display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.g-stat{height:52px;padding:10px 8px;border-radius:15px;background:#fff;border:1px solid #eeeae2;display:flex;align-items:center;gap:7px}
+.g-stat .ic{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center}
+.g-stat .drop{font-size:25px;line-height:30px;color:#5c9f9a}
+.g-stat p{display:flex;flex-direction:column;gap:2px;font-size:11px;line-height:14px;white-space:nowrap}
+.g-stat small{font-size:11px;color:#8e9690}
+.g-stat b{font-weight:700}
+
+/* 큰 화단으로 가기 */
+.g-enter{margin-top:11px;min-height:76px;padding:11px 14px;border-radius:20px;display:grid;grid-template-columns:55px 1fr 22px;gap:11px;align-items:center;background:linear-gradient(163.65deg,#5f8d70 6.1733%,#83ae82 93.827%);filter:drop-shadow(0 9px 11px #41674e33);color:#fff}
+.g-enter b{font-size:15px;line-height:19px;font-weight:700;white-space:nowrap}
+.g-logo{width:50px;height:50px;border-radius:10.714px;background:#e8f0e4;border:.298px solid #f0ece3;display:grid;place-items:center;overflow:hidden}
+.g-hyd{position:relative;width:40.476px;height:40.476px}
+.g-hyd>img{position:absolute}
+.g-hyd span{position:absolute;display:grid;place-items:center}
+.g-hyd span img{max-width:none}
+
+/* 흰 카드 공통 */
+.g-card{margin-top:12px;padding:17px 14px;border-radius:21px;background:#fff;border:1px solid #efeae0}
+.g-card-head{display:flex;align-items:flex-end;justify-content:space-between}
+.g-card-head em{display:block;font-style:normal;font-weight:700;font-size:12px;line-height:15px;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.g-card-head h2{height:28px;padding-top:4px;font-size:16px;line-height:24px;font-weight:400;white-space:nowrap}
+.g-card-head small{font-size:11px;line-height:14px;color:#738078;white-space:nowrap}
+
+/* 성장 단계 */
+.g-card-head:has(+.g-track){margin-top:-5px;margin-bottom:5px}
+.g-track{margin:10px 28px 0;height:3px;background:#e5e8e2}
+.g-track i{display:block;width:93%;height:3px;background:var(--green)}
+.g-steps{position:relative;margin:-19px 0 0;padding:0;list-style:none;height:67px;display:grid;grid-template-columns:repeat(5,1fr)}
+.g-step{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11px;line-height:14px;color:#9ba19d;white-space:nowrap}
+.g-step b{font-weight:400}
+.g-step small{font-size:11px}
+.g-step.is-now{color:var(--green-deep)}
+.g-step.is-now b{font-weight:700}
+.g-dot{flex:none;width:36px;height:36px;border-radius:18px;border:3px solid #fff;background:#e1eddd;box-shadow:0 0 0 1px #92b095;display:grid;place-items:center;overflow:hidden}
+.g-step.is-locked .g-dot{background:#f0f0eb;box-shadow:0 0 0 1px #e5e6e1}
+.g-art{position:relative;width:24px;height:27px}
+.g-art i,.g-art img{position:absolute}
+.g-art .soil{left:2px;top:22px;width:20px;height:5px;border-radius:5px;background:#b99168}
+.g-art .seed{left:6px;top:16px;width:12px;height:8px;rotate:22deg;border-radius:5.389px 4.409px 5.389px 4.409px;background:#96663e}
+.g-art .stem{left:11px;top:7px;width:2px;height:16px;background:#649266}
+.g-art .stem.short{top:9px;height:14px}
+.g-art .leaf-a{left:2px;top:9px;width:10px;height:7px;rotate:12deg;border-radius:8.367px 0 8.367px 0;background:#7ba978}
+.g-art .leaf-b{left:12px;top:4px;width:11px;height:8px;rotate:-8deg;border-radius:0 9.381px 0 9.381px;background:#6f9f70}
+.g-hint{margin-top:14px;padding:10px;border-radius:12px;background:#f3f6ed;display:flex;align-items:flex-start;gap:7px;font-size:12px;line-height:17px;color:#68786e;white-space:nowrap}
+
+/* 꽃 고르기 (옆으로 밀기) */
+.g-flowers{margin-top:15px;height:97px;padding:2px;display:flex;gap:9px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.g-flowers::-webkit-scrollbar{display:none}
+.g-flower{flex:none;width:78px;height:100%;padding:12px 5px 10px;border-radius:16px;background:#faf8f2;border:1px solid transparent;display:flex;flex-direction:column;align-items:center;gap:7px;font-size:11px;line-height:14px;font-weight:700;white-space:nowrap;transition:background .15s,border-color .15s}
+.g-flower img{filter:drop-shadow(0 1.8px 1.8px #45554224)}
+.g-flower[aria-checked="true"]{background:#f0f5eb;border-color:#a9c1aa}
+
+/* 오늘 할 일 */
+.g-tasks{padding-top:15px;display:flex;flex-direction:column}
+.g-task{width:100%;height:54px;display:grid;grid-template-columns:36px 1fr auto 18px;gap:9px;align-items:center;text-align:left;font-size:11px;line-height:14px;white-space:nowrap;transition:opacity .2s}
+.g-task+.g-task{border-top:1px solid #eeeae3}
+.g-task .ic{width:34px;height:34px;border-radius:11px;background:#e9f0e4;display:grid;place-items:center}
+.g-task .tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.g-task .tx b{font-weight:700}
+.g-task small{font-size:11px;color:#738078}
+.g-task .pt{font-weight:700;color:#d17887}
+.g-check{width:17px;height:17px;border-radius:8.5px;border:1px solid #d5d9d4;display:grid;place-items:center;font-style:normal;font-size:11px;line-height:14px;color:#fff}
+.g-task[aria-pressed="true"]{opacity:.65}
+.g-task[aria-pressed="true"] .pt{display:none}
+.g-task[aria-pressed="true"] .g-check{background:var(--green);border-color:var(--green)}
+.g-task[aria-pressed="true"] .g-check::before{content:"✓"}
+.g-task:disabled{cursor:default}
+
+/* 화단에서 온 편지 */
+.g-letter{margin-top:12px;padding:17px;border-radius:20px;background:#eee9f4;display:flex;flex-direction:column}
+.g-letter-head{display:flex;align-items:center;gap:8px;color:#77658b;white-space:nowrap}
+.g-letter-head p{display:flex;flex-direction:column}
+.g-letter-head b{font-size:12px;line-height:15px;font-weight:700}
+.g-letter-head small{padding-top:2px;font-size:11px;line-height:14px}
+.g-letter blockquote{margin:0;padding:13px 0;font-family:"DM Serif Display",var(--sans);font-size:14px;line-height:20px;color:#5f5766}
+.g-letter time{height:24px;padding-top:9px;font-size:11px;line-height:14px;color:#90899a}

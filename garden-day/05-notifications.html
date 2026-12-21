@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今日花园 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/05.css">
+</head>
+<body>
+<div class="app n-app" data-screen="05-notifications">
+
+  <header class="n-top">
+    <a class="n-back" href="07-home.html" data-back aria-label="返回">‹</a>
+    <h1>通知中心</h1>
+    <button class="n-action" type="button" id="readAll">全部已读</button>
+  </header>
+
+  <main class="scroll n-body">
+    <div class="n-stack">
+      <div class="n-chips" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-filter="all">全部消息 (4)</button>
+        <button type="button" role="tab" aria-selected="false" data-filter="grow">花园成长</button>
+        <button type="button" role="tab" aria-selected="false" data-filter="social">互动赞藏</button>
+      </div>
+      <button type="button" class="n-card is-unread" data-cat="grow">
+        <span class="n-icon" style="background:#e8f0e4">🌱</span>
+        <span class="n-main">
+          <span class="n-head"><strong>小苍兰成长提醒</strong><span class="n-time">10分钟前<img class="n-dot" src="assets/3cb98c95377e60f3.svg" alt="未读" width="7" height="7"></span></span>
+          <span class="n-text">再收集 20 EXP 成长值，你的小苍兰就能进入下一开花阶段啦！</span>
+        </span>
+      </button>
+      <button type="button" class="n-card is-unread" data-cat="social">
+        <span class="n-icon" style="background:#f4ced5">♥</span>
+        <span class="n-main">
+          <span class="n-head"><strong>林间小鹿 赞了你的笔记</strong><span class="n-time" style="font-size:11px;line-height:14px">1小时前<img class="n-dot" src="assets/3cb98c95377e60f3.svg" alt="未读" width="7" height="7"></span></span>
+          <span class="n-text">「藏在植物园旁的蛋糕店，午后阳光刚好」收到新点赞与收藏。</span>
+        </span>
+      </button>
+      <button type="button" class="n-card" data-cat="star">
+        <span class="n-icon" style="background:#f4ead6">✨</span>
+        <span class="n-main">
+          <span class="n-head"><strong>今日金牛座星语已送达</strong><span class="n-time">今天 08:30</span></span>
+          <span class="n-text">综合指数 92分 · 幸运植物：小苍兰。点此查看完整运势解析。</span>
+        </span>
+      </button>
+      <button type="button" class="n-card" data-cat="grow">
+        <span class="n-icon" style="background:#d4e3e1">🧘</span>
+        <span class="n-main">
+          <span class="n-head"><strong>昨日正念呼吸已记录</strong><span class="n-time">昨天 22:15</span></span>
+          <span class="n-text">累计完成 3 分钟 4-2-6 呼吸练习，花园已自动获得 +12 成长值。</span>
+        </span>
+      </button>
+      <button type="button" class="n-card" data-cat="grow">
+        <span class="n-icon" style="background:#f4ead6">📷</span>
+        <span class="n-main">
+          <span class="n-head"><strong>城市印章解锁进度 4/10</strong><span class="n-time">前天 17:40</span></span>
+          <span class="n-text">你在复兴西路的点位已收录进「春日街巷」城市手账，继续探索吧！</span>
+        </span>
+      </button>
+      <button type="button" class="n-card" data-cat="grow">
+        <span class="n-icon" style="background:#e8f0e4">🌿</span>
+        <span class="n-main">
+          <span class="n-head"><strong>大花圃每周生长周报</strong><span class="n-time">5月16日</span></span>
+          <span class="n-text">本周累计浇水 5 次、记录情绪 4 次，已解锁「晨露雏菊」图鉴。</span>
+        </span>
+      </button>
+    </div>
+    <div class="n-bottom">
+      <a class="n-foot" href="#">提醒设置 ›</a>
+      <div class="home-ind"><i></i></div>
+    </div>
+  </main>
+
+</div>
+<script src="js/05.js"></script>
+</body>
+</html>

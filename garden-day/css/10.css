@@ -1,0 +1,9 @@
+/* 10 夜间花圃: 09.css 위에 밤 색만 덮어씀 */
+.is-night .sky-chip{background:#ddd9ee;color:#60567a}
+.is-night .bed{--sky:#344c63;--lawn:#54765e;--ground:#3f684e}
+.is-night .stars{left:66.59px;top:38px;width:3px;height:3px;border-radius:1.5px;background:#fff8ca;box-shadow:80px 18px 0 0 #fff8ca,145px -2px 0 0 #fff8ca,210px 22px 0 0 #fff8ca,260px 4px 0 0 #fff8ca;animation:twinkle 3.2s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.45}}
+.is-night .fl,.is-night .slot img{filter:drop-shadow(0 1.2px 1.2px #45554224)}
+.is-night .seed-art img,.is-night .plant-pick img,.is-night .memory-list img{filter:drop-shadow(0 1.4px 1.4px #45554224)}
+.is-night .bed-mark{background:#2c4035cc}
+.is-night .sky-toggle{background:#2f3f52c7;box-shadow:0 0 20px #f7edb238;color:#f5ebba}

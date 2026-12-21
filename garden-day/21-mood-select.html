@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今日花园 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/21.css">
+</head>
+<body>
+<div class="app" data-screen="21-mood-select">
+  <div class="detail">
+    <div class="top-stack">
+      <header class="detail-bar">
+        <a class="icon-btn" href="17-record-shortcuts.html" aria-label="返回"><img src="assets/894bc8ea04fe0fcf.svg" alt="" width="22" height="22"></a>
+        <h1>情绪选择</h1>
+        <button class="icon-btn js-mark" type="button" aria-label="收藏" aria-pressed="false"><img src="assets/ad76682e7e39a2a8.svg" alt="" width="22" height="22"></button>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow">关注此刻</p>
+        <h2>现在的你，感觉怎么样？</h2>
+        <p class="lead">没有标准答案，只需要诚实地感受。</p>
+      </section>
+
+      <div class="moods-wrap">
+        <div class="moods" role="radiogroup" aria-label="此刻感受">
+          <button class="mood" type="button" role="radio" aria-checked="false"><img src="assets/0135c44deacddc44.svg" data-off="assets/0135c44deacddc44.svg" data-on="assets/27bd045200858cda.svg" alt="" width="22" height="22">松弛</button>
+          <button class="mood" type="button" role="radio" aria-checked="true"><img src="assets/27bd045200858cda.svg" data-off="assets/0135c44deacddc44.svg" data-on="assets/27bd045200858cda.svg" alt="" width="22" height="22">平静</button>
+          <button class="mood" type="button" role="radio" aria-checked="false"><img src="assets/0135c44deacddc44.svg" data-off="assets/0135c44deacddc44.svg" data-on="assets/27bd045200858cda.svg" alt="" width="22" height="22">期待</button>
+          <button class="mood" type="button" role="radio" aria-checked="false"><img src="assets/2c17f13117ec58c3.svg" alt="" width="22" height="22">疲惫</button>
+          <button class="mood" type="button" role="radio" aria-checked="false"><img src="assets/2c17f13117ec58c3.svg" alt="" width="22" height="22">焦虑</button>
+          <button class="mood" type="button" role="radio" aria-checked="false"><img src="assets/2c17f13117ec58c3.svg" alt="" width="22" height="22">低落</button>
+        </div>
+      </div>
+
+      <section class="intensity">
+        <div class="intensity-head"><h3>情绪浓度</h3><b id="level">3 / 5 · 舒缓平稳</b></div>
+        <div class="slider">
+          <span>轻柔</span>
+          <input id="range" type="range" min="0" max="100" value="56" aria-label="情绪浓度" style="--p:56">
+          <span>强烈</span>
+        </div>
+      </section>
+
+      <section class="trigger">
+        <h3>此刻是什么影响了你？</h3>
+        <div class="chips">
+          <button class="chip js-toggle" type="button" aria-pressed="true">独处时光</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false">天气很好</button>
+          <button class="chip js-toggle" type="button" aria-pressed="false">植物陪伴</button>
+          <button class="chip js-toggle chip-plain" type="button" aria-pressed="false">工作节奏</button>
+        </div>
+        <textarea class="note" aria-label="随手记" placeholder="写下一两句此刻的感受…">晚饭后去河边散步了二十分钟，风很柔和，思绪慢慢安静下来。</textarea>
+      </section>
+    </div>
+
+    <div class="bottom-stack">
+      <a class="save" href="22-mood-calendar.html">保存此刻心情 (+10 成长值)</a>
+      <div class="home-indicator"><i></i></div>
+    </div>
+  </div>
+</div>
+<script src="js/21.js"></script>
+</body>
+</html>

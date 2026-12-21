@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>今日花园 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/06.css">
+</head>
+<body>
+<div class="app n-app" data-screen="06-settings">
+
+  <header class="n-top">
+    <a class="n-back" href="04-profile.html" data-back aria-label="返回">‹</a>
+    <h1>个人设置</h1>
+    <button class="n-action" type="button" id="save">保存</button>
+  </header>
+
+  <main class="scroll n-body">
+    <div class="n-stack">
+
+      <section class="s-profile">
+        <div class="s-who">
+          <img src="assets/5291adbfedb9be96.png" alt="" width="42" height="42">
+          <div><strong>晚风</strong><p>花园号 018 · 上海 · 金牛座</p></div>
+        </div>
+        <a class="s-edit" href="#">编辑资料</a>
+      </section>
+
+      <section class="s-group">
+        <h2>花园与体验偏好</h2>
+        <a class="s-row" href="#"><span>大花圃昼夜氛围</span><small>跟随日出日落  ›</small></a>
+        <hr>
+        <div class="s-row"><span id="t1">每日晚间记录提醒 (21:00)</span><button class="s-toggle" type="button" role="switch" aria-checked="true" aria-labelledby="t1"><img src="assets/d0d849427cecaede.svg" alt="" width="40" height="22"></button></div>
+        <hr>
+        <div class="s-row"><span id="t2">情绪垃圾桶阅后即焚</span><button class="s-toggle" type="button" role="switch" aria-checked="true" aria-labelledby="t2"><img src="assets/d0d849427cecaede.svg" alt="" width="40" height="22"></button></div>
+      </section>
+
+      <section class="s-group">
+        <h2>隐私、数据与关于</h2>
+        <a class="s-row" href="#"><span>兴趣主题定制</span><small>已选 3 项  ›</small></a>
+        <hr>
+        <a class="s-row" href="#"><span>导出我的日记与花圃备份</span><small>JSON / PDF  ›</small></a>
+        <hr>
+        <a class="s-row" href="#"><span>关于花园日 Garden Day</span><small>v2.4.0  ›</small></a>
+      </section>
+
+      <section class="s-group">
+        <h2>账号与存储管理</h2>
+        <a class="s-row" href="#"><span>绑定手机号与微信同步</span><small class="s-big">已绑定 133****1607  ›</small></a>
+        <hr>
+        <a class="s-row" href="#"><span>清理本地图片与音频缓存</span><small>18.4 MB  ›</small></a>
+      </section>
+
+    </div>
+    <div class="n-bottom">
+      <a class="s-logout" href="01-welcome.html">退出当前账号</a>
+      <div class="home-ind"><i></i></div>
+    </div>
+  </main>
+
+</div>
+<script src="js/06.js"></script>
+</body>
+</html>

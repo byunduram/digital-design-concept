@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>定制花园 · Garden Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/02.css">
+</head>
+<body>
+<div class="app" data-screen="02-interests">
+
+  <header class="topbar">
+    <a class="back" href="01b-onboarding-mood.html" data-back aria-label="返回"><img src="assets/652fae430ba1bcbc.svg" alt="" width="18" height="18"></a>
+    <strong class="title">定制花园</strong>
+    <a class="skip" href="07-home.html">跳过</a>
+  </header>
+
+  <main class="body">
+    <div class="steps">
+      <span class="step-bars"><i class="on"></i><i></i></span>
+      <span class="count" id="count">已选 3 / 8 项</span>
+    </div>
+    <div class="heading">
+      <h1>你希望在花园日收获什么？</h1>
+      <p>挑选喜欢的日常片段，为你搭配专属首页与每日灵感。</p>
+    </div>
+    <div class="topics">
+      <button class="topic" type="button" aria-pressed="true">
+        <span class="topic-top"><span class="badge" style="--c:#e8f0e4"><img src="assets/d238ee7392408120.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>植物养成</b><small>浇水、收获与花圃图鉴</small></span>
+      </button>
+      <button class="topic" type="button" aria-pressed="true">
+        <span class="topic-top"><span class="badge" style="--c:#e8f0e4"><img src="assets/5cde4b2f9c8a7293.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>每日日记</b><small>记录心情与生活碎片</small></span>
+      </button>
+      <button class="topic" type="button" aria-pressed="true">
+        <span class="topic-top"><span class="badge" style="--c:#e8f0e4"><img src="assets/281b5048d1ef52ec.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>正念呼吸</b><small>3 分钟放松与自然声景</small></span>
+      </button>
+      <button class="topic" type="button" aria-pressed="false">
+        <span class="topic-top"><span class="badge" style="--c:#f4ead6"><img src="assets/111ba15cbe982370.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>城市探店</b><small>街角咖啡与小众空间</small></span>
+      </button>
+      <button class="topic" type="button" aria-pressed="false">
+        <span class="topic-top"><span class="badge" style="--c:#f4ced5"><img src="assets/4de147b68696c829.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>好物分享</b><small>器物测评与实用清单</small></span>
+      </button>
+      <button class="topic" type="button" aria-pressed="false">
+        <span class="topic-top"><span class="badge" style="--c:#d4e3e1"><img src="assets/6abed0d88f26b9ee.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>旅行打卡</b><small>点亮城市印章与相册</small></span>
+      </button>
+      <button class="topic" type="button" aria-pressed="false">
+        <span class="topic-top"><span class="badge" style="--c:#e6dff0"><img src="assets/f34fab18170b71b6.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>星座日签</b><small>每日星象与幸运植物</small></span>
+      </button>
+      <button class="topic" type="button" aria-pressed="false">
+        <span class="topic-top"><span class="badge" style="--c:#e8f0e4"><img src="assets/02464be54f6622ad.svg" alt="" width="20" height="20"></span><i class="tick"></i></span>
+        <span class="topic-text"><b>情绪树洞</b><small>写下烦恼然后轻盈丢掉</small></span>
+      </button>
+    </div>
+    <div class="bottom">
+      <a class="done" id="done" href="07-home.html">完成设置并进入花园 (已选 3 项)</a>
+      <div class="home-indicator"><i></i></div>
+    </div>
+  </main>
+
+</div>
+<script src="js/02.js"></script>
+</body>
+</html>

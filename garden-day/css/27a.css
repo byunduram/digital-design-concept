@@ -1,0 +1,44 @@
+/* 27a 종이 뭉치가 통에 들어가는 움직임 (2초짜리를 한 번 재생) */
+@property --tx{syntax:'<number>';initial-value:0;inherits:false}
+@property --ty{syntax:'<number>';initial-value:0;inherits:false}
+@property --rot{syntax:'<number>';initial-value:0;inherits:false}
+@property --sx{syntax:'<number>';initial-value:1;inherits:false}
+@property --sy{syntax:'<number>';initial-value:1;inherits:false}
+
+.paper,.ball{transform-origin:50% 50%;transform:translate(calc(var(--tx)*1px),calc(var(--ty)*1px)) rotate(calc(var(--rot)*1rad)) scale(var(--sx),var(--sy))}
+.paper,.ball,.bin-lid,.bin-body .shadow,.bin-mouth{animation-duration:2s;animation-timing-function:linear;animation-fill-mode:both;animation-delay:var(--at,0s)}
+/* ?hold=1 이면 멈춘 채로 보여 줌 */
+.is-hold .paper,.is-hold .ball,.is-hold .bin-lid,.is-hold .bin-body .shadow,.is-hold .bin-mouth{animation-play-state:paused}
+
+/* 쪽지가 구겨지며 작아짐 */
+.paper{animation-name:paper-rot,paper-sx,paper-sy,paper-tx,paper-ty,paper-fade}
+@keyframes paper-rot{0%{--rot:0;animation-timing-function:ease-in-out}9.5%{--rot:-0.122173;animation-timing-function:ease-out}13.5%,100%{--rot:-0.244346}}
+@keyframes paper-sx{0%{--sx:1;animation-timing-function:ease-out}4.5%{--sx:.92;animation-timing-function:cubic-bezier(.35,.2,.65,.86)}13.5%,100%{--sx:.11}}
+@keyframes paper-sy{0%{--sy:1;animation-timing-function:ease-out}4.5%{--sy:.88;animation-timing-function:cubic-bezier(.35,.2,.65,.86)}13.5%,100%{--sy:.17}}
+@keyframes paper-tx{0%{--tx:0;animation-timing-function:ease-in-out}13.5%,100%{--tx:-12}}
+@keyframes paper-ty{0%{--ty:0;animation-timing-function:ease-in-out}13.5%,100%{--ty:28}}
+@keyframes paper-fade{0%{opacity:1}8%{opacity:1;animation-timing-function:ease-in-out}13.5%,100%{opacity:0}}
+
+/* 종이 뭉치가 튀어 올랐다가 통으로 떨어짐 */
+.ball{position:absolute;left:155px;top:225px;width:36px;height:36px;--rot:-0.226893;--sx:.81;--sy:.81;opacity:0;animation-name:ball-rot,ball-sx,ball-sy,ball-tx,ball-ty,ball-fade}
+@keyframes ball-rot{0%{--rot:-0.226893}11%{--rot:-0.226893;animation-timing-function:ease-in-out}24%{--rot:.453786}40%,100%{--rot:1.064651}}
+@keyframes ball-sx{0%{--sx:.81}10.5%{--sx:.81;animation-timing-function:ease-out}18%{--sx:1;animation-timing-function:ease-in-out}35%{--sx:.9;animation-timing-function:ease-out}40.5%,100%{--sx:.74}}
+@keyframes ball-sy{0%{--sy:.81}10.5%{--sy:.81;animation-timing-function:ease-out}18%{--sy:1;animation-timing-function:ease-in-out}35%{--sy:.9;animation-timing-function:ease-out}40.5%,100%{--sy:.79}}
+@keyframes ball-tx{0%{--tx:0}11%{--tx:0;animation-timing-function:cubic-bezier(.16,.64,.46,1)}23.5%{--tx:30;animation-timing-function:ease-in-out}36.5%,100%{--tx:12}}
+@keyframes ball-ty{0%{--ty:0}11%{--ty:0;animation-timing-function:cubic-bezier(.16,.64,.46,1)}21.5%{--ty:-25;animation-timing-function:cubic-bezier(.52,0,.8,.64)}34.5%{--ty:76}40.5%,100%{--ty:120}}
+@keyframes ball-fade{0%{opacity:0}7.5%{opacity:0;animation-timing-function:ease-in-out}13%{opacity:1}35.5%{opacity:1;animation-timing-function:ease-in}40%,100%{opacity:0}}
+
+/* 뚜껑이 열렸다 닫힘 */
+.bin-lid{transform-origin:95.27% 93.75%;animation-name:lid-open}
+@keyframes lid-open{0%{transform:translateY(0) rotate(0)}14%{transform:translateY(0) rotate(0);animation-timing-function:cubic-bezier(.16,.64,.46,1)}26%{transform:translateY(-19px) rotate(17deg)}34.5%{transform:translateY(-19px) rotate(17deg);animation-timing-function:ease-in-out}47%,100%{transform:translateY(0) rotate(0)}}
+
+/* 열린 통 입구 */
+.bin-mouth{position:absolute;left:12.5px;top:-9px;width:123px;height:17px;border-radius:50%;background:#4a6558;opacity:0;animation-name:mouth-show}
+@keyframes mouth-show{0%{opacity:0}16%{opacity:0;animation-timing-function:ease-out}23.5%{opacity:1}38.5%{opacity:1;animation-timing-function:ease-in-out}47%,100%{opacity:0}}
+
+/* 통 바닥 그림자가 살짝 커짐 */
+.bin-body .shadow{transform-origin:50% 50%;animation-name:shadow-bump}
+@keyframes shadow-bump{0%{transform:scale(1)}36%{transform:scale(1);animation-timing-function:ease-out}42%{transform:scale(1.05,1.1);animation-timing-function:ease-in-out}47%,100%{transform:scale(1)}}
+
+/* 움직임 줄이기 설정 */
+@media (prefers-reduced-motion:reduce){.paper,.ball,.bin-lid,.bin-body .shadow,.bin-mouth{animation:none}}

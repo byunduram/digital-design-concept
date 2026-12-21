@@ -1,0 +1,64 @@
+/* 기록 상세 화면 공통 틀: 위쪽 묶음 + 아래 저장 단추 */
+.detail{height:100%;padding:0 16px 10px;display:flex;flex-direction:column;gap:6px}
+.top-stack{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.bottom-stack{flex:none;padding-top:8px;display:flex;flex-direction:column;gap:6px}
+.detail-bar{flex:none;height:65px;display:flex;align-items:center;justify-content:space-between;background:#fff9eeed;backdrop-filter:blur(14px)}
+.detail-bar h1{font-size:14px;line-height:18px;font-weight:600;white-space:nowrap}
+.icon-btn[aria-pressed="true"]{background:#e8f0e4}
+.intro{flex:none;padding:12px 5px 10px}
+.intro .eyebrow{font-weight:700;letter-spacing:1.2px;color:var(--green);white-space:nowrap}
+.intro h2{margin:0;height:49px;padding-top:9px;font-family:"DM Serif Display",var(--sans);font-weight:400;font-size:29px;line-height:39.15px;white-space:nowrap}
+.intro .lead{padding-top:9px;font-size:14px;color:#68736c;white-space:nowrap}
+.chips{display:flex;align-items:flex-start;flex-wrap:nowrap;overflow:hidden}
+.chip{flex:none;display:inline-flex;align-items:center;padding:6px 12px;border-radius:99px;border:1px solid #ebe7de;font-size:12px;line-height:15px;font-weight:500;white-space:nowrap;transition:background .15s,color .15s}
+.chip.is-on,.chip[aria-pressed="true"],.chip[aria-checked="true"]{border:0;background:#46705a;color:#fff;font-weight:700}
+.save{display:flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:99px;background:#46705a;color:#fff;font-size:15px;line-height:19px;font-weight:700;white-space:nowrap}
+.save:active{background:#3d624f}
+.home-indicator{padding:10px 0 4px;display:flex;justify-content:center}
+.home-indicator i{width:134px;height:5px;border-radius:99px;background:#293c3338}
+[contenteditable]{outline:none}
+input,textarea{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;outline:none;min-width:0}
+
+.add-photo{position:relative;flex:1;min-width:0;align-self:stretch;border:1px dashed var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;background-size:cover;background-position:center;white-space:nowrap}
+.add-photo input{position:absolute;width:1px;height:1px;opacity:0}
+.add-photo b{color:#46705a}
+.add-photo span{font-weight:500;color:#657168}
+.add-photo.has-photo{border-style:solid}
+.add-photo.has-photo b,.add-photo.has-photo span{display:none}
+.add-photo:focus-within{outline:2px solid #46705a55;outline-offset:2px}
+
+/* 20 좋은 물건 올리기 */
+h3{margin:0;font-size:13px;line-height:16px;font-weight:700;white-space:nowrap}
+.intro .eyebrow{font-size:11px;line-height:14px}
+.intro .lead{line-height:20px}
+
+.gallery{flex:1;min-height:0;display:flex;gap:10px}
+.photo{flex:1;min-width:0;height:auto;border-radius:14px;background:url(../assets/31cb9899c0084c05.jpg) center/cover no-repeat}
+.add-photo{border-radius:14px;background-color:#fff}
+.add-photo b{font-size:20px;line-height:29px}
+.add-photo span{font-size:12px;line-height:15px}
+
+.info{flex:none;padding:14px;border-radius:18px;border:1px solid #ebe7de;background:#fff;display:flex;flex-direction:column;gap:10px}
+.name{display:flex;font-size:14px;line-height:18px;font-weight:700;white-space:nowrap}
+.name input{flex:1;height:18px;font-weight:700}
+.price{background:#f4ead6;cursor:text}
+.price input{width:3ch;font-weight:500}
+.rating{background:#fff9ee;color:#46705a}
+
+.compare{flex:none;padding:14px;border-radius:18px;border:1px solid #ebe7de;background:var(--paper);display:flex;flex-direction:column;gap:8px}
+.pro-row,.con-row{padding:8px 10px;border-radius:10px;display:flex;align-items:flex-start;gap:8px;cursor:text}
+.pro-row{background:#e8f0e4}
+.con-row{background:#f4ced5}
+.pro-row b,.con-row b{flex:none;font-size:12px;line-height:15px;white-space:nowrap}
+.pro-row b{color:#46705a}
+.pro-row input,.con-row input{flex:1;height:18px;font-size:13px;line-height:18px}
+.channel{gap:6px}
+.channel .chip{background:#fff;color:#657168}
+.channel .chip[aria-checked="true"]{background:#46705a;color:#fff}
+
+.scene{flex:none;padding:12px;border-radius:16px;border:1px solid #ebe7de;background:#f4ead6;display:flex;flex-direction:column;gap:6px}
+.scene-head{display:flex;justify-content:space-between;font-size:13px;line-height:16px;white-space:nowrap}
+.scene-head b{color:#46705a}
+.scene .chips{gap:6px}
+.scene .chip{background:#fff}
+.scene .chip[aria-pressed="true"]{background:#46705a}

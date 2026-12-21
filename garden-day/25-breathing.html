@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>呼吸练习 · 今日花园</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/25.css">
+</head>
+<body>
+<div class="app" data-screen="25-breathing">
+  <div class="page">
+    <div class="top-stack">
+
+      <header class="dbar">
+        <a class="icon-btn" href="24-wellness-space.html" data-back aria-label="返回"><img src="assets/894bc8ea04fe0fcf.svg" alt="" width="22" height="22"></a>
+        <h1 class="dbar-title">呼吸练习</h1>
+        <button type="button" class="icon-btn" aria-label="收藏" aria-pressed="false"><img src="assets/ad76682e7e39a2a8.svg" alt="" width="22" height="22"></button>
+      </header>
+
+      <section class="stage">
+        <!-- 원을 누르면 시작 / 멈춤 -->
+        <button type="button" class="orb-btn" id="orbBtn" aria-pressed="false" aria-label="开始呼吸">
+          <span class="orb" id="orb"><img src="assets/2faa94cfd0623547.svg" alt="" width="44" height="44"></span>
+        </button>
+        <p class="phase" id="phase" aria-live="polite">吸气</p>
+        <p class="clock"><span id="clock">01:42</span><span id="clockState"></span></p>
+      </section>
+
+      <section class="intro">
+        <p class="eyebrow">跟随光圈</p>
+        <h2>一起呼吸 3 分钟</h2>
+        <p class="lead">吸气 4 秒 · 停留 2 秒 · 呼气 6 秒</p>
+      </section>
+
+      <section class="phases">
+        <ul class="phase-chips">
+          <li class="is-on" data-phase="in">吸气 4s</li>
+          <li data-phase="hold">停留 2s</li>
+          <li data-phase="out">呼气 6s</li>
+        </ul>
+        <a class="pair" href="26-nature-audio.html"><span>🎵 搭配声景：雨落窗台 · 音量 60%</span><b>切换 ›</b></a>
+      </section>
+    </div>
+
+    <div class="bottom-stack">
+      <div class="controls">
+        <button type="button" class="pill" id="soundBtn" aria-pressed="true">🔊 声音开</button>
+        <button type="button" class="pill pill-warm" id="endBtn">结束并记录 (+12)</button>
+      </div>
+      <div class="home-ind"><i></i></div>
+    </div>
+  </div>
+</div>
+<script src="js/25.js"></script>
+</body>
+</html>
