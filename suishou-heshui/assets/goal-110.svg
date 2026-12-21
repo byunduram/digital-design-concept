@@ -1,0 +1,36 @@
+<svg width="355.8" height="123.4" viewBox="0 0 355.8 123.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(3.4 4.4)"><path opacity="0.45" d="M328 0H20C8.95 0 0 8.95 0 20V98C0 109.05 8.95 118 20 118H328C339.05 118 348 109.05 348 98V20C348 8.95 339.05 0 328 0Z" fill="#A9CFE9"/></g>
+<g transform="translate(0 0)"><path d="M334.4 0.4H20.4C9.35 0.4 0.4 9.35 0.4 20.4V98.4C0.4 109.45 9.35 118.4 20.4 118.4H334.4C345.45 118.4 354.4 109.45 354.4 98.4V20.4C354.4 9.35 345.45 0.4 334.4 0.4Z" fill="#F2FAFF" stroke-width="0.8" stroke="white"/></g>
+<g transform="translate(1.4 1.4)"><mask id="s4" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="352" height="116">
+<path d="M332 0H20C8.95 0 0 8.95 0 20V96C0 107.05 8.95 116 20 116H332C343.05 116 352 107.05 352 96V20C352 8.95 343.05 0 332 0Z" fill="white"/>
+</mask>
+<g mask="url(#s4)">
+<path d="M352 -1H-5V118H352V-1Z" fill="url(#s2)"/>
+</g>
+<defs>
+<pattern id="s2" patternUnits="userSpaceOnUse" patternTransform="matrix(7 0 0 7 -5 -1)" preserveAspectRatio="none" viewBox="0 0 7 7" width="1" height="1">
+<g id="s0">
+<g clip-path="url(#s3)">
+<g opacity="0.03">
+<path d="M0 1H7ZM1 0V7Z" fill="black"/>
+<path d="M0 1H7M1 0V7" fill="none" stroke-width="0.35" stroke="#457D9B"/>
+</g>
+<path opacity="0.65" d="M4 5.35C4.19 5.35 4.35 5.19 4.35 5C4.35 4.81 4.19 4.65 4 4.65C3.81 4.65 3.65 4.81 3.65 5C3.65 5.19 3.81 5.35 4 5.35Z" fill="white"/>
+</g>
+</g>
+</pattern><clipPath id="s3">
+<rect width="7" height="7" fill="white"/>
+</clipPath>
+</defs></g>
+<g transform="translate(15 16)"><path d="M26.4 0.4H13.4C6.22 0.4 0.4 6.22 0.4 13.4V27.4C0.4 34.58 6.22 40.4 13.4 40.4H26.4C33.58 40.4 39.4 34.58 39.4 27.4V13.4C39.4 6.22 33.58 0.4 26.4 0.4Z" fill="url(#s1)" stroke-width="0.8" stroke="white"/>
+<path d="M20.4 31.4C26.48 31.4 31.4 26.48 31.4 20.4C31.4 14.32 26.48 9.4 20.4 9.4C14.32 9.4 9.4 14.32 9.4 20.4C9.4 26.48 14.32 31.4 20.4 31.4Z" fill="#F5FCFF" stroke-width="0.8" stroke="#76ABCF"/>
+<path d="M20.4 27.4C24.27 27.4 27.4 24.27 27.4 20.4C27.4 16.53 24.27 13.4 20.4 13.4C16.53 13.4 13.4 16.53 13.4 20.4C13.4 24.27 16.53 27.4 20.4 27.4Z" fill="#F5FCFF" stroke-width="0.8" stroke="#76ABCF"/>
+<path d="M20.4 22.9C21.78 22.9 22.9 21.78 22.9 20.4C22.9 19.02 21.78 17.9 20.4 17.9C19.02 17.9 17.9 19.02 17.9 20.4C17.9 21.78 19.02 22.9 20.4 22.9Z" fill="#347DCC" stroke-width="0.8" stroke="#76ABCF"/>
+<defs>
+<linearGradient id="s1" x1="0.4" y1="0.4" x2="32.57" y2="39.61" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.35" stop-color="#DFEFFB"/>
+<stop offset="1" stop-color="#94C6EB"/>
+</linearGradient>
+</defs></g>
+</svg>

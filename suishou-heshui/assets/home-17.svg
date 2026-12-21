@@ -1,0 +1,50 @@
+<svg width="113.8" height="130.4" viewBox="0 0 113.8 130.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(3.4 5.4)"><path opacity="0.55" d="M85 0H20C8.95 0 0 8.95 0 20V104C0 115.05 8.95 124 20 124H85C96.05 124 105 115.05 105 104V20C105 8.95 96.05 0 85 0Z" fill="#BBD7EA"/></g>
+<g transform="translate(0 0)"><path d="M92.4 0.4H20.4C9.35 0.4 0.4 9.35 0.4 20.4V106.4C0.4 117.45 9.35 126.4 20.4 126.4H92.4C103.45 126.4 112.4 117.45 112.4 106.4V20.4C112.4 9.35 103.45 0.4 92.4 0.4Z" fill="white" stroke-width="0.8" stroke="white"/></g>
+<g transform="translate(0.4 0.4)"><mask id="s5" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="112" height="126">
+<path d="M92 0H20C8.95 0 0 8.95 0 20V106C0 117.05 8.95 126 20 126H92C103.05 126 112 117.05 112 106V20C112 8.95 103.05 0 92 0Z" fill="white"/>
+</mask>
+<g mask="url(#s5)">
+<path d="M118 -1H-1V132H118V-1Z" fill="url(#s3)"/>
+</g>
+<defs>
+<pattern id="s3" patternUnits="userSpaceOnUse" patternTransform="matrix(7 0 0 7 -1 -1)" preserveAspectRatio="none" viewBox="0 0 7 7" width="1" height="1">
+<g id="s0">
+<g clip-path="url(#s4)">
+<g opacity="0.03">
+<path d="M0 1H7ZM1 0V7Z" fill="black"/>
+<path d="M0 1H7M1 0V7" fill="none" stroke-width="0.35" stroke="#457D9B"/>
+</g>
+<path opacity="0.65" d="M4 5.35C4.19 5.35 4.35 5.19 4.35 5C4.35 4.81 4.19 4.65 4 4.65C3.81 4.65 3.65 4.81 3.65 5C3.65 5.19 3.81 5.35 4 5.35Z" fill="white"/>
+</g>
+</g>
+</pattern><clipPath id="s4">
+<rect width="7" height="7" fill="white"/>
+</clipPath>
+</defs></g>
+<g transform="translate(28 10)"><path d="M38.4 0.4H18.4C8.46 0.4 0.4 8.46 0.4 18.4V37.4C0.4 47.34 8.46 55.4 18.4 55.4H38.4C48.34 55.4 56.4 47.34 56.4 37.4V18.4C56.4 8.46 48.34 0.4 38.4 0.4Z" fill="url(#s1)" stroke-width="0.8" stroke="white"/>
+<defs>
+<linearGradient id="s1" x1="0.4" y1="0.4" x2="44.22" y2="56.17" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFEF3"/>
+<stop offset="0.65" stop-color="#F2E6CB"/>
+<stop offset="1" stop-color="#D6BD96"/>
+</linearGradient>
+</defs></g>
+<g transform="translate(36.4 21.9)"><path opacity="0.4" d="M19 43.5C29.49 43.5 38 41.71 38 39.5C38 37.29 29.49 35.5 19 35.5C8.51 35.5 0 37.29 0 39.5C0 41.71 8.51 43.5 19 43.5Z" fill="#D3C4AA"/>
+<path d="M32 9.5H38C44 9.5 46 13.5 44 21.5C43.33 26.83 39.33 29.17 32 28.5" stroke-width="6" stroke="#CFB890"/>
+<path d="M32 10.5H38C41.33 10.5 42.33 14.17 41 21.5C41 24.17 38.33 25.5 33 25.5" stroke-width="3" stroke="#FFF4DD"/>
+<path d="M2 4.5H34V30.5C34 36.5 28.67 39.5 18 39.5C7.33 39.5 2 36.5 2 30.5V4.5Z" fill="url(#s2)" stroke-width="1.2" stroke="#FFFCED"/>
+<path d="M18 8.5C26.84 8.5 34 6.71 34 4.5C34 2.29 26.84 0.5 18 0.5C9.16 0.5 2 2.29 2 4.5C2 6.71 9.16 8.5 18 8.5Z" fill="#FFF8E4" stroke="#CFB891"/>
+<path d="M18 7.9C24.63 7.9 30 6.83 30 5.5C30 4.17 24.63 3.1 18 3.1C11.37 3.1 6 4.17 6 5.5C6 6.83 11.37 7.9 18 7.9Z" fill="#D4C39B"/>
+<g opacity="0.8">
+<path d="M8 12.5V27.5Z" fill="black"/>
+<path d="M8 12.5V27.5" stroke-width="2.5" stroke-linecap="round" stroke="white"/>
+</g>
+<defs>
+<linearGradient id="s2" x1="2" y1="4.5" x2="30.45" y2="37.01" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFEF3"/>
+<stop offset="0.65" stop-color="#F2E6CB"/>
+<stop offset="1" stop-color="#D6BD96"/>
+</linearGradient>
+</defs></g>
+</svg>

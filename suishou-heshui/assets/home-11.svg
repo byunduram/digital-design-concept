@@ -1,0 +1,31 @@
+<svg width="353" height="100" viewBox="0 0 353 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(0 0)"><path d="M328 0H24C10.75 0 0 10.75 0 24V75C0 88.25 10.75 99 24 99H328C341.26 99 352 88.25 352 75V24C352 10.75 341.26 0 328 0Z" fill="url(#s1)"/>
+<defs>
+<linearGradient id="s1" x1="0" y1="0" x2="0" y2="99" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#F7FBFF"/>
+</linearGradient>
+</defs></g>
+<g transform="translate(0 0)"><mask id="s3" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="352" height="99">
+<path d="M328 0H24C10.75 0 0 10.75 0 24V75C0 88.25 10.75 99 24 99H328C341.26 99 352 88.25 352 75V24C352 10.75 341.26 0 328 0Z" fill="white"/>
+</mask>
+<g mask="url(#s3)">
+<path d="M352 0H-5V105H352V0Z" fill="url(#s2)"/>
+</g>
+<defs>
+<pattern id="s2" patternUnits="userSpaceOnUse" patternTransform="matrix(7 0 0 7 -5 0)" preserveAspectRatio="none" viewBox="0 0 7 7" width="1" height="1">
+<g id="s0">
+<g clip-path="url(#s4)">
+<g opacity="0.03">
+<path d="M0 1H7ZM1 0V7Z" fill="black"/>
+<path d="M0 1H7M1 0V7" fill="none" stroke-width="0.35" stroke="#457D9B"/>
+</g>
+<path opacity="0.65" d="M4 5.35C4.19 5.35 4.35 5.19 4.35 5C4.35 4.81 4.19 4.65 4 4.65C3.81 4.65 3.65 4.81 3.65 5C3.65 5.19 3.81 5.35 4 5.35Z" fill="white"/>
+</g>
+</g>
+</pattern><clipPath id="s4">
+<rect width="7" height="7" fill="white"/>
+</clipPath>
+</defs></g>
+<g transform="translate(19.4 1.4)"><path d="M0.6 0.6H312.6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></g>
+</svg>

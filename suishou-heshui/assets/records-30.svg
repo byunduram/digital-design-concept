@@ -1,0 +1,20 @@
+<svg width="391" height="845" viewBox="0 0 391 845" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(0 0)"><path d="M390 0H0V844H390V0Z" fill="url(#s0)"/>
+<defs>
+<linearGradient id="s0" x1="0" y1="0" x2="455.99" y2="602.01" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C4E0F5"/>
+<stop offset="0.3" stop-color="#D6E8F7"/>
+<stop offset="0.7" stop-color="#C6E0F4"/>
+<stop offset="1" stop-color="#DDEBFA"/>
+</linearGradient>
+</defs></g>
+<g transform="translate(176.67 0)"><path d="M13.33 0C-43.67 69 93.33 121 213.33 97V0H13.33Z" fill="url(#s1)"/>
+<defs>
+<linearGradient id="s1" x1="0" y1="0" x2="80.58" y2="167" gradientUnits="userSpaceOnUse">
+<stop stop-color="#83BDEA" stop-opacity="0.13"/>
+<stop offset="0.5" stop-color="#E6F7FF" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#80BEE7" stop-opacity="0.12"/>
+</linearGradient>
+</defs></g>
+<g transform="translate(0 389.5)"><path opacity="0.4" d="M-25 150.5C59.67 209.83 72 279.83 12 360.5M355 0.5C325 38.5 339.33 71.5 398 99.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="355.8" height="95.8" viewBox="0 0 355.8 95.8" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(0 0)"><path d="M334.4 0.4H20.4C9.35 0.4 0.4 9.35 0.4 20.4V74.4C0.4 85.45 9.35 94.4 20.4 94.4H334.4C345.45 94.4 354.4 85.45 354.4 74.4V20.4C354.4 9.35 345.45 0.4 334.4 0.4Z" fill="#EAF7FB" stroke-width="0.8" stroke="white"/></g>
+<g transform="translate(15 17)"><path d="M26.4 0.4H13.4C6.22 0.4 0.4 6.22 0.4 13.4V27.4C0.4 34.58 6.22 40.4 13.4 40.4H26.4C33.58 40.4 39.4 34.58 39.4 27.4V13.4C39.4 6.22 33.58 0.4 26.4 0.4Z" fill="url(#s0)" stroke-width="0.8" stroke="white"/>
+<path d="M26.4 10.4H14.4C11.64 10.4 9.4 12.64 9.4 15.4V28.4C9.4 31.16 11.64 33.4 14.4 33.4H26.4C29.16 33.4 31.4 31.16 31.4 28.4V15.4C31.4 12.64 29.16 10.4 26.4 10.4Z" fill="#F5FCFF" stroke-width="0.8" stroke="#77AACE"/>
+<path d="M9.4 16.4H31.4M15.4 7.4V12.4M25.4 7.4V12.4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#347DCC"/>
+<path d="M15.4 24.4L19.4 28.4L26.4 20.4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="#347DCC"/>
+<defs>
+<linearGradient id="s0" x1="0.4" y1="0.4" x2="32.57" y2="39.61" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.35" stop-color="#DFEFFB"/>
+<stop offset="1" stop-color="#94C6EB"/>
+</linearGradient>
+</defs></g>
+</svg>

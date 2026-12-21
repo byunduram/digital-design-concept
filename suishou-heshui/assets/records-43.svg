@@ -1,0 +1,25 @@
+<svg width="355.8" height="72.4" viewBox="0 0 355.8 72.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(3.4 4.4)"><path opacity="0.45" d="M331 0H17C7.61 0 0 7.61 0 17V50C0 59.39 7.61 67 17 67H331C340.39 67 348 59.39 348 50V17C348 7.61 340.39 0 331 0Z" fill="#A9CFE9"/></g>
+<g transform="translate(0 0)"><path d="M337.4 0.4H17.4C8.01 0.4 0.4 8.01 0.4 17.4V50.4C0.4 59.79 8.01 67.4 17.4 67.4H337.4C346.79 67.4 354.4 59.79 354.4 50.4V17.4C354.4 8.01 346.79 0.4 337.4 0.4Z" fill="#F4FBFF" stroke-width="0.8" stroke="white"/></g>
+<g transform="translate(1.4 1.4)"><mask id="s2" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="352" height="65">
+<path d="M335 0H17C7.61 0 0 7.61 0 17V48C0 57.39 7.61 65 17 65H335C344.39 65 352 57.39 352 48V17C352 7.61 344.39 0 335 0Z" fill="white"/>
+</mask>
+<g mask="url(#s2)">
+<path d="M352 -6H-5V71H352V-6Z" fill="url(#s1)"/>
+</g>
+<defs>
+<pattern id="s1" patternUnits="userSpaceOnUse" patternTransform="matrix(7 0 0 7 -5 -6)" preserveAspectRatio="none" viewBox="0 0 7 7" width="1" height="1">
+<g id="s0">
+<g clip-path="url(#s3)">
+<g opacity="0.03">
+<path d="M0 1H7ZM1 0V7Z" fill="black"/>
+<path d="M0 1H7M1 0V7" fill="none" stroke-width="0.35" stroke="#457D9B"/>
+</g>
+<path opacity="0.65" d="M4 5.35C4.19 5.35 4.35 5.19 4.35 5C4.35 4.81 4.19 4.65 4 4.65C3.81 4.65 3.65 4.81 3.65 5C3.65 5.19 3.81 5.35 4 5.35Z" fill="white"/>
+</g>
+</g>
+</pattern><clipPath id="s3">
+<rect width="7" height="7" fill="white"/>
+</clipPath>
+</defs></g>
+</svg>

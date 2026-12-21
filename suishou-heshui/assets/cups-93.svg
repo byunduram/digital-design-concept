@@ -1,0 +1,25 @@
+<svg width="118.92" height="158.25" viewBox="0 0 118.92 158.25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(0 0)"><path d="M94.15 1H23.77C11.19 1 1 11.19 1 23.77V133.48C1 146.06 11.19 156.25 23.77 156.25H94.15C106.73 156.25 116.92 146.06 116.92 133.48V23.77C116.92 11.19 106.73 1 94.15 1Z" fill="#EFF8FD" stroke-width="2" stroke="#347DCC"/></g>
+<g transform="translate(15.08 16.11)"><path d="M61.48 0.41H26.29C12 0.41 0.41 12 0.41 26.29V59.41C0.41 73.7 12 85.28 26.29 85.28H61.48C75.77 85.28 87.35 73.7 87.35 59.41V26.29C87.35 12 75.77 0.41 61.48 0.41Z" fill="url(#s1)" stroke-width="0.83" stroke="white"/>
+<defs>
+<linearGradient id="s1" x1="0.41" y1="0.41" x2="85.26" y2="87.33" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EFFEF9"/>
+<stop offset="0.5" stop-color="#BCE9DF"/>
+<stop offset="1" stop-color="#7DC6BE"/>
+</linearGradient>
+</defs></g>
+<g transform="translate(36.5 31.48)"><path opacity="0.4" d="M22.87 65.26C35.51 65.26 45.75 62.85 45.75 59.87C45.75 56.9 35.51 54.49 22.87 54.49C10.24 54.49 0 56.9 0 59.87C0 62.85 10.24 65.26 22.87 65.26Z" fill="#A8CECC"/>
+<path d="M28.26 11.44H17.49C10.06 11.44 4.04 17.46 4.04 24.89V47.77C4.04 55.2 10.06 61.22 17.49 61.22H28.26C35.69 61.22 41.71 55.2 41.71 47.77V24.89C41.71 17.46 35.69 11.44 28.26 11.44Z" fill="url(#s0)" stroke-width="1.61" stroke="#EDFDF6"/>
+<path d="M30.95 0.67H14.8C11.83 0.67 9.42 3.08 9.42 6.05V10.09C9.42 13.06 11.83 15.47 14.8 15.47H30.95C33.92 15.47 36.33 13.06 36.33 10.09V6.05C36.33 3.08 33.92 0.67 30.95 0.67Z" fill="#71AEB5" stroke-width="1.35" stroke="#C0E5DB"/>
+<path d="M13.46 3.36H32.29ZM10.76 20.86V49.11Z" fill="black"/>
+<path d="M13.46 3.36H32.29M10.76 20.86V49.11" stroke-width="2.69" stroke-linecap="round" stroke="#E8FFF6"/>
+<path opacity="0.8" d="M33.64 30.27H12.11C9.88 30.27 8.07 32.08 8.07 34.31V42.38C8.07 44.61 9.88 46.42 12.11 46.42H33.64C35.87 46.42 37.67 44.61 37.67 42.38V34.31C37.67 32.08 35.87 30.27 33.64 30.27Z" fill="#EDF9ED"/>
+<path d="M22.87 32.96C17.49 38.35 17.49 41.93 22.87 43.73C28.26 41.93 28.26 38.35 22.87 32.96Z" fill="#87C4BE"/>
+<defs>
+<linearGradient id="s0" x1="4.04" y1="11.44" x2="51.95" y2="47.69" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EFFEF9"/>
+<stop offset="0.5" stop-color="#BCE9DF"/>
+<stop offset="1" stop-color="#7DC6BE"/>
+</linearGradient>
+</defs></g>
+</svg>

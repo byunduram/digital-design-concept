@@ -1,0 +1,19 @@
+<svg width="73" height="94" viewBox="0 0 73 94" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(0 77)"><path opacity="0.45" d="M36 16C55.88 16 72 12.42 72 8C72 3.58 55.88 0 36 0C16.12 0 0 3.58 0 8C0 12.42 16.12 16 36 16Z" fill="#AECFE6"/></g>
+<g transform="translate(0.43 7.6)"><path d="M1.57 1.4H69.57L61.57 69.4C60.24 76.07 51.57 79.4 35.57 79.4C19.57 79.4 10.91 76.07 9.57 69.4L1.57 1.4Z" fill="url(#s0)" stroke-width="2.8" stroke="white"/>
+<defs>
+<linearGradient id="s0" x1="1.57" y1="1.4" x2="65.3" y2="70.84" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.35" stop-color="#DFEFFB"/>
+<stop offset="1" stop-color="#94C6EB"/>
+</linearGradient>
+</defs></g>
+<g transform="translate(10 41)"><path opacity="0.65" d="M0 0C16 5.33 33.33 5.33 52 0L48 32C33.33 40 18.67 40 4 32L0 0Z" fill="#76BCEB"/></g>
+<g transform="translate(1 0)"><path d="M35 17C53.78 17 69 13.42 69 9C69 4.58 53.78 1 35 1C16.22 1 1 4.58 1 9C1 13.42 16.22 17 35 17Z" fill="#EEF9FF" stroke-width="2" stroke="#A2C8E3"/></g>
+<g transform="translate(14.2 21.2)"><g opacity="0.8">
+<path d="M1.8 1.8L5.8 43.8ZM15.8 3.8L17.8 51.8Z" fill="black"/>
+<path d="M1.8 1.8L5.8 43.8M15.8 3.8L17.8 51.8" stroke-width="3.6" stroke-linecap="round" stroke="white"/>
+</g></g>
+<g transform="translate(46 32)"><path d="M4 1H14ZM2 15H12ZM0 29H10Z" fill="black"/>
+<path d="M4 1H14M2 15H12M0 29H10" stroke-width="2" stroke="#4F9BC8"/></g>
+</svg>

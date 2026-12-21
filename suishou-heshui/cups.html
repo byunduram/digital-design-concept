@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>我的杯架 · 随手喝水</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/cups.css">
+</head>
+<body>
+<div class="app">
+  <div class="scroll">
+    <main class="page" style="height:844px">
+      <img class="art bg" src="assets/cups-86.svg" width="391" height="845" alt="">
+      <p class="t12b txt">14:20</p>
+      <img class="art-2" src="assets/add-68.svg" width="356.9" height="72.8" alt="">
+      <h1 class="t18b txt-2">我的杯架</h1>
+      <p class="t10_5r txt-3">把常用的杯子，放在顺手的位置</p>
+      <p class="t23b txt-4">常用杯型</p>
+      <p class="t12r txt-5">3 / 6</p>
+      <img class="art-3" src="assets/cups-87.svg" width="361.8" height="21.4" alt="">
+      <img class="art-4" src="assets/cups-88.svg" width="113.8" height="178.8" alt="">
+      <p class="t12b txt-6">玻璃杯</p>
+      <p class="t11r txt-7" data-text="cap0ml">200 mL</p>
+      <img class="art-5" src="assets/cups-89.svg" width="59" height="25" alt="">
+      <p class="t10r txt-8">默认杯</p>
+      <div class="g" data-show="pick-0">
+        <img class="art-6" src="assets/cups-90.svg" width="118.92" height="186.2" alt="">
+        <p class="t12_42b txt-9">玻璃杯</p>
+        <p class="t11_38r txt-10" data-text="cap0ml">200 mL</p>
+        <img class="art-7" src="assets/cups-91.svg" width="61" height="26" alt="">
+        <p class="t10_35r txt-11">默认杯</p>
+      </div>
+      <img class="art-8" src="assets/cups-92.svg" width="113.8" height="151.8" alt="">
+      <p class="t12b txt-12">随行杯</p>
+      <p class="t11r txt-13" data-text="cap1ml">350 mL</p>
+      <div class="g" data-show="pick-1" hidden>
+        <img class="art-9" src="assets/cups-93.svg" width="118.92" height="158.25" alt="">
+        <p class="t12_42b txt-14">随行杯</p>
+        <p class="t11_38r txt-15" data-text="cap1ml">350 mL</p>
+      </div>
+      <img class="art-10" src="assets/cups-94.svg" width="113.8" height="151.8" alt="">
+      <p class="t12b txt-16">马克杯</p>
+      <p class="t11r txt-17" data-text="cap2ml">250 mL</p>
+      <div class="g" data-show="pick-2" hidden>
+        <img class="art-11" src="assets/cups-95.svg" width="118.92" height="158.25" alt="">
+        <p class="t12_42b txt-18">马克杯</p>
+        <p class="t11_38r txt-19" data-text="cap2ml">250 mL</p>
+      </div>
+      <p class="t19b txt-20" data-text="pickName">常用玻璃杯</p>
+      <p class="t10_5r txt-21" data-text="pickNo">杯型 01</p>
+      <img class="art-12" src="assets/cups-96.svg" width="355.8" height="220.4" alt="">
+      <p class="t11r txt-22">名称</p>
+      <p class="t13r txt-23" data-text="pickName">常用玻璃杯</p>
+      <img class="art-13" src="assets/cups-97.svg" width="320" height="1" alt="">
+      <p class="t11r txt-24">默认容量</p>
+      <p class="t33b txt-25" data-text="pickMl">200</p>
+      <p class="t12r txt-26">mL</p>
+      <img class="art-14" src="assets/cups-98.svg" width="48" height="42" alt="">
+      <p class="t22r txt-27">−</p>
+      <img class="art-15" src="assets/cups-98.svg" width="48" height="42" alt="">
+      <p class="t22r txt-28">＋</p>
+      <img class="art-16" src="assets/cups-99.svg" width="324" height="6" alt="">
+      <div data-part="cap-line" class="line"></div>
+      <img data-part="cap-dot" class="art-17" src="assets/cups-100.svg" width="17" height="17" alt="">
+      <p class="t12r txt-29">设为首页默认杯</p>
+      <img class="art-18" src="assets/cups-101.svg" width="355.8" height="56.8" alt="">
+      <p class="t13r txt-30">添加一个新杯子</p>
+      <p class="t22r txt-31">›</p>
+      <img class="art-19" src="assets/cups-102.svg" width="362.2" height="56.2" alt="">
+      <p class="t15b txt-32">保存杯型设置</p>
+      <a class="hit" href="home.html" data-back data-act="saveCup" aria-label="保存杯型设置"></a>
+      <a class="hit-2" href="home.html" data-back aria-label="返回"></a>
+      <button type="button" class="hit-3" data-act="pick:0" aria-label="选择杯型0"></button>
+      <button type="button" class="hit-4" data-act="pick:1" aria-label="选择杯型1"></button>
+      <button type="button" class="hit-5" data-act="pick:2" aria-label="选择杯型2"></button>
+      <button type="button" class="switch hit-6" data-act="sw" aria-label="设为首页默认杯"></button>
+      <button type="button" class="hit-7" data-act="cap:-50" aria-label="减少容量"></button>
+      <button type="button" class="hit-8" data-act="cap:50" aria-label="增加容量"></button>
+    </main>
+  </div>
+  <div class="home"></div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg width="362.2" height="54.2" viewBox="0 0 362.2 54.2" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(0 0)"><g filter="url(#s2)">
+<path d="M339.6 3.6H21.6C11.66 3.6 3.6 11.66 3.6 21.6V31.6C3.6 41.54 11.66 49.6 21.6 49.6H339.6C349.54 49.6 357.6 41.54 357.6 31.6V21.6C357.6 11.66 349.54 3.6 339.6 3.6Z" fill="url(#s1)" stroke-width="0.8" stroke="#9BD5F9"/>
+</g>
+<defs>
+<filter id="s2" x="1.22e-05" y="1.22e-05" width="361.2" height="53.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.6" result="effect1_foregroundBlur_2001_570"/>
+</filter>
+<clipPath id="s0" transform="translate(-1.22e-05 -1.22e-05)"><path d="M339.6 3.6H21.6C11.66 3.6 3.6 11.66 3.6 21.6V31.6C3.6 41.54 11.66 49.6 21.6 49.6H339.6C349.54 49.6 357.6 41.54 357.6 31.6V21.6C357.6 11.66 349.54 3.6 339.6 3.6Z"/>
+</clipPath><linearGradient id="s1" x1="3.6" y1="3.6" x2="13.21" y2="85.74" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5ABCF6"/>
+<stop offset="0.4" stop-color="#348CE6"/>
+<stop offset="1" stop-color="#2865CD"/>
+</linearGradient>
+</defs></g>
+<g transform="translate(119.75 19.75)"><path d="M0.85 6.85H12.85M6.85 0.85V12.85" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></g>
+</svg>

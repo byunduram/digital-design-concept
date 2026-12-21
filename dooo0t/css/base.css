@@ -1,0 +1,39 @@
+/* 공통 틀 */
+:root{--en:"Inter","Noto Sans SC","PingFang SC",sans-serif;--cn:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;--green:#236c62}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#e4e2db;color:#303b38;font-family:var(--cn);-webkit-font-smoothing:antialiased;display:flex;justify-content:center;align-items:center;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+.app{position:relative;flex:none;width:390px;height:844px;max-height:100dvh;border-radius:32px;overflow:hidden;background:#fffcf7;box-shadow:0 16px 40px -4px #0000001f}
+.view{position:absolute;inset:0}
+.scroll{position:absolute;inset:0;overflow:hidden auto;overscroll-behavior:contain}
+.body{position:relative;width:390px;height:844px}
+.body *,.foot *,.sheet *{position:absolute}
+.canvas svg,.canvas svg *{position:static}
+.foot{position:absolute;left:0;bottom:0;width:390px;background:#fffcf7}
+.drop{cursor:pointer}
+p,h1{margin:0;white-space:pre}
+span{white-space:pre;display:block}
+img{display:block}
+button{appearance:none;background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;text-align:left}
+button,.slider{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:active{opacity:.75}
+:focus-visible{outline:2px solid #388a7a;outline-offset:2px}
+.logo-in{left:0;top:0;width:100%;height:100%;object-fit:contain}
+[class^=logo]{object-fit:contain}
+.canvas{width:340px;height:302px}
+.slider{touch-action:none}
+.slider *{pointer-events:none}
+.dim{position:absolute;inset:0;background:#1f2a2766;z-index:10}
+.sheet{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fffcf7;overflow:hidden;z-index:11}
+.sheet.bottom{top:auto;bottom:0;transform:translateX(-50%);border-radius:26px 26px 0 0!important;max-height:100%;overflow:hidden auto}
+.home{position:absolute;left:50%;bottom:7px;width:132px;height:5px;margin-left:-66px;border-radius:3px;background:#303b38;z-index:12;pointer-events:none}
+[data-act^=bgtype][aria-pressed=true]{background:#bef4eb!important;box-shadow:inset 0 0 0 1px var(--green)}
+[data-act^=bgtype] span{color:#303b38!important}
+[data-act^=bgtype][aria-pressed=true] span{color:var(--green)!important}
+[data-act^="open:"].set{background:#e0f3eb!important;box-shadow:inset 0 0 0 1px #78b8a5}
+[data-text=editorContext]{max-width:214px;overflow:hidden;text-overflow:ellipsis}
+[data-act^=swatch] .pick{inset:0;border-radius:13px;box-shadow:inset 0 0 0 2px var(--green)}
+.app *{scrollbar-width:none}
+.app ::-webkit-scrollbar{display:none}
+@media (max-width:480px){.app{zoom:var(--z,1);height:calc(100dvh / var(--z,1));max-height:none;border-radius:0;box-shadow:none}}

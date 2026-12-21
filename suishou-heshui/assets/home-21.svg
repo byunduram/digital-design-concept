@@ -1,0 +1,48 @@
+<svg width="355.8" height="127.35" viewBox="0 0 355.8 127.35" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(4.4 15.35)"><path opacity="0.7" d="M328 0H18C8.06 0 0 8.06 0 18V93C0 102.94 8.06 111 18 111H328C337.94 111 346 102.94 346 93V18C346 8.06 337.94 0 328 0Z" fill="#ABCFE8"/></g>
+<g transform="translate(0 10.95)"><path d="M336.4 0.4H18.4C8.46 0.4 0.4 8.46 0.4 18.4V93.4C0.4 103.34 8.46 111.4 18.4 111.4H336.4C346.34 111.4 354.4 103.34 354.4 93.4V18.4C354.4 8.46 346.34 0.4 336.4 0.4Z" fill="white" stroke-width="0.8" stroke="white"/></g>
+<g transform="translate(0.4 11.35)"><mask id="s5" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="354" height="111">
+<path d="M336 0H18C8.06 0 0 8.06 0 18V93C0 102.94 8.06 111 18 111H336C345.94 111 354 102.94 354 93V18C354 8.06 345.94 0 336 0Z" fill="white"/>
+</mask>
+<g mask="url(#s5)">
+<path d="M360 -3H-4V116H360V-3Z" fill="url(#s2)"/>
+</g>
+<defs>
+<pattern id="s2" patternUnits="userSpaceOnUse" patternTransform="matrix(7 0 0 7 -4 -3)" preserveAspectRatio="none" viewBox="0 0 7 7" width="1" height="1">
+<g id="s0">
+<g clip-path="url(#s6)">
+<g opacity="0.03">
+<path d="M0 1H7ZM1 0V7Z" fill="black"/>
+<path d="M0 1H7M1 0V7" fill="none" stroke-width="0.35" stroke="#457D9B"/>
+</g>
+<path opacity="0.65" d="M4 5.35C4.19 5.35 4.35 5.19 4.35 5C4.35 4.81 4.19 4.65 4 4.65C3.81 4.65 3.65 4.81 3.65 5C3.65 5.19 3.81 5.35 4 5.35Z" fill="white"/>
+</g>
+</g>
+</pattern><clipPath id="s6">
+<rect width="7" height="7" fill="white"/>
+</clipPath>
+</defs></g>
+<g transform="translate(13.8 12.75)"><path opacity="0.85" d="M0.6 0.6H326.6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></g>
+<g transform="translate(1.4 12.35)"><mask id="s4" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="352" height="109">
+<path d="M335 0H17C7.61 0 0 7.61 0 17V92C0 101.39 7.61 109 17 109H335C344.39 109 352 101.39 352 92V17C352 7.61 344.39 0 335 0Z" fill="white"/>
+</mask>
+<g mask="url(#s4)">
+<path d="M361 -1H-9V109H361V-1Z" fill="url(#s3)"/>
+</g>
+<defs>
+<pattern id="s3" patternUnits="userSpaceOnUse" patternTransform="matrix(10 0 0 5 -9 -1)" preserveAspectRatio="none" viewBox="0 0 10 5" width="1" height="1">
+<g id="s1">
+<g opacity="0.1">
+<path d="M0 4.5H10Z" fill="black"/>
+<path d="M0 4.5H10" fill="none" stroke-width="0.3" stroke="#75A4C4"/>
+</g>
+</g>
+</pattern></defs></g>
+<g transform="translate(16.05 0)"><path d="M3.35 20.35C5.01 20.35 6.35 19.01 6.35 17.35C6.35 15.69 5.01 14.35 3.35 14.35C1.69 14.35 0.35 15.69 0.35 17.35C0.35 19.01 1.69 20.35 3.35 20.35Z" fill="#94B5CC"/>
+<path d="M1.35 18.35V5.35C1.35 2.68 2.35 1.35 4.35 1.35C7.02 1.35 8.35 3.02 8.35 6.35V14.35" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke="#A1BCD0"/>
+<path d="M1.35 15.35V6.35" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="#F6FCFF"/></g>
+<g transform="translate(31.05 0)"><path d="M3.35 20.35C5.01 20.35 6.35 19.01 6.35 17.35C6.35 15.69 5.01 14.35 3.35 14.35C1.69 14.35 0.35 15.69 0.35 17.35C0.35 19.01 1.69 20.35 3.35 20.35Z" fill="#94B5CC"/>
+<path d="M1.35 18.35V5.35C1.35 2.68 2.35 1.35 4.35 1.35C7.02 1.35 8.35 3.02 8.35 6.35V14.35" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke="#A1BCD0"/>
+<path d="M1.35 15.35V6.35" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="#F6FCFF"/></g>
+<g transform="translate(17 69.95)"><path d="M0.4 0.4H319.4" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="#DBE8F1"/></g>
+</svg>

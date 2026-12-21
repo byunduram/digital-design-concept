@@ -1,0 +1,27 @@
+<svg width="355.8" height="334.9" viewBox="0 0 355.8 334.9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(4.05 2.91)"><path opacity="0.48" d="M320.17 5.03L32.22 0C17.31 -0.26 5.01 11.62 4.75 26.53L0 298.49C-0.26 313.4 11.62 325.69 26.53 325.96L314.49 330.98C329.39 331.24 341.69 319.37 341.95 304.46L346.7 32.5C346.96 17.59 335.08 5.29 320.17 5.03Z" fill="#8EBCE4"/></g>
+<g transform="translate(4.4 4.4)"><path opacity="0.6" d="M321 0H25C11.19 0 0 11.19 0 25V301C0 314.81 11.19 326 25 326H321C334.81 326 346 314.81 346 301V25C346 11.19 334.81 0 321 0Z" fill="#C8DEEF"/></g>
+<g transform="translate(0 0)"><path d="M329.4 0.4H25.4C11.59 0.4 0.4 11.59 0.4 25.4V301.4C0.4 315.21 11.59 326.4 25.4 326.4H329.4C343.21 326.4 354.4 315.21 354.4 301.4V25.4C354.4 11.59 343.21 0.4 329.4 0.4Z" fill="white" stroke-width="0.8" stroke="white"/></g>
+<g transform="translate(0.4 0.4)"><mask id="s3" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="354" height="326">
+<path d="M329 0H25C11.19 0 0 11.19 0 25V301C0 314.81 11.19 326 25 326H329C342.81 326 354 314.81 354 301V25C354 11.19 342.81 0 329 0Z" fill="white"/>
+</mask>
+<g mask="url(#s3)">
+<path d="M360 -5H-4V331H360V-5Z" fill="url(#s1)"/>
+</g>
+<defs>
+<pattern id="s1" patternUnits="userSpaceOnUse" patternTransform="matrix(7 0 0 7 -4 -5)" preserveAspectRatio="none" viewBox="0 0 7 7" width="1" height="1">
+<g id="s0">
+<g clip-path="url(#s2)">
+<g opacity="0.03">
+<path d="M0 1H7ZM1 0V7Z" fill="black"/>
+<path d="M0 1H7M1 0V7" fill="none" stroke-width="0.35" stroke="#457D9B"/>
+</g>
+<path opacity="0.65" d="M4 5.35C4.19 5.35 4.35 5.19 4.35 5C4.35 4.81 4.19 4.65 4 4.65C3.81 4.65 3.65 4.81 3.65 5C3.65 5.19 3.81 5.35 4 5.35Z" fill="white"/>
+</g>
+</g>
+</pattern><clipPath id="s2">
+<rect width="7" height="7" fill="white"/>
+</clipPath>
+</defs></g>
+<g transform="translate(13.8 1.8)"><path opacity="0.85" d="M0.6 0.6H326.6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></g>
+</svg>

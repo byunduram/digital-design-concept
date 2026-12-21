@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>dooo0t</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/parts.css">
+</head>
+<body>
+<div class="app">
+  <section class="view" id="upload" data-title="上传照片" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <img class="logo" src="assets/logo.png" alt="dooo0t">
+        <div class="back-to">
+          <img class="icon" src="assets/icon-1.svg" width="24" height="24" alt="">
+        </div>
+        <div class="download-unavailable">
+          <p class="txt-2">下载</p>
+        </div>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+        <button type="button" class="upload-photo" data-act="open:picker">
+          <span class="txt-3">上传</span>
+        </button>
+      </div>
+      <div class="photo-preview">
+        <div class="drop original-dashed" data-act="open:picker">
+          <h1 class="txt-4">dooo0t</h1>
+          <p class="txt-5">请上传图片 :D</p>
+          <button type="button" class="choose-photo" data-act="open:picker">
+            <span class="txt-6">点击这里选择照片</span>
+          </button>
+        </div>
+        <p class="txt-7">照片上传后，就能调整布局和预览效果</p>
+        <p class="txt-8">也可以点击右上角「上传」</p>
+      </div>
+      <div class="editing-controls">
+        <p class="txt-9">Layout / 布局</p>
+        <div class="crop-unavailable">
+          <p class="txt-10">裁切</p>
+        </div>
+        <div class="disabled-layout">
+          <p class="txt-11">上下拼接</p>
+        </div>
+        <div class="disabled-layout-2">
+          <p class="txt-11">主图在上</p>
+        </div>
+        <div class="disabled-layout-3">
+          <p class="txt-11">比例 原始</p>
+        </div>
+        <p class="txt-12">占比</p>
+        <p class="txt-13">50%</p>
+        <div class="disabled-proportion"></div>
+        <div class="disabled-proportion-2"></div>
+        <div class="disabled-proportion-3"></div>
+        <p class="txt-14">上传照片后，裁切与占比调节可用</p>
+      </div>
+      <div class="editor-tool">
+        <div class="tool-layout">
+          <p class="txt-16">布局</p>
+          <p class="txt-17">Layout</p>
+        </div>
+        <button type="button" class="tool-background" data-act="open:need">
+          <span class="txt-18">底图</span>
+          <span class="txt-19">Background</span>
+        </button>
+        <button type="button" class="tool-polka" data-act="open:need">
+          <span class="txt-18">波点</span>
+          <span class="txt-19">Polka Dot</span>
+        </button>
+        <button type="button" class="tool-live" data-act="open:need">
+          <span class="txt-18">实况</span>
+          <span class="txt-19">Live Photo</span>
+        </button>
+      </div>
+   </div></div>
+    <div class="foot" style="height:70px">
+      <div class="bottom-action">
+        <div class="preview-unavailable">
+          <p class="txt-15">上传照片后可预览</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="layout" data-title="布局" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <button type="button" class="logo" data-act="go:workspace" aria-label="我的创作"><img class="logo-in" src="assets/logo.png" alt="dooo0t"></button>
+        <button type="button" class="back-to" data-act="go:upload" aria-label="返回">
+          <img class="icon" src="assets/icon-1.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="download-artwork" data-act="done">
+          <span class="txt-20">下载</span>
+        </button>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+        <button type="button" class="upload-photo" data-act="open:picker">
+          <span class="txt-3">上传</span>
+        </button>
+      </div>
+      <div class="photo-preview">
+        <div class="canvas stage"></div>
+        <button type="button" class="undo" data-act="undo" aria-label="撤销">
+          <img class="icon-10" src="assets/icon-10.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="redo" data-act="redo" aria-label="重做">
+          <img class="icon-10" src="assets/icon-11.svg" width="24" height="24" alt="">
+        </button>
+        <div class="real-time" data-part="badge">
+          <p class="txt-21" data-text="badge">●  照片已就绪</p>
+        </div>
+      </div>
+      <div class="editing-controls">
+        <div class="layout-parameter">
+          <p class="txt-9">Layout / 布局</p>
+          <button type="button" class="crop-photo" data-act="open:crop">
+            <span class="txt-22">裁切  ⛶</span>
+          </button>
+          <button type="button" class="split-layout" data-act="open:split">
+            <span class="txt-23" data-text="splitLabel">▥  左右拼接</span>
+          </button>
+          <button type="button" class="photo-position" data-act="open:position">
+            <span class="txt-24" data-text="positionLabel">主图在左 ⌄</span>
+          </button>
+          <button type="button" class="aspect-ratio" data-act="open:ratio">
+            <span class="txt-25" data-text="ratioLabel">比例 原始</span>
+          </button>
+          <p class="txt-26">占比 ⌄</p>
+          <div class="proportion-track"></div>
+          <div class="proportion-fill" data-fill="percent"></div>
+          <div class="proportion-numeric"></div>
+          <p class="txt-27" data-text="proportionLabel">50%</p>
+          <div class="active-section">
+            <p class="txt-21">编辑中</p>
+          </div>
+          <div class="proportion-thumb-2">
+            <div class="proportion-offset"></div>
+            <div class="proportion-thumb" data-thumb="percent"></div>
+          </div>
+          <div class="slider adjust-photo" data-act="slide:percent" role="slider" tabindex="0" aria-label="主图占比">
+          </div>
+          <button type="button" class="decrease-layout" data-act="percent:-5">
+            <span class="txt-28">−</span>
+          </button>
+          <button type="button" class="increase-layout" data-act="percent:5">
+            <span class="txt-28">+</span>
+          </button>
+          <button type="button" class="browse-six" data-act="effects">
+            <span class="txt-29">六种波点效果 →</span>
+          </button>
+        </div>
+        <p class="txt-30" data-text="editorContext">布局 · 左右拼接</p>
+      </div>
+      <div class="editor-tool">
+        <button type="button" class="tool-layout-2" data-act="go:layout" aria-current="page">
+          <span class="current-tool"></span>
+          <span class="txt-16">布局</span>
+          <span class="txt-17">Layout</span>
+        </button>
+        <button type="button" class="tool-background" data-act="go:background">
+          <span class="txt-18">底图</span>
+          <span class="txt-19">Background</span>
+        </button>
+        <button type="button" class="tool-polka" data-act="go:dots">
+          <span class="txt-18">波点</span>
+          <span class="txt-19">Polka Dot</span>
+        </button>
+        <button type="button" class="tool-live" data-act="go:live">
+          <span class="txt-18">实况</span>
+          <span class="txt-19">Live Photo</span>
+        </button>
+      </div>
+   </div></div>
+    <div class="foot" style="height:70px">
+      <div class="bottom-action">
+        <button type="button" class="confirm-effect" data-act="go:dots">
+          <span class="txt-31">预览效果  →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="background" data-title="底图" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <button type="button" class="logo" data-act="go:workspace" aria-label="我的创作"><img class="logo-in" src="assets/logo.png" alt="dooo0t"></button>
+        <button type="button" class="back-to" data-act="go:layout" aria-label="返回">
+          <img class="icon" src="assets/icon-1.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="download-artwork" data-act="done">
+          <span class="txt-20">下载</span>
+        </button>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+        <button type="button" class="upload-photo" data-act="open:picker">
+          <span class="txt-3">上传</span>
+        </button>
+      </div>
+      <div class="photo-preview">
+        <div class="canvas stage"></div>
+        <button type="button" class="undo" data-act="undo" aria-label="撤销">
+          <img class="icon-10" src="assets/icon-10.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="redo" data-act="redo" aria-label="重做">
+          <img class="icon-10" src="assets/icon-11.svg" width="24" height="24" alt="">
+        </button>
+        <div class="real-time" data-part="badge">
+          <p class="txt-21" data-text="badge">●  纯色底图</p>
+        </div>
+      </div>
+      <div class="editing-controls">
+        <div class="layout-parameter">
+          <p class="txt-32">Background / 底图</p>
+          <button type="button" class="background-color" data-act="swatch:0" aria-label="Background color 0">
+            <span class="color-selected" data-show="bg0"></span>
+          </button>
+          <button type="button" class="background-color-2" data-act="swatch:1" aria-label="Background color 1">
+            <span class="color-selected" data-show="bg1" hidden></span>
+          </button>
+          <button type="button" class="background-color-3" data-act="swatch:2" aria-label="Background color 2">
+            <span class="color-selected" data-show="bg2" hidden></span>
+          </button>
+          <button type="button" class="background-color-4" data-act="swatch:3" aria-label="Background color 3">
+            <span class="color-selected" data-show="bg3" hidden></span>
+          </button>
+          <button type="button" class="background-color-5" data-act="swatch:4" aria-label="Background color 4">
+            <span class="color-selected" data-show="bg4" hidden></span>
+          </button>
+          <button type="button" class="background-color-6" data-act="swatch:5" aria-label="Background color 5">
+            <span class="color-selected" data-show="bg5" hidden></span>
+          </button>
+          <div class="active-section-2">
+            <p class="txt-21">编辑中</p>
+          </div>
+          <button type="button" class="bg-type" data-act="bgtype:solid">
+            <span class="txt-33">纯色</span>
+          </button>
+          <button type="button" class="bg-type-2" data-act="bgtype:gradient">
+            <span class="txt-34">渐变</span>
+          </button>
+          <button type="button" class="bg-type-3" data-act="bgtype:texture">
+            <span class="txt-34">纹理</span>
+          </button>
+          <p class="txt-35">选择纯色、渐变或纹理，实时预览底图风格</p>
+        </div>
+        <p class="txt-30" data-text="bgNote">底图 · 纯色 · 暖珊瑚粉</p>
+      </div>
+      <div class="editor-tool">
+        <button type="button" class="tool-layout-2" data-act="go:layout">
+          <span class="txt-18">布局</span>
+          <span class="txt-19">Layout</span>
+        </button>
+        <button type="button" class="tool-background" data-act="go:background" aria-current="page">
+          <span class="current-tool"></span>
+          <span class="txt-16">底图</span>
+          <span class="txt-17">Background</span>
+        </button>
+        <button type="button" class="tool-polka" data-act="go:dots">
+          <span class="txt-18">波点</span>
+          <span class="txt-19">Polka Dot</span>
+        </button>
+        <button type="button" class="tool-live" data-act="go:live">
+          <span class="txt-18">实况</span>
+          <span class="txt-19">Live Photo</span>
+        </button>
+      </div>
+   </div></div>
+    <div class="foot" style="height:70px">
+      <div class="bottom-action">
+        <button type="button" class="confirm-effect" data-act="go:dots">
+          <span class="txt-31">预览效果  →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="dots" data-title="波点" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <button type="button" class="logo" data-act="go:workspace" aria-label="我的创作"><img class="logo-in" src="assets/logo.png" alt="dooo0t"></button>
+        <button type="button" class="back-to" data-act="go:layout" aria-label="返回">
+          <img class="icon" src="assets/icon-1.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="open-preview" data-act="go:export">
+          <span class="txt-36">预览</span>
+        </button>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+      </div>
+      <div class="photo-preview-2">
+        <div class="canvas stage-2"></div>
+        <button type="button" class="undo-2" data-act="undo" aria-label="撤销">
+          <img class="icon-10" src="assets/icon-10.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="redo-2" data-act="redo" aria-label="重做">
+          <img class="icon-10" src="assets/icon-11.svg" width="24" height="24" alt="">
+        </button>
+        <div class="real-time-2" data-part="badge">
+          <p class="txt-21" data-text="badge">●  实时预览</p>
+        </div>
+        <div class="random-comparison">
+          <div class="random-result" data-show="randomTouched" hidden>
+            <button type="button" class="show-generation" data-act="gen:before">
+              <span class="txt-37">生成前</span>
+              <span class="selected-comparison" data-show="showRandomBefore" hidden></span>
+            </button>
+            <button type="button" class="show-generation-2" data-act="gen:after">
+              <span class="txt-37">生成后</span>
+              <span class="selected-comparison" data-show="showRandomAfter"></span>
+            </button>
+          </div>
+        </div>
+        <div class="local-eraser" data-show="erasing" hidden>
+          <button type="button" class="erase-zone" data-act="erase:0" aria-label="点按擦除">
+            <span class="region-handle">
+              <span class="txt-38">点按擦除</span>
+            </span>
+          </button>
+          <button type="button" class="erase-zone-2" data-act="erase:1" aria-label="点按擦除">
+            <span class="region-handle">
+              <span class="txt-38">点按擦除</span>
+            </span>
+          </button>
+          <button type="button" class="erase-zone-3" data-act="erase:2" aria-label="点按擦除">
+            <span class="region-handle">
+              <span class="txt-38">点按擦除</span>
+            </span>
+          </button>
+          <button type="button" class="finish-local" data-act="eraser">
+            <span class="txt-39">完成擦除</span>
+          </button>
+          <button type="button" class="restore-local" data-act="restore">
+            <span class="txt-39">恢复</span>
+          </button>
+        </div>
+      </div>
+      <div class="editing-controls-2">
+        <p class="txt-40">形状</p>
+        <button type="button" class="select-shape" data-act="shape:circle">
+          <span class="txt-41">圆形</span>
+          <span class="selected-circle" data-show="circle"></span>
+          <span class="shape-effect">
+            <span class="circle-sample"></span>
+            <span class="circle-sample-2"></span>
+            <span class="circle-sample-3"></span>
+            <span class="circle-sample-4"></span>
+          </span>
+        </button>
+        <button type="button" class="select-shape-2" data-act="shape:square">
+          <span class="txt-41">方形</span>
+          <span class="selected-circle" data-show="square" hidden></span>
+          <span class="shape-effect-2">
+            <span class="square-sample"></span>
+            <span class="square-sample-2"></span>
+            <span class="square-sample-3"></span>
+            <span class="square-sample-4"></span>
+          </span>
+        </button>
+        <button type="button" class="select-shape-3" data-act="shape:diamond">
+          <span class="txt-41">菱形</span>
+          <span class="selected-circle" data-show="diamond" hidden></span>
+          <span class="shape-effect-2">
+            <span class="diamond-sample"></span>
+            <span class="diamond-sample-2"></span>
+            <span class="diamond-sample-3"></span>
+            <span class="diamond-sample-4"></span>
+          </span>
+        </button>
+        <p class="txt-42">分布</p>
+        <button type="button" class="select-distribution" data-act="dist:random">
+          <span class="txt-43">随机</span>
+          <span class="selected-random" data-show="random"></span>
+          <span class="distribution-effect">
+            <span class="distribution-point"></span>
+            <span class="distribution-point-2"></span>
+            <span class="distribution-point-3"></span>
+            <span class="distribution-point-4"></span>
+            <span class="distribution-point-5"></span>
+            <span class="distribution-point-6"></span>
+            <span class="distribution-point-7"></span>
+            <span class="distribution-point-8"></span>
+            <span class="distribution-point-9"></span>
+          </span>
+        </button>
+        <button type="button" class="select-distribution-2" data-act="dist:grid">
+          <span class="txt-43">均匀</span>
+          <span class="selected-random" data-show="grid" hidden></span>
+          <span class="distribution-effect">
+            <span class="distribution-point-10"></span>
+            <span class="distribution-point-11"></span>
+            <span class="distribution-point-12"></span>
+            <span class="distribution-point-13"></span>
+            <span class="distribution-point-14"></span>
+            <span class="distribution-point-15"></span>
+            <span class="distribution-point-16"></span>
+            <span class="distribution-point-17"></span>
+            <span class="distribution-point-18"></span>
+          </span>
+        </button>
+        <div class="parameter-size">
+          <p class="txt-44">点大小</p>
+          <div class="current-value"></div>
+          <p class="txt-45" data-text="sizeLabel">28</p>
+          <button type="button" class="decrease-size" data-act="size:-4">
+            <span class="txt-46">−</span>
+          </button>
+          <button type="button" class="increase-size" data-act="size:4">
+            <span class="txt-46">+</span>
+          </button>
+          <div class="slider adjust-size" data-act="slide:size" role="slider" tabindex="0" aria-label="点大小">
+            <span class="track"></span>
+            <span class="progress" data-fill="size"></span>
+            <span class="slider-position">
+              <span class="bound-progress"></span>
+              <span class="thumb" data-thumb="size"></span>
+            </span>
+          </div>
+        </div>
+        <div class="parameter-difference">
+          <p class="txt-44">大小差异</p>
+          <div class="current-value"></div>
+          <p class="txt-45" data-text="differenceLabel">0</p>
+          <button type="button" class="decrease-size" data-act="difference:-10">
+            <span class="txt-46">−</span>
+          </button>
+          <button type="button" class="increase-size" data-act="difference:10">
+            <span class="txt-46">+</span>
+          </button>
+          <div class="slider adjust-size" data-act="slide:difference" role="slider" tabindex="0" aria-label="大小差异">
+            <span class="track"></span>
+            <span class="progress-2" data-fill="difference"></span>
+            <span class="slider-position-2">
+              <span class="bound-progress-2"></span>
+              <span class="thumb-2" data-thumb="difference"></span>
+            </span>
+          </div>
+        </div>
+        <div class="parameter-count">
+          <p class="txt-44">点数量</p>
+          <div class="current-value"></div>
+          <p class="txt-45" data-text="countLabel">18</p>
+          <button type="button" class="decrease-size" data-act="count:-6">
+            <span class="txt-46">−</span>
+          </button>
+          <button type="button" class="increase-size" data-act="count:6">
+            <span class="txt-46">+</span>
+          </button>
+          <div class="slider adjust-size" data-act="slide:count" role="slider" tabindex="0" aria-label="点数量">
+            <span class="track"></span>
+            <span class="progress-3" data-fill="count"></span>
+            <span class="slider-position-3">
+              <span class="bound-progress-3"></span>
+              <span class="thumb-3" data-thumb="count"></span>
+            </span>
+          </div>
+        </div>
+        <button type="button" class="randomize-dots" data-act="random">
+          <span class="txt-47">⤨  随机一下</span>
+        </button>
+        <button type="button" class="enable-eraser" data-act="eraser">
+          <span class="txt-47">▱  橡皮擦</span>
+          <span class="eraser-selected" data-show="erasing" hidden></span>
+        </button>
+        <p class="txt-48" data-show="erasing" hidden>局部擦除中 · 点按照片虚线区域</p>
+        <div class="selection-parameters"></div>
+        <div class="parameters-actions"></div>
+      </div>
+      <div class="editor-tool-2">
+        <button type="button" class="tool-layout-2" data-act="go:layout">
+          <span class="txt-18">布局</span>
+          <span class="txt-19">Layout</span>
+        </button>
+        <button type="button" class="tool-background" data-act="go:background">
+          <span class="txt-18">底图</span>
+          <span class="txt-19">Background</span>
+        </button>
+        <button type="button" class="tool-polka-2" data-act="go:dots" aria-current="page">
+          <span class="txt-16">波点</span>
+          <span class="txt-17">Polka Dot</span>
+        </button>
+        <button type="button" class="tool-live" data-act="go:live">
+          <span class="txt-18">实况</span>
+          <span class="txt-19">Live Photo</span>
+        </button>
+      </div>
+   </div></div>
+    <div class="foot" style="height:68px">
+      <div class="bottom-action-2">
+        <button type="button" class="confirm-effect" data-act="go:live">
+          <span class="txt-31">确认效果  ✓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="live" data-title="实况" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <button type="button" class="logo" data-act="go:workspace" aria-label="我的创作"><img class="logo-in" src="assets/logo.png" alt="dooo0t"></button>
+        <button type="button" class="back-to" data-act="go:dots" aria-label="返回">
+          <img class="icon" src="assets/icon-1.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="open-preview" data-act="go:export">
+          <span class="txt-36">预览</span>
+        </button>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+      </div>
+      <div class="photo-preview-2">
+        <div class="canvas stage-2"></div>
+        <button type="button" class="undo-2" data-act="undo" aria-label="撤销">
+          <img class="icon-10" src="assets/icon-10.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="redo-2" data-act="redo" aria-label="重做">
+          <img class="icon-10" src="assets/icon-11.svg" width="24" height="24" alt="">
+        </button>
+        <div class="real-time-2" data-part="badge">
+          <p class="txt-21" data-text="badge">●  即时预览</p>
+        </div>
+      </div>
+      <div class="editing-controls-3">
+        <p class="txt-49">让这一刻，动起来。</p>
+        <p class="txt-50">分别控制波点与原图的动态效果</p>
+        <button type="button" class="toggle-livedots" data-act="live:dots">
+          <span class="txt-51">波点实况</span>
+          <span class="txt-52">波点轻轻流动，保留你的创意</span>
+          <span class="switch-track">
+            <span class="off-thumb"></span>
+          </span>
+          <span class="switch-on" data-show="liveDots">
+            <span class="on-thumb"></span>
+          </span>
+          <span class="txt-53">已关闭</span>
+          <span class="enabled-state" data-show="liveDots">
+            <span class="txt-54">已开启</span>
+          </span>
+        </button>
+        <button type="button" class="toggle-liveoriginal" data-act="live:original">
+          <span class="txt-51">原图实况</span>
+          <span class="txt-52">播放照片拍摄时的原始动态</span>
+          <span class="switch-track">
+            <span class="off-thumb"></span>
+          </span>
+          <span class="switch-on" data-show="liveOriginal" hidden>
+            <span class="on-thumb"></span>
+          </span>
+          <span class="txt-53">已关闭</span>
+          <span class="enabled-state" data-show="liveOriginal" hidden>
+            <span class="txt-54">已开启</span>
+          </span>
+        </button>
+        <button type="button" class="play-live" data-act="play">
+          <span class="txt-55" data-text="playLabel">▷  预览动态效果</span>
+        </button>
+      </div>
+      <div class="editor-tool-3">
+        <button type="button" class="tool-layout-2" data-act="go:layout">
+          <span class="txt-18">布局</span>
+          <span class="txt-19">Layout</span>
+        </button>
+        <button type="button" class="tool-background" data-act="go:background">
+          <span class="txt-18">底图</span>
+          <span class="txt-19">Background</span>
+        </button>
+        <button type="button" class="tool-polka" data-act="go:dots">
+          <span class="txt-18">波点</span>
+          <span class="txt-19">Polka Dot</span>
+        </button>
+        <button type="button" class="tool-live-2" data-act="go:live" aria-current="page">
+          <span class="txt-16">实况</span>
+          <span class="txt-17">Live Photo</span>
+        </button>
+      </div>
+   </div></div>
+    <div class="foot" style="height:70px">
+      <div class="bottom-action">
+        <button type="button" class="confirm-effect" data-act="apply">
+          <span class="txt-31">确认效果  ✓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="export" data-title="效果预览" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <button type="button" class="logo" data-act="go:workspace" aria-label="我的创作"><img class="logo-in" src="assets/logo.png" alt="dooo0t"></button>
+        <button type="button" class="back-to" data-act="go:live" aria-label="返回">
+          <img class="icon" src="assets/icon-1.svg" width="24" height="24" alt="">
+        </button>
+        <p class="txt-56">效果预览</p>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+      </div>
+      <div class="photo-preview-3">
+        <div class="canvas stage-2"></div>
+        <button type="button" class="undo-2" data-act="undo" aria-label="撤销">
+          <img class="icon-10" src="assets/icon-10.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="redo-2" data-act="redo" aria-label="重做">
+          <img class="icon-10" src="assets/icon-11.svg" width="24" height="24" alt="">
+        </button>
+        <div class="real-time-2" data-part="badge">
+          <p class="txt-21" data-text="badge">●  即时预览</p>
+        </div>
+      </div>
+      <div class="editing-controls-4">
+        <div class="compare-segmented">
+          <button type="button" class="show-before" data-act="compare:before">
+            <span class="active-compare" data-show="beforeSelected" hidden></span>
+            <span class="txt-57">编辑前</span>
+          </button>
+          <button type="button" class="show-after" data-act="compare:after">
+            <span class="active-compare" data-show="afterSelected"></span>
+            <span class="txt-57">编辑后</span>
+          </button>
+        </div>
+        <div class="artwork-status">
+          <p class="txt-58">我的创作 01</p>
+          <p class="txt-59">拼接照片  ·  波点效果  ·  静态照片</p>
+          <p class="txt-60" data-text="artStatus">●  待导出</p>
+          <div class="live-metadata" data-show="liveDots">
+            <p class="txt-61">拼接照片  ·  波点效果  ·  Live Photo</p>
+          </div>
+          <div class="live-metadata" data-show="liveOriginal" hidden>
+            <p class="txt-61">拼接照片  ·  波点效果  ·  Live Photo</p>
+          </div>
+        </div>
+        <button type="button" class="return-to" data-act="go:dots">
+          <span class="txt-55">←  返回编辑</span>
+        </button>
+        <p class="txt-62">原始画质   ·   静态照片</p>
+        <div class="live-export" data-show="liveDots">
+          <p class="txt-63">原始画质   ·   保留实况效果</p>
+        </div>
+        <div class="live-export" data-show="liveOriginal" hidden>
+          <p class="txt-63">原始画质   ·   保留实况效果</p>
+        </div>
+      </div>
+      <h1 class="txt-64">一点灵感，完成了。</h1>
+      <p class="txt-65">你的创意已经准备好</p>
+   </div></div>
+    <div class="foot" style="height:70px">
+      <div class="bottom-action">
+        <button type="button" class="confirm-effect" data-act="done">
+          <span class="txt-31">模拟导出  ↓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="workspace" data-title="我的创作" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <img class="logo" src="assets/logo.png" alt="dooo0t">
+        <button type="button" class="open-preview" data-act="go:export">
+          <span class="txt-36">预览</span>
+        </button>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+      </div>
+      <div class="photo-preview-4">
+        <div class="canvas stage-2"></div>
+        <button type="button" class="undo-2" data-act="undo" aria-label="撤销">
+          <img class="icon-10" src="assets/icon-10.svg" width="24" height="24" alt="">
+        </button>
+        <button type="button" class="redo-2" data-act="redo" aria-label="重做">
+          <img class="icon-10" src="assets/icon-11.svg" width="24" height="24" alt="">
+        </button>
+        <div class="real-time-2" data-part="badge">
+          <p class="txt-21" data-text="badge">●  即时预览</p>
+        </div>
+      </div>
+      <div class="editing-controls-5">
+        <h1 class="txt-66">把日常，变成一点灵感。</h1>
+        <p class="txt-67">选一个工具，照片会随你的想法变化</p>
+        <button type="button" class="tool-layout-3" data-act="go:layout">
+          <span class="txt-68">布局</span>
+          <span class="txt-69">拼接 · 位置 · 裁切</span>
+          <span class="split-left"></span>
+          <span class="split-right"></span>
+        </button>
+        <button type="button" class="tool-background-2" data-act="go:background">
+          <span class="txt-68">底图</span>
+          <span class="txt-69">类型 · 颜色</span>
+          <span class="background-colors">
+            <span class="paper-swatch"></span>
+          </span>
+        </button>
+        <button type="button" class="tool-polka-3" data-act="go:dots">
+          <span class="txt-68">波点</span>
+          <span class="txt-69">形状 · 分布 · 参数</span>
+          <span class="dot-tool"></span>
+          <span class="dot-tool-2"></span>
+          <span class="dot-tool-3"></span>
+        </button>
+        <button type="button" class="tool-live-3" data-act="go:live">
+          <span class="txt-68">实况</span>
+          <span class="txt-69">让波点动起来</span>
+          <span class="live-symbol">
+            <span class="txt-70">▷</span>
+          </span>
+        </button>
+      </div>
+      <p class="txt-71">我的创作 01</p>
+   </div></div>
+    <div class="foot" style="height:70px">
+      <div class="bottom-action">
+        <button type="button" class="confirm-effect" data-act="go:dots">
+          <span class="txt-31">开始创作  →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="effects" data-title="六种波点效果" hidden>
+   <div class="scroll"><div class="body">
+      <div class="top-bar">
+        <p class="txt">9:41</p>
+        <img class="logo" src="assets/logo.png" alt="dooo0t">
+        <button type="button" class="back-to" data-act="go:layout" aria-label="Return to Layout">
+          <img class="icon" src="assets/icon-1.svg" width="24" height="24" alt="">
+        </button>
+        <div class="status-bar">
+          <img class="icon-2" src="assets/icon-2.svg" width="3" height="5" alt="">
+          <img class="icon-3" src="assets/icon-3.svg" width="3" height="8" alt="">
+          <img class="icon-4" src="assets/icon-4.svg" width="3" height="11" alt="">
+          <img class="icon-5" src="assets/icon-5.svg" width="3" height="14" alt="">
+          <img class="icon-6" src="assets/icon-6.svg" width="16" height="11" alt="">
+          <img class="icon-7" src="assets/icon-7.svg" width="21" height="12" alt="">
+          <img class="icon-8" src="assets/icon-8.svg" width="15" height="7" alt="">
+          <img class="icon-9" src="assets/icon-9.svg" width="1" height="5" alt="">
+        </div>
+      </div>
+      <div class="effects-comparison">
+        <div class="introduction">
+          <p class="txt-72">SIX DOT EFFECTS</p>
+          <h1 class="txt-73">六种波点效果</h1>
+          <p class="txt-74">用同一张照片，对比不同的形状和分布。</p>
+        </div>
+        <div class="six-effect">
+          <div class="random-row">
+            <button type="button" class="circle-random" data-act="effect:circle:random">
+              <span class="unchanged-source">
+                <span class="random-dot">
+                  <span class="circle-dot"></span>
+                  <span class="circle-dot-2"></span>
+                  <span class="circle-dot-3"></span>
+                  <span class="circle-dot-4"></span>
+                  <span class="circle-dot-5"></span>
+                  <span class="circle-dot-6"></span>
+                  <span class="circle-dot-7"></span>
+                  <span class="circle-dot-8"></span>
+                  <span class="circle-dot-9"></span>
+                  <span class="circle-dot-10"></span>
+                  <span class="circle-dot-11"></span>
+                  <span class="circle-dot-12"></span>
+                  <span class="circle-dot-13"></span>
+                  <span class="circle-dot-14"></span>
+                  <span class="circle-dot-15"></span>
+                  <span class="circle-dot-16"></span>
+                  <span class="circle-dot-17"></span>
+                  <span class="circle-dot-18"></span>
+                </span>
+              </span>
+              <span class="txt-75">Circle</span>
+              <span class="txt-76">+ Random</span>
+              <span class="unselected-radio"></span>
+              <span class="selected-state" data-show="Six Effects/Circle-Random">
+                <span class="selected-radio"></span>
+              </span>
+            </button>
+            <button type="button" class="square-random" data-act="effect:square:random">
+              <span class="unchanged-source">
+                <span class="random-dot">
+                  <span class="square-dot"></span>
+                  <span class="square-dot-2"></span>
+                  <span class="square-dot-3"></span>
+                  <span class="square-dot-4"></span>
+                  <span class="square-dot-5"></span>
+                  <span class="square-dot-6"></span>
+                  <span class="square-dot-7"></span>
+                  <span class="square-dot-8"></span>
+                  <span class="square-dot-9"></span>
+                  <span class="square-dot-10"></span>
+                  <span class="square-dot-11"></span>
+                  <span class="square-dot-12"></span>
+                  <span class="square-dot-13"></span>
+                  <span class="square-dot-14"></span>
+                  <span class="square-dot-15"></span>
+                  <span class="square-dot-16"></span>
+                  <span class="square-dot-17"></span>
+                  <span class="square-dot-18"></span>
+                </span>
+              </span>
+              <span class="txt-75">Square</span>
+              <span class="txt-76">+ Random</span>
+              <span class="unselected-radio"></span>
+              <span class="selected-state" data-show="Six Effects/Square-Random" hidden>
+                <span class="selected-radio"></span>
+              </span>
+            </button>
+            <button type="button" class="diamond-random" data-act="effect:diamond:random">
+              <span class="unchanged-source">
+                <span class="random-dot">
+                  <span class="diamond-dot"></span>
+                  <span class="diamond-dot-2"></span>
+                  <span class="diamond-dot-3"></span>
+                  <span class="diamond-dot-4"></span>
+                  <span class="diamond-dot-5"></span>
+                  <span class="diamond-dot-6"></span>
+                  <span class="diamond-dot-7"></span>
+                  <span class="diamond-dot-8"></span>
+                  <span class="diamond-dot-9"></span>
+                  <span class="diamond-dot-10"></span>
+                  <span class="diamond-dot-11"></span>
+                  <span class="diamond-dot-12"></span>
+                  <span class="diamond-dot-13"></span>
+                  <span class="diamond-dot-14"></span>
+                  <span class="diamond-dot-15"></span>
+                  <span class="diamond-dot-16"></span>
+                  <span class="diamond-dot-17"></span>
+                  <span class="diamond-dot-18"></span>
+                </span>
+              </span>
+              <span class="txt-75">Diamond</span>
+              <span class="txt-76">+ Random</span>
+              <span class="unselected-radio"></span>
+              <span class="selected-state" data-show="Six Effects/Diamond-Random" hidden>
+                <span class="selected-radio"></span>
+              </span>
+            </button>
+          </div>
+          <div class="uniform-row">
+            <button type="button" class="circle-random" data-act="effect:circle:grid">
+              <span class="unchanged-source">
+                <span class="random-dot">
+                  <span class="circle-dot-19"></span>
+                  <span class="circle-dot-20"></span>
+                  <span class="circle-dot-21"></span>
+                  <span class="circle-dot-22"></span>
+                  <span class="circle-dot-23"></span>
+                  <span class="circle-dot-24"></span>
+                  <span class="circle-dot-25"></span>
+                  <span class="circle-dot-26"></span>
+                  <span class="circle-dot-27"></span>
+                  <span class="circle-dot-28"></span>
+                  <span class="circle-dot-29"></span>
+                  <span class="circle-dot-30"></span>
+                  <span class="circle-dot-31"></span>
+                  <span class="circle-dot-32"></span>
+                  <span class="circle-dot-33"></span>
+                  <span class="circle-dot-34"></span>
+                  <span class="circle-dot-35"></span>
+                  <span class="circle-dot-36"></span>
+                </span>
+              </span>
+              <span class="txt-75">Circle</span>
+              <span class="txt-76">+ Uniform</span>
+              <span class="unselected-radio"></span>
+              <span class="selected-state" data-show="Six Effects/Circle-Uniform" hidden>
+                <span class="selected-radio"></span>
+              </span>
+            </button>
+            <button type="button" class="square-random" data-act="effect:square:grid">
+              <span class="unchanged-source">
+                <span class="random-dot">
+                  <span class="square-dot-19"></span>
+                  <span class="square-dot-20"></span>
+                  <span class="square-dot-21"></span>
+                  <span class="square-dot-22"></span>
+                  <span class="square-dot-23"></span>
+                  <span class="square-dot-24"></span>
+                  <span class="square-dot-25"></span>
+                  <span class="square-dot-26"></span>
+                  <span class="square-dot-27"></span>
+                  <span class="square-dot-28"></span>
+                  <span class="square-dot-29"></span>
+                  <span class="square-dot-30"></span>
+                  <span class="square-dot-31"></span>
+                  <span class="square-dot-32"></span>
+                  <span class="square-dot-33"></span>
+                  <span class="square-dot-34"></span>
+                  <span class="square-dot-35"></span>
+                  <span class="square-dot-36"></span>
+                </span>
+              </span>
+              <span class="txt-75">Square</span>
+              <span class="txt-76">+ Uniform</span>
+              <span class="unselected-radio"></span>
+              <span class="selected-state" data-show="Six Effects/Square-Uniform" hidden>
+                <span class="selected-radio"></span>
+              </span>
+            </button>
+            <button type="button" class="diamond-random" data-act="effect:diamond:grid">
+              <span class="unchanged-source">
+                <span class="random-dot">
+                  <span class="diamond-dot-19"></span>
+                  <span class="diamond-dot-20"></span>
+                  <span class="diamond-dot-21"></span>
+                  <span class="diamond-dot-22"></span>
+                  <span class="diamond-dot-23"></span>
+                  <span class="diamond-dot-24"></span>
+                  <span class="diamond-dot-25"></span>
+                  <span class="diamond-dot-26"></span>
+                  <span class="diamond-dot-27"></span>
+                  <span class="diamond-dot-28"></span>
+                  <span class="diamond-dot-29"></span>
+                  <span class="diamond-dot-30"></span>
+                  <span class="diamond-dot-31"></span>
+                  <span class="diamond-dot-32"></span>
+                  <span class="diamond-dot-33"></span>
+                  <span class="diamond-dot-34"></span>
+                  <span class="diamond-dot-35"></span>
+                  <span class="diamond-dot-36"></span>
+                </span>
+              </span>
+              <span class="txt-75">Diamond</span>
+              <span class="txt-76">+ Uniform</span>
+              <span class="unselected-radio"></span>
+              <span class="selected-state" data-show="Six Effects/Diamond-Uniform" hidden>
+                <span class="selected-radio"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+   </div></div>
+    <div class="foot" style="height:96px">
+      <div class="bottom-action-3">
+        <p class="txt-77">确认后，可继续调整波点参数。</p>
+        <button type="button" class="confirm-selection" data-act="useEffect">
+          <span class="txt-78">确认并编辑 →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <div class="dim" data-act="close" hidden></div>
+  <div class="sheets">
+    <div class="sheet" id="sheet-need" role="dialog" aria-label="先选一张照片吧" style="width:342px;height:245px;border-radius:24px" hidden>
+        <h1 class="txt-79">先选一张照片吧</h1>
+        <p class="txt-80">照片就绪后，即可使用四类编辑工具。</p>
+        <button type="button" class="choose-photo-2" data-act="open:picker">
+          <span class="txt-81">选择照片</span>
+        </button>
+        <button type="button" class="dismiss-upload" data-act="close">
+          <span class="txt-82">稍后再说</span>
+        </button>
+    </div>
+    <div class="sheet bottom" id="sheet-picker" role="dialog" aria-label="选择照片" style="width:390px;height:640px;border-radius:26px" hidden>
+        <div class="sheet-handle"></div>
+        <button type="button" class="cancel-photo" data-act="close">
+          <span class="txt-83">取消</span>
+        </button>
+        <p class="txt-84">选择照片</p>
+        <p class="txt-85">最近照片</p>
+        <p class="txt-86">演示相册 · 1 张</p>
+        <button type="button" class="select-sample" data-act="pickPhoto">
+          <span class="selected-photo" data-show="albumSelected" hidden></span>
+          <span class="selected-photo-2" data-show="albumSelected" hidden>
+            <span class="txt-87">1</span>
+          </span>
+        </button>
+        <p class="txt-88">日常的一点灵感</p>
+        <p class="txt-89">点击照片选中，再确认上传</p>
+        <div class="picker-divider"></div>
+        <p class="txt-90">仅使用演示照片，不读取本机相册。</p>
+        <p class="txt-91" data-text="albumSelectionLabel">尚未选择照片</p>
+        <div class="upload-confirmation">
+          <p class="txt-92">请先选择照片</p>
+        </div>
+        <button type="button" class="confirm-selected" data-act="usePhoto" data-show="albumSelected" hidden>
+          <span class="txt-93">确认上传 1 张照片</span>
+        </button>
+    </div>
+    <div class="sheet" id="sheet-crop" role="dialog" aria-label="裁切" style="width:342px;height:450px;border-radius:24px" hidden>
+        <h1 class="txt-94">裁切</h1>
+        <div class="crop-image">
+          <div class="crop-guide">
+            <div class="crop-vertical"></div>
+            <div class="crop-horizontal"></div>
+            <div class="crop-vertical-2"></div>
+            <div class="crop-horizontal-2"></div>
+          </div>
+        </div>
+        <p class="txt-95">保留画面中心 · 1 : 1</p>
+        <button type="button" class="apply-crop" data-act="crop">
+          <span class="txt-96">确认裁切</span>
+        </button>
+    </div>
+    <div class="sheet" id="sheet-split" role="dialog" aria-label="拼接方式" style="width:342px;height:270px;border-radius:24px" hidden>
+        <p class="txt-97">拼接方式</p>
+        <p class="txt-98">保留照片与波点，随时切换构图</p>
+        <button type="button" class="choose-composition" data-act="split:side">
+          <span class="txt-99">左右拼接</span>
+        </button>
+        <button type="button" class="choose-composition-2" data-act="split:single">
+          <span class="txt-99">单图</span>
+        </button>
+        <button type="button" class="cancel-layout" data-act="close">
+          <span class="txt-100">取消</span>
+        </button>
+        <p class="txt-101" data-text="splitLabel">▥  左右拼接</p>
+        <button type="button" class="choose-vertical" data-act="split:stack">
+          <span class="txt-102">上下拼接</span>
+        </button>
+    </div>
+    <div class="sheet" id="sheet-position" role="dialog" aria-label="主图位置" style="width:342px;height:352px;border-radius:24px" hidden>
+        <h1 class="txt-103">主图位置</h1>
+        <p class="txt-104">先看构图，再选择照片放在哪里</p>
+        <button type="button" class="choose-photoleft" data-act="pos:left">
+          <span class="position-visual">
+            <span class="photo-region"></span>
+          </span>
+          <span class="txt-105">主图在左</span>
+          <span class="selected-position" data-show="photoLeft"></span>
+        </button>
+        <button type="button" class="choose-photoright" data-act="pos:right">
+          <span class="position-visual">
+            <span class="photo-region-2"></span>
+          </span>
+          <span class="txt-105">主图在右</span>
+          <span class="selected-position" data-show="photoRight" hidden></span>
+        </button>
+        <button type="button" class="choose-phototop" data-act="pos:top">
+          <span class="position-visual">
+            <span class="photo-region-3"></span>
+          </span>
+          <span class="txt-105">主图在上</span>
+          <span class="selected-position" data-show="photoTop" hidden></span>
+        </button>
+        <button type="button" class="choose-photobottom" data-act="pos:bottom">
+          <span class="position-visual">
+            <span class="photo-region-4"></span>
+          </span>
+          <span class="txt-105">主图在下</span>
+          <span class="selected-position" data-show="photoBottom" hidden></span>
+        </button>
+        <button type="button" class="cancel-photo-2" data-act="close">
+          <span class="txt-106">取消</span>
+        </button>
+    </div>
+    <div class="sheet" id="sheet-ratio" role="dialog" aria-label="画面比例" style="width:342px;height:270px;border-radius:24px" hidden>
+        <p class="txt-97">画面比例</p>
+        <p class="txt-107">选择后，照片区域同步裁切预览</p>
+        <button type="button" class="choose-ratio" data-act="ratio:原始">
+          <span class="txt-108">原始</span>
+        </button>
+        <button type="button" class="choose-ratio-2" data-act="ratio:1:1">
+          <span class="txt-108">1 : 1</span>
+        </button>
+        <button type="button" class="choose-ratio-3" data-act="ratio:4:5">
+          <span class="txt-108">4 : 5</span>
+        </button>
+        <button type="button" class="cancel-layout" data-act="close">
+          <span class="txt-100">取消</span>
+        </button>
+        <p class="txt-101" data-text="ratioLabel">比例 原始</p>
+    </div>
+    <div class="sheet" id="sheet-percent" role="dialog" aria-label="主图占比" style="width:342px;height:270px;border-radius:24px" hidden>
+        <p class="txt-97">主图占比</p>
+        <p class="txt-107">选一个比例，照片与底图区域立即响应</p>
+        <button type="button" class="choose-ratio" data-act="setPercent:35">
+          <span class="txt-108">35%</span>
+        </button>
+        <button type="button" class="choose-ratio-2" data-act="setPercent:50">
+          <span class="txt-108">50%</span>
+        </button>
+        <button type="button" class="choose-ratio-3" data-act="setPercent:65">
+          <span class="txt-108">65%</span>
+        </button>
+        <button type="button" class="cancel-layout" data-act="close">
+          <span class="txt-100">取消</span>
+        </button>
+        <p class="txt-101" data-text="proportionLabel">50%</p>
+    </div>
+    <div class="sheet" id="sheet-off" role="dialog" aria-label="先开启一个实况效果" style="width:342px;height:224px;border-radius:24px" hidden>
+        <h1 class="txt-109">先开启一个实况效果</h1>
+        <p class="txt-110">打开波点实况或原图实况，再预览动态。</p>
+        <button type="button" class="dismiss-live" data-act="close">
+          <span class="txt-96">知道了</span>
+        </button>
+    </div>
+    <div class="sheet" id="sheet-done" role="dialog" aria-label="导出演示完成" style="width:342px;height:310px;border-radius:24px" hidden>
+        <div class="success-badge"></div>
+        <h1 class="txt-111">✓</h1>
+        <h1 class="txt-112">导出演示完成</h1>
+        <p class="txt-113">这是原型演示，不会下载图片。</p>
+        <button type="button" class="finish-export" data-act="close">
+          <span class="txt-96">完成</span>
+        </button>
+        <button type="button" class="continue-editing" data-act="go:dots">
+          <span class="txt-96">返回编辑</span>
+        </button>
+        <p class="txt-114">完成演示，或返回继续编辑</p>
+    </div>
+  </div>
+  <div class="home"></div>
+</div>
+<script src="js/dots.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

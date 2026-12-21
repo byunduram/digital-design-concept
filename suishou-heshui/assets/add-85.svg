@@ -1,0 +1,19 @@
+<svg width="102" height="93" viewBox="0 0 102 93" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.4" d="M40.34 92.35C62.61 92.35 80.67 88.54 80.67 83.85C80.67 79.17 62.61 75.36 40.34 75.36C18.06 75.36 0 79.17 0 83.85C0 88.54 18.06 92.35 40.34 92.35Z" fill="#D3C4AA"/>
+<path d="M67.93 20.17H80.67C93.41 20.17 97.65 28.66 93.41 45.64C91.99 56.96 83.5 61.92 67.93 60.5" stroke-width="12.74" stroke="#CFB890"/>
+<path d="M67.93 22.29H80.67C87.75 22.29 89.87 30.07 87.04 45.64C87.04 51.3 81.38 54.13 70.06 54.13" stroke-width="6.37" stroke="#FFF4DD"/>
+<path d="M4.25 9.55H72.18V64.75C72.18 77.49 60.86 83.85 38.21 83.85C15.57 83.85 4.25 77.49 4.25 64.75V9.55Z" fill="url(#s0)" stroke-width="2.55" stroke="#FFFCED"/>
+<path d="M38.21 18.04C56.97 18.04 72.18 14.24 72.18 9.55C72.18 4.86 56.97 1.06 38.21 1.06C19.45 1.06 4.25 4.86 4.25 9.55C4.25 14.24 19.45 18.04 38.21 18.04Z" fill="#FFF8E4" stroke-width="2.12" stroke="#CFB891"/>
+<path d="M38.21 16.77C52.28 16.77 63.69 14.49 63.69 11.68C63.69 8.86 52.28 6.58 38.21 6.58C24.14 6.58 12.74 8.86 12.74 11.68C12.74 14.49 24.14 16.77 38.21 16.77Z" fill="#D4C39B"/>
+<g opacity="0.8">
+<path d="M16.98 26.54V58.38Z" fill="black"/>
+<path d="M16.98 26.54V58.38" stroke-width="5.31" stroke-linecap="round" stroke="white"/>
+</g>
+<defs>
+<linearGradient id="s0" x1="4.25" y1="9.55" x2="64.63" y2="78.57" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFEF3"/>
+<stop offset="0.65" stop-color="#F2E6CB"/>
+<stop offset="1" stop-color="#D6BD96"/>
+</linearGradient>
+</defs>
+</svg>

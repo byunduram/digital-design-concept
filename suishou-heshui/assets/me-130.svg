@@ -1,0 +1,38 @@
+<svg width="355.8" height="219.4" viewBox="0 0 355.8 219.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(3.4 4.4)"><path opacity="0.45" d="M326 0H22C9.85 0 0 9.85 0 22V192C0 204.15 9.85 214 22 214H326C338.15 214 348 204.15 348 192V22C348 9.85 338.15 0 326 0Z" fill="#A9CFE9"/></g>
+<g transform="translate(0 0)"><path d="M332.4 0.4H22.4C10.25 0.4 0.4 10.25 0.4 22.4V192.4C0.4 204.55 10.25 214.4 22.4 214.4H332.4C344.55 214.4 354.4 204.55 354.4 192.4V22.4C354.4 10.25 344.55 0.4 332.4 0.4Z" fill="white" stroke-width="0.8" stroke="white"/></g>
+<g transform="translate(1.4 1.4)"><mask id="s4" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="352" height="212">
+<path d="M330 0H22C9.85 0 0 9.85 0 22V190C0 202.15 9.85 212 22 212H330C342.15 212 352 202.15 352 190V22C352 9.85 342.15 0 330 0Z" fill="white"/>
+</mask>
+<g mask="url(#s4)">
+<path d="M352 -4H-5V213H352V-4Z" fill="url(#s2)"/>
+</g>
+<defs>
+<pattern id="s2" patternUnits="userSpaceOnUse" patternTransform="matrix(7 0 0 7 -5 -4)" preserveAspectRatio="none" viewBox="0 0 7 7" width="1" height="1">
+<g id="s0">
+<g clip-path="url(#s3)">
+<g opacity="0.03">
+<path d="M0 1H7ZM1 0V7Z" fill="black"/>
+<path d="M0 1H7M1 0V7" fill="none" stroke-width="0.35" stroke="#457D9B"/>
+</g>
+<path opacity="0.65" d="M4 5.35C4.19 5.35 4.35 5.19 4.35 5C4.35 4.81 4.19 4.65 4 4.65C3.81 4.65 3.65 4.81 3.65 5C3.65 5.19 3.81 5.35 4 5.35Z" fill="white"/>
+</g>
+</g>
+</pattern><clipPath id="s3">
+<rect width="7" height="7" fill="white"/>
+</clipPath>
+</defs></g>
+<g transform="translate(14 15)"><path d="M26.4 0.4H13.4C6.22 0.4 0.4 6.22 0.4 13.4V27.4C0.4 34.58 6.22 40.4 13.4 40.4H26.4C33.58 40.4 39.4 34.58 39.4 27.4V13.4C39.4 6.22 33.58 0.4 26.4 0.4Z" fill="url(#s1)" stroke-width="0.8" stroke="white"/>
+<path d="M25.32 8.38H15.36C13.07 8.38 11.21 10.24 11.21 12.53V24.98C11.21 27.27 13.07 29.13 15.36 29.13H25.32C27.61 29.13 29.47 27.27 29.47 24.98V12.53C29.47 10.24 27.61 8.38 25.32 8.38Z" fill="#DCEBF6" stroke-width="1.16" stroke="#3988D1"/>
+<path d="M15.36 9.21V28.3ZM19.51 14.19H25.32ZM19.51 18.34H25.32ZM19.51 22.49H22.83Z" fill="black"/>
+<path d="M15.36 9.21V28.3M19.51 14.19H25.32M19.51 18.34H25.32M19.51 22.49H22.83" stroke-width="1.08" stroke="#3988D1"/>
+<path d="M12.87 13.36H9.55ZM12.87 19.17H9.55ZM12.87 24.98H9.55Z" fill="black"/>
+<path d="M12.87 13.36H9.55M12.87 19.17H9.55M12.87 24.98H9.55" stroke-width="1.66" stroke-linecap="round" stroke="#A8C9DA"/>
+<defs>
+<linearGradient id="s1" x1="0.4" y1="0.4" x2="32.57" y2="39.61" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.35" stop-color="#DFEFFB"/>
+<stop offset="1" stop-color="#94C6EB"/>
+</linearGradient>
+</defs></g>
+</svg>
