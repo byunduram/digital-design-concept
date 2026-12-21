@@ -1,0 +1,40 @@
+/* N01 普通模式透明搜索与种草选购页 */
+.text{position:absolute;left:0;top:-1px;color:var(--ink);white-space:pre}
+.box{flex:none;width:30.77px;height:22.5px;position:relative}
+.fill{flex:none;width:120px;height:32px;border-radius:999px;background:var(--ink)}
+.icon{flex:none}
+.box-2{flex:none;display:flex;align-items:center;gap:6px}
+.ios-iphone-17{flex:none;width:100%;height:56px;position:sticky;top:0;z-index:7;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:0 24px 0 24px}
+.link{flex:none;width:36px;height:36px;border-radius:8px;display:flex;justify-content:center;align-items:center}
+.text-2{flex:none;color:var(--ink);white-space:pre}
+.box-3{flex:none;display:flex;flex-direction:column;align-items:flex-start}
+.card{flex:none;width:241.98px;height:40px;border-radius:999px;background:var(--bg);border:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:0 12px 0 12px}
+.text-3{flex:none;color:var(--c-0f56b3);white-space:pre}
+.link-2{flex:none;border-radius:999px;background:var(--c-eaf3ff);display:flex;flex-direction:column;align-items:flex-start;padding:4px 8px 4px 8px}
+.box-4{flex:none;width:100%;display:flex;align-items:center;gap:8px}
+.text-4{flex:none;color:var(--paper);white-space:pre}
+.fill-2{flex:none;border-radius:999px;background:var(--ink);display:flex;flex-direction:column;align-items:flex-start;padding:4px 8px 4px 8px}
+.text-5{flex:none;color:var(--c-595959);white-space:pre}
+.fill-3{flex:none;border-radius:999px;background:var(--bg);display:flex;flex-direction:column;align-items:flex-start;padding:4px 8px 4px 8px}
+.box-5{flex:none;width:100%;overflow:auto hidden;display:flex;align-items:center;gap:4px}
+.fill-4{flex:none;border-radius:999px;background:var(--c-0f56b3);display:flex;flex-direction:column;align-items:flex-start;padding:2px 8px 2px 8px}
+.fill-5{flex:none;width:100%;border-radius:8px;background:var(--c-eaf3ff);display:flex;justify-content:space-between;align-items:center;padding:6px 8px 6px 8px}
+.header{flex:none;width:100%;position:sticky;top:56px;z-index:6;background:var(--paper);border-bottom:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:8px 16px 12px 16px}
+.photo{flex:none;width:100%;height:171px;object-fit:cover}
+.link-3{flex:none;width:100%;height:171px;background:var(--bg);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.text-6{flex:none;color:var(--c-007a52);white-space:pre}
+.fill-6{flex:none;border-radius:8px;background:var(--c-e8f8f2);display:flex;flex-direction:column;align-items:flex-start;padding:2px 4px 2px 4px}
+.fill-7{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start}
+.text-7{flex:none;width:100%;color:var(--ink)}
+.box-6{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.text-8{flex:none;width:100%;color:var(--c-c23b0a)}
+.text-9{flex:none;color:var(--c-0f56b3);text-align:center;white-space:pre}
+.link-4{flex:none;width:100%;border-radius:8px;background:var(--c-eaf3ff);display:flex;flex-direction:column;align-items:center;padding:2px 4px 2px 4px}
+.box-7{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 12px 12px 12px}
+.article{flex:none;min-width:0;border-radius:12px;background:var(--paper);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start}
+.text-10{flex:none;color:var(--c-c23b0a);white-space:pre}
+.fill-8{flex:none;border-radius:4px;background:var(--soft);display:flex;flex-direction:column;align-items:flex-start;padding:2px 4px 2px 4px}
+.box-8{flex:none;width:100%;display:flex;justify-content:space-between;align-items:center}
+.main{flex:1 0 auto;width:100%;display:grid;grid-template-columns:173px 173px;gap:12px 12px;align-items:start;padding:12px 16px 0 16px}
+.box-9{flex:1 0 auto;width:100%;display:flex;flex-direction:column;align-items:flex-start}
+.page{background:var(--bg);padding-bottom:40px}

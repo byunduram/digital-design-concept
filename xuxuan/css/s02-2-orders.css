@@ -1,0 +1,40 @@
+/* S02-2 专注订单与极速售后 */
+.text{position:absolute;left:0;top:-1px;color:var(--ink);white-space:pre}
+.box{flex:none;width:30.77px;height:22.5px;position:relative}
+.fill{flex:none;width:120px;height:34px;border-radius:999px;background:var(--ink)}
+.icon{flex:none}
+.box-2{flex:none;display:flex;align-items:center;gap:6px}
+.ios-iphone-17{flex:none;width:100%;height:54px;position:sticky;top:0;z-index:7;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:0 24px 0 24px}
+.link{flex:none;display:flex;flex-direction:column;align-items:flex-start;padding:4.66px 0 0 0}
+.text-2{flex:none;color:var(--ink);white-space:pre}
+.heading-1{flex:none;display:flex;flex-direction:column;align-items:flex-start}
+.box-3{flex:none;width:100%;display:flex;align-items:center;gap:8px}
+.text-3{flex:none;color:var(--paper);white-space:pre}
+.fill-2{flex:none;border-radius:999px;background:linear-gradient(90deg,#ff6a00 0%,#ff4400 100%);display:flex;flex-direction:column;align-items:flex-start;padding:4px 12px 4px 12px}
+.text-4{flex:none;color:var(--c-595959);white-space:pre}
+.fill-3{flex:none;border-radius:999px;background:var(--bg);display:flex;flex-direction:column;align-items:flex-start;padding:4px 12px 4px 12px}
+.header{flex:none;width:100%;position:sticky;top:54px;z-index:6;background:var(--paper);border-bottom:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:8px 16px 12px 16px}
+.text-5{flex:none;color:var(--c-595959);text-align:center;white-space:pre}
+.button{flex:none;border-radius:8px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:2px 8px 2px 8px}
+.box-4{flex:none;width:100%;display:flex;justify-content:space-between;align-items:center}
+.photo{flex:none;width:64px;height:64px;border-radius:8px;object-fit:cover}
+.text-6{flex:none;width:100%;color:var(--ink)}
+.heading-2{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start}
+.text-7{flex:none;width:100%;color:var(--c-666666)}
+.text-8{flex:none;width:100%;color:var(--c-007a52)}
+.box-5{flex:none;width:258px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.box-6{flex:none;width:100%;display:flex;align-items:center;gap:12px}
+.text-9{flex:none;color:var(--c-007a52);text-align:center;white-space:pre}
+.link-2{flex:none;width:251.98px;border-radius:8px;background:var(--c-e8f8f2);display:flex;flex-direction:column;align-items:center;padding:4px 8px 4px 8px}
+.text-10{flex:none;color:var(--ink);text-align:center;white-space:pre}
+.button-2{flex:none;border-radius:8px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:4px 12px 4px 12px}
+.text-11{flex:none;color:var(--c-666666);text-align:right;white-space:pre}
+.box-7{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-end}
+.horizontalborder{flex:none;width:100%;border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:8px 0 0 0}
+.article{flex:none;width:100%;border-radius:12px;background:var(--paper);box-shadow:0 4px 16px 0 #0000000a;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 12px 12px 12px}
+.text-12{flex:none;color:var(--c-c23b0a);white-space:pre}
+.photo-2{flex:none;width:64px;height:64px;border-radius:8px;object-fit:contain}
+.text-13{flex:none;width:100%;color:var(--c-0f56b3)}
+.main{flex:1 0 auto;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:12px 16px 326.34px 16px}
+.fill-4{flex:1 0 auto;width:100%;background:var(--bg);display:flex;flex-direction:column;align-items:flex-start;padding:0 0 40px 0}
+.page{background:var(--bg)}
