@@ -1,0 +1,29 @@
+/* Welcome */
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{flex:none;width:100%;height:40px;position:relative;background:var(--paper)}
+.back-icon{flex:none}
+.back-button{flex:none;width:40px;height:40px;border-radius:16px;background:var(--bg);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.app-header{flex:none;width:100%;height:48px;display:flex;align-items:center;padding:0 16px 0 16px}
+.welcome-to{flex:none;width:100%;height:16px;color:var(--muted);text-align:center}
+.xianyu-wordmark{flex:none;width:100%;color:var(--ink);text-align:center}
+.text-3{flex:none;color:var(--ink);white-space:pre}
+.the-secondhand-marketplace{flex:none;border-radius:16px;background:#fff8d3;overflow:hidden;display:flex;align-items:flex-start;padding:4px 8px 4px 8px}
+.text-4{flex:none;width:100%;color:var(--muted);text-align:center}
+.centered-welcome-copy{flex:none;width:100%;display:flex;flex-direction:column;align-items:center;gap:8px}
+.soft-xianyu-yellow-glow{position:absolute;left:0;top:0;width:342px;height:339px;background:radial-gradient(circle at 50% 50%, #fff09aeb 0%, #fff4aa80 36.4%, #fff9db00 70%)}
+.enlarged-xianyu-fish-watermark{position:absolute;opacity:0.75;left:15px;top:75px}
+.yellow-highlight-1{position:absolute;left:41.04px;top:77.97px;opacity:0.7}
+.yellow-highlight-2{position:absolute;opacity:0.8;left:270.18px;top:220px}
+.yellow-highlight-3{position:absolute;opacity:0.62;left:78.66px;top:250.44px}
+.oversized-xianyu-logo-backdrop{flex:none;width:100%;height:339px;position:relative}
+.marketplace-promises{flex:none;width:100%;display:flex;justify-content:center;align-items:center;gap:8px}
+.welcome-content{flex:1 1 0;min-height:0;width:100%;overflow:hidden auto;display:flex;flex-direction:column;align-items:center;gap:12px;padding:4px 24px 20px 24px}
+.log-in{flex:none;color:var(--paper);white-space:pre}
+.log-in-2{flex:none;width:100%;height:50px;border-radius:999px;background:var(--ink);box-shadow:0 8px 20px -4px #11111224;overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.create-an-account{flex:none;width:100%;height:50px;border-radius:999px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.primary-and-secondary-actions{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:8px 20px 8px 20px}
+.home-indicator{flex:none;width:114px;height:5px;border-radius:3px;background:var(--ink)}
+.home-indicator-area{flex:none;width:100%;height:24px;display:flex;justify-content:center;align-items:center}
+.actions-and-safe-area{flex:none;width:100%;height:154px;display:flex;flex-direction:column;align-items:flex-start}
+.screen{background:var(--paper);display:flex;flex-direction:column}

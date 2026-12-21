@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visual Search · Xianyu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/p12-visual-search.css">
+</head>
+<body>
+<div class="app">
+  <header class="ios-status-bar">
+    <p class="i6-13-17 text">9:41</p>
+    <p class="i6-12-15 text-2">▂ ▄ ▆   5G   ▰</p>
+  </header>
+  <header class="top-navigation">
+    <button class="back" data-n="I43:544;43:137" aria-label="Back">
+      <img class="back-icon" src="assets/back-icon-5.svg" width="18" height="18" alt="">
+    </button>
+    <p class="i7-21-27 screen-title">Visual Search</p>
+  </header>
+  <main class="screen-content">
+    <div class="find-it-with-a-2">
+      <p class="i7-10-13 visual-search">VISUAL SEARCH</p>
+      <h1 class="d7-27-35-t find-it-with-a">Find it with a photo</h1>
+      <p class="i5-13-17 text-3">Use a clear photo with one item in the center.</p>
+    </div>
+    <div class="photo-picker" data-show="photo/empty">
+      <p class="d7-20-26-t add-a-photo">Add a photo</p>
+      <p class="i5-11-14 text-4">Try the demo with a tablet sample.</p>
+      <div class="photo-sources">
+        <button class="action-button" data-n="43:1770">
+          <span class="i7-13-17 label">Choose photo</span>
+        </button>
+        <button class="action-button-2" data-n="43:1772">
+          <span class="i7-13-17 label-2">Use camera</span>
+        </button>
+      </div>
+    </div>
+    <div class="photo-search-guide" data-show="photo/empty">
+      <img class="example-tablet-photo" src="assets/ipad.jpg" alt="iPad Air 5 with its box and cable">
+      <p class="d7-17-22-t text-5">What makes a good match?</p>
+      <p class="i5-13-16 text-6">Use daylight, keep the item centered and avoid covering the corners. Pick either option above to try this sample photo.</p>
+    </div>
+    <div class="selected-photo" data-show="photo/ready" hidden>
+      <img class="sample-ipad-photo" src="assets/ipad.jpg" alt="iPad Air 5 with its box and cable">
+      <p class="i7-12-15 photo-library" data-text="photo/source">Photo library</p>
+      <div class="photo-controls">
+        <button class="action-button-3" data-n="43:1780">
+          <span class="i7-13-17 label-3">Find similar</span>
+        </button>
+        <button class="action-button-4" data-n="43:1782">
+          <span class="i7-13-17 label-4">Replace</span>
+        </button>
+      </div>
+    </div>
+    <div class="visual-matches" data-show="photo/matches" hidden>
+      <p class="d7-17-22-t text-7">2 visually similar listings</p>
+      <a class="favorite-card" data-n="43:1787" href="p13-item.html">
+        <img class="listing-photo" src="assets/ipad.jpg" alt="iPad Air 5 with its box and cable">
+        <span class="card-text">
+          <span class="i7-14-18 ipad-air-5">iPad Air 5</span>
+          <span class="i5-13-17 text-8">¥2,180</span>
+          <span class="i5-11-14 saved-today">64 GB · Shanghai</span>
+        </span>
+      </a>
+      <div class="favorite-card-2">
+        <img class="listing-photo" src="assets/camera.jpg" alt="Compact film camera">
+        <div class="card-text">
+          <p class="i7-14-18 ipad-air-5">Compact film camera</p>
+          <p class="i5-13-17 text-8">¥620</p>
+          <p class="i5-11-14 saved-today">Tested · Shanghai</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <nav class="bottom-navigation" aria-label="Main">
+    <div class="five-tabs">
+      <a class="home-2" data-n="40:1381" href="p07-home.html">
+        <span class="icon-background">
+          <img class="home-icon" src="assets/home-icon.svg" width="18" height="18" alt="">
+        </span>
+        <span class="i7-10-13 home">Home</span>
+      </a>
+      <a class="nearby-2" data-n="40:1386" href="p18-nearby.html">
+        <span class="icon-background-2">
+          <img class="home-icon" src="assets/nearby-icon.svg" width="18" height="18" alt="">
+        </span>
+        <span class="i5-10-13 nearby">Nearby</span>
+      </a>
+      <a class="sell-2" data-n="40:1391" href="sell-1-category.html">
+        <span class="icon-background">
+          <img class="home-icon" src="assets/sell-icon.svg" width="18" height="18" alt="">
+        </span>
+        <span class="i5-10-13 sell">Sell</span>
+      </a>
+      <a class="messages-2" data-n="40:1396" href="p26-messages.html">
+        <span class="icon-background-2">
+          <img class="home-icon" src="assets/messages-icon.svg" width="18" height="18" alt="">
+        </span>
+        <span class="i5-10-13 messages">Messages</span>
+      </a>
+      <a class="profile-2" data-n="40:1401" href="p30-profile.html">
+        <span class="icon-background-2">
+          <img class="home-icon" src="assets/profile-icon.svg" width="18" height="18" alt="">
+        </span>
+        <span class="i5-10-13 profile">Profile</span>
+      </a>
+    </div>
+    <div class="home-indicator"></div>
+  </nav>
+</div>
+<script src="js/proto-data.js"></script>
+<script src="js/proto.js"></script>
+</body>
+</html>

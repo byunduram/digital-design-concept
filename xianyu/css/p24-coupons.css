@@ -1,0 +1,62 @@
+/* Coupon Center */
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{position:absolute;left:0;top:0;width:390px;height:40px;background:var(--paper)}
+.back-icon{position:absolute;left:8px;top:8px}
+.back{position:absolute;left:16px;top:11.5px;width:34px;height:34px;border-radius:14px;background:#f2f4f7;overflow:hidden;display:block}
+.screen-title{position:absolute;left:60px;top:15px;color:var(--ink);white-space:pre}
+.top-navigation{position:absolute;left:0;top:40px;width:390px;height:57px}
+.wallet-marketplace{position:absolute;left:0;top:0;width:358px;color:var(--muted)}
+.coupons-rewards{position:absolute;left:0;top:17px;width:358px;color:var(--ink)}
+.text-3{position:absolute;left:0;top:56px;width:358px;color:var(--muted)}
+.coupons-rewards-2{flex:none;margin:12px 0 0 16px;width:358px;height:73px;position:relative}
+.label{position:absolute;left:0;top:7px;width:69px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter{position:absolute;left:0;top:0;width:69px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-2{position:absolute;left:0;top:7px;width:69px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-2{position:absolute;left:0;top:0;width:69px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.available-tab{position:absolute;left:0;top:0;width:69px;height:28px}
+.label-3{position:absolute;left:0;top:7px;width:48px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-3{position:absolute;left:0;top:0;width:48px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-4{position:absolute;left:0;top:7px;width:48px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-4{position:absolute;left:0;top:0;width:48px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.used-tab{position:absolute;left:73px;top:0;width:48px;height:28px}
+.label-5{position:absolute;left:0;top:7px;width:61px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-5{position:absolute;left:0;top:0;width:61px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-6{position:absolute;left:0;top:7px;width:61px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-6{position:absolute;left:0;top:0;width:61px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.expired-tab{position:absolute;left:125px;top:0;width:61px;height:28px}
+.coupon-tabs{flex:none;margin:8px 0 0 16px;width:358px;height:28px;position:relative}
+.text-4{position:absolute;left:0;top:0;width:334px;color:var(--ink)}
+.orders-over-199{position:absolute;left:0;top:22px;width:334px;color:var(--ink)}
+.valid-through-dec-24{position:absolute;left:0;top:43px;width:334px;color:var(--muted)}
+.card-text{position:absolute;left:12px;top:12px;width:334px;height:57px}
+.coupon-card{flex:none;width:100%;height:81px;position:relative;border-radius:15px;background:var(--paper)}
+.coupon-card-2{flex:none;margin:7px 0 0 0;width:100%;height:81px;position:relative;border-radius:15px;background:var(--paper)}
+.label-7{position:absolute;left:0;top:9px;width:173px;height:17px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button{flex:none;margin:7px 0 0 0;width:173px;height:35px;position:relative;border-radius:999px;background:var(--ink);display:block}
+.text-5{position:absolute;left:12px;top:12px;width:334px;color:var(--ink)}
+.text-6{position:absolute;left:12px;top:40px;width:334px;color:var(--muted)}
+.label-8{position:absolute;left:0;top:9px;width:101px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button-2{position:absolute;left:12px;top:74px;width:101px;height:35px;border-radius:999px;background:#f3f4f6;display:block}
+.coupon-terms{flex:none;margin:8px 0 0 0;width:100%;height:121px;position:relative;border-radius:16px;background:var(--cream);overflow:hidden}
+.coupon-category-0{flex:none;margin:8px 0 0 16px;width:358px;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start}
+.coupon-card-3{position:absolute;left:0;top:0;width:358px;height:81px;border-radius:15px;background:var(--paper)}
+.coupon-category-1{flex:none;margin:8px 0 0 16px;width:358px;height:81px;position:relative}
+.text-7{flex:none;margin:8px 0 0 16px;width:358px;color:var(--muted)}
+.screen-content{position:absolute;left:0;top:97px;bottom:73px;width:390px;overflow:hidden auto;display:flex;flex-direction:column;align-items:flex-start;padding:0 0 16px 0}
+.home-icon{position:absolute;left:10px;top:4.5px}
+.icon-background{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:12px;overflow:hidden}
+.home{position:absolute;left:24.3px;top:29px;color:var(--muted);white-space:pre}
+.home-2{position:absolute;left:0;top:0;width:78px;height:42px;display:block}
+.nearby{position:absolute;left:21.3px;top:29px;color:var(--muted);white-space:pre}
+.nearby-2{position:absolute;left:78px;top:0;width:78px;height:42px;display:block}
+.icon-background-2{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:999px;background:var(--ink);overflow:hidden}
+.sell{position:absolute;left:29.8px;top:29px;color:var(--muted);white-space:pre}
+.sell-2{position:absolute;left:156px;top:0;width:78px;height:42px;display:block}
+.messages{position:absolute;left:14.3px;top:29px;color:var(--muted);white-space:pre}
+.messages-2{position:absolute;left:234px;top:0;width:78px;height:42px;display:block}
+.profile{position:absolute;left:22.8px;top:29px;color:var(--ink);white-space:pre}
+.profile-2{position:absolute;left:312px;top:0;width:78px;height:42px;display:block}
+.five-tabs{position:absolute;left:0;top:9px;width:390px;height:42px}
+.home-indicator{position:absolute;left:136px;top:60px;width:118px;height:4px;border-radius:9px;background:var(--ink)}
+.bottom-navigation{position:absolute;left:0;bottom:0;width:390px;height:73px;background:var(--paper)}

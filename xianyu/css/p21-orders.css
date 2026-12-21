@@ -1,0 +1,87 @@
+/* Order Center */
+.aura-blob-2{position:absolute;left:-70px;top:-50px;width:240px;height:200px;border-radius:50%;background:#bfe3fa33;filter:blur(45px)}
+.aura-blob-1{position:absolute;left:160px;top:-70px;width:280px;height:220px;border-radius:50%;background:#b8dec238;filter:blur(47.5px)}
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{position:absolute;left:0;top:0;width:390px;height:40px;background:var(--paper)}
+.back-icon{position:absolute;left:8px;top:8px}
+.back{position:absolute;left:16px;top:11.5px;width:34px;height:34px;border-radius:14px;background:#f2f4f7;overflow:hidden;display:block}
+.screen-title{position:absolute;left:60px;top:15px;color:var(--ink);white-space:pre}
+.top-navigation{position:absolute;left:0;top:40px;width:390px;height:57px}
+.your-transactions{position:absolute;left:0;top:0;width:358px;color:var(--muted)}
+.my-orders{position:absolute;left:0;top:17px;width:358px;color:var(--ink)}
+.text-3{position:absolute;left:0;top:56px;width:358px;color:var(--muted)}
+.my-orders-2{flex:none;margin:12px 0 0 16px;width:358px;height:73px;position:relative}
+.label{position:absolute;left:0;top:7px;width:34px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter{position:absolute;left:0;top:0;width:34px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-2{position:absolute;left:0;top:7px;width:34px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-2{position:absolute;left:0;top:0;width:34px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.all-tab{position:absolute;left:0;top:0;width:34px;height:28px}
+.label-3{position:absolute;left:0;top:7px;width:56px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-3{position:absolute;left:0;top:0;width:56px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-4{position:absolute;left:0;top:7px;width:56px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-4{position:absolute;left:0;top:0;width:56px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.to-pay-tab{position:absolute;left:38px;top:0;width:56px;height:28px}
+.label-5{position:absolute;left:0;top:7px;width:59px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-5{position:absolute;left:0;top:0;width:59px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-6{position:absolute;left:0;top:7px;width:59px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-6{position:absolute;left:0;top:0;width:59px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.to-ship-tab{position:absolute;left:98px;top:0;width:59px;height:28px}
+.label-7{position:absolute;left:0;top:7px;width:75px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-7{position:absolute;left:0;top:0;width:75px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-8{position:absolute;left:0;top:7px;width:75px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-8{position:absolute;left:0;top:0;width:75px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.to-receive-tab{position:absolute;left:161px;top:0;width:75px;height:28px}
+.label-9{position:absolute;left:0;top:7px;width:48px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-9{position:absolute;left:0;top:0;width:48px;height:28px;border-radius:999px;background:var(--ink);display:block}
+.label-10{position:absolute;left:0;top:7px;width:48px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-10{position:absolute;left:0;top:0;width:48px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.done-tab{position:absolute;left:240px;top:0;width:48px;height:28px}
+.orders-tabs{flex:none;margin:8px 0 0 16px;width:358px;height:28px;position:relative}
+.photo{position:absolute;left:0;top:0;width:57px;height:57px;border-radius:13px;object-fit:cover}
+.ipad-air-5{position:absolute;left:0;top:0;width:267px;color:var(--ink)}
+.text-4{position:absolute;left:0;top:21px;width:267px;color:var(--muted)}
+.text-5{position:absolute;left:0;top:38px;width:267px;color:var(--orange)}
+.order-details{position:absolute;left:67px;top:0.5px;width:267px;height:56px}
+.order-listing{flex:none;margin:12px 0 0 12px;width:334px;height:57px;position:relative}
+.label-11{position:absolute;left:0;top:7px;width:116px;height:14px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-11{flex:none;margin:6px 0 0 12px;width:116px;height:28px;position:relative;border-radius:999px;background:var(--ink)}
+.label-12{position:absolute;left:0;top:9px;width:186px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button{flex:none;margin:6px 0 0 12px;width:186px;height:35px;position:relative;border-radius:999px;background:#f3f4f6;display:block}
+.awaiting-shipment{flex:none;color:var(--ink);white-space:pre}
+.live-order-status{flex:none;margin:6px 0 0 12px;width:116px;border-radius:8px;background:var(--cream);overflow:hidden;display:flex;align-items:flex-start;padding:4px 4px 4px 4px}
+.ipad-air-5-2{flex:none;width:100%;border-radius:16px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:0 0 12px 0}
+.order-listing-2{position:absolute;left:12px;top:12px;width:334px;height:57px}
+.label-13{position:absolute;left:0;top:7px;width:119px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-12{position:absolute;left:12px;top:75px;width:119px;height:28px;border-radius:999px;background:#f1f2f4}
+.wireless-headphones{flex:none;margin:7px 0 0 0;width:100%;height:115px;position:relative;border-radius:16px;background:var(--paper);overflow:hidden}
+.label-14{position:absolute;left:0;top:7px;width:67px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-13{position:absolute;left:12px;top:75px;width:67px;height:28px;border-radius:999px;background:#f1f2f4}
+.label-15{position:absolute;left:0;top:7px;width:79px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-14{position:absolute;left:12px;top:75px;width:79px;height:28px;border-radius:999px;background:#f1f2f4}
+.order-group-0{flex:none;margin:8px 0 0 16px;width:358px;position:relative;display:flex;flex-direction:column;align-items:flex-start}
+.order-status-filter-15{position:absolute;left:12px;top:75px;width:116px;height:28px;border-radius:999px;background:var(--ink)}
+.action-button-2{position:absolute;left:12px;top:109px;width:186px;height:35px;border-radius:999px;background:#f3f4f6;display:block}
+.ipad-air-5-3{position:absolute;left:0;top:0;width:358px;height:156px;border-radius:16px;background:var(--paper);overflow:hidden}
+.order-group-1{flex:none;margin:8px 0 0 16px;width:358px;height:156px;position:relative}
+.wireless-headphones-2{position:absolute;left:0;top:0;width:358px;height:115px;border-radius:16px;background:var(--paper);overflow:hidden}
+.order-group-2{flex:none;margin:8px 0 0 16px;width:358px;height:115px;position:relative}
+.current-order{flex:none;color:var(--green);white-space:pre}
+.current-demo-order{position:absolute;left:228px;top:23px;width:146px;border-radius:10px;background:var(--greenbg);overflow:hidden;display:flex;align-items:flex-start;padding:9px 10px 9px 10px}
+.screen-content{position:absolute;left:0;top:97px;bottom:73px;width:390px;overflow:hidden auto;display:flex;flex-direction:column;align-items:flex-start;padding:0 0 16px 0}
+.home-icon{position:absolute;left:10px;top:4.5px}
+.icon-background{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:12px;overflow:hidden}
+.home{position:absolute;left:24.3px;top:29px;color:var(--muted);white-space:pre}
+.home-2{position:absolute;left:0;top:0;width:78px;height:42px;display:block}
+.nearby{position:absolute;left:21.3px;top:29px;color:var(--muted);white-space:pre}
+.nearby-2{position:absolute;left:78px;top:0;width:78px;height:42px;display:block}
+.icon-background-2{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:999px;background:var(--ink);overflow:hidden}
+.sell{position:absolute;left:29.8px;top:29px;color:var(--muted);white-space:pre}
+.sell-2{position:absolute;left:156px;top:0;width:78px;height:42px;display:block}
+.messages{position:absolute;left:14.3px;top:29px;color:var(--muted);white-space:pre}
+.messages-2{position:absolute;left:234px;top:0;width:78px;height:42px;display:block}
+.profile{position:absolute;left:22.8px;top:29px;color:var(--ink);white-space:pre}
+.profile-2{position:absolute;left:312px;top:0;width:78px;height:42px;display:block}
+.five-tabs{position:absolute;left:0;top:9px;width:390px;height:42px}
+.home-indicator{position:absolute;left:136px;top:60px;width:118px;height:4px;border-radius:9px;background:var(--ink)}
+.bottom-navigation{position:absolute;left:0;bottom:0;width:390px;height:73px;background:#fffffff0}

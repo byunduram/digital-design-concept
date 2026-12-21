@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chat Detail · Xianyu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/p28-chat.css">
+</head>
+<body>
+<div class="app screen">
+  <header class="ios-status-bar">
+    <p class="i6-13-17 text">9:41</p>
+    <p class="i6-12-15 text-2">▂ ▄ ▆   5G   ▰</p>
+  </header>
+  <header class="app-header">
+    <button class="back-button" data-n="64:2651" aria-label="back button">
+      <img class="back-icon" src="assets/back-icon-7.svg" width="20" height="20" alt="">
+    </button>
+    <p class="d7-19-25-t xiao-lin">Xiao Lin</p>
+    <button class="dots-button" data-n="64:2655" aria-label="dots button">
+      <img class="back-icon" src="assets/dots-icon.svg" width="20" height="20" alt="">
+    </button>
+  </header>
+  <main class="screen-content">
+    <a class="ipad-air-5-64" data-n="64:2658" href="p13-item.html">
+      <img class="listing-photo" src="assets/ipad.jpg" alt="iPad Air 5 with its box and cable">
+      <span class="listing-information">
+        <span class="i7-15-18 text-3">iPad Air 5 · 64 GB Wi-Fi</span>
+        <span class="i4-13-16 text-4">¥2,180 · View listing</span>
+      </span>
+      <img class="back-icon" src="assets/arrow-icon-2.svg" width="16" height="16" alt="">
+    </a>
+    <div class="seller-opening-message">
+      <p class="i6-10-12 text-5">TODAY  ·  KEEP YOUR CHATS ON XIANYU</p>
+      <p class="i4-13-16 text-4">Hi! Feel free to ask me about the condition.</p>
+    </div>
+    <div class="buyer-questions" data-show="sentQuestions" hidden>
+      <p class="i5-13-16 text-6" data-text="selectedQuestions"></p>
+    </div>
+    <div class="synced-seller-reply" data-show="hasReply" hidden>
+      <p class="i6-11-13 text-5">Xiao Lin · 14:26</p>
+      <p class="i4-13-16 text-7" data-text="sellerReply"></p>
+      <button class="view-battery-evidence-2" data-n="64:2673" data-show="hasBatteryPhoto" hidden>
+        <span class="i7-11-13 view-battery-evidence">View battery evidence</span>
+      </button>
+      <a class="condition-card-updated-2" data-n="64:2675" href="p13-item.html">
+        <span class="i6-11-13 condition-card-updated">Condition card updated</span>
+      </a>
+    </div>
+    <div class="your-sent-message" data-show="chatSent" hidden>
+      <p class="i5-12-15 text-3" data-text="chatSentText">Thanks, that answers my question!</p>
+    </div>
+    <button class="you-sent-a-photo" data-n="64:2679" data-show="chatPhotoSent" hidden>
+      <span class="i7-11-13 view-battery-evidence">You sent a photo · View</span>
+    </button>
+    <a class="you-sent-a-photo" data-n="64:2681" data-show="chatItemShared" hidden href="p13-item.html">
+      <span class="i7-11-13 view-battery-evidence">You shared the listing · Open</span>
+    </a>
+    <p class="i5-11-13 text-5" data-show="chatRecalled" hidden>Last message recalled.</p>
+    <div class="condition-shortcuts">
+      <a class="ask-about-condition" data-n="64:2685" href="buyer-questions.html">
+        <span class="i7-11-13 view-battery-evidence">Ask about condition</span>
+      </a>
+      <a class="link-updated-product-detail" data-n="64:2687" href="p13-item.html">
+        <span class="i7-11-13 view-battery-evidence">View updated listing</span>
+      </a>
+    </div>
+  </main>
+  <div class="actions-and-safe-area">
+    <div class="message-composer">
+      <button class="plus-button" data-n="64:2690" aria-label="plus button">
+        <img class="back-icon" src="assets/plus-icon-3.svg" width="20" height="20" alt="">
+      </button>
+      <button class="plus-button" data-n="64:2693" aria-label="smile button">
+        <img class="back-icon" src="assets/smile-icon.svg" width="20" height="20" alt="">
+      </button>
+      <button class="write-message" data-n="64:2696">
+        <span class="i5-12-15 text-5" data-text="chatDraft">Write a message…</span>
+      </button>
+      <button class="send-button" data-n="64:2698" aria-label="send button">
+        <img class="back-icon" src="assets/send-icon.svg" width="20" height="20" alt="">
+      </button>
+    </div>
+    <div class="home-indicator-area">
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+</div>
+<script src="js/proto-data.js"></script>
+<script src="js/proto.js"></script>
+</body>
+</html>

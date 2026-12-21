@@ -1,0 +1,146 @@
+/* 공통 틀·색·글자 */
+:root{
+  --ink:#111112; --muted:#71717a; --paper:#fff; --bg:#fafafb; --line:#eeeef1; --cream:#f2f3f5; --soft:#f4f5f7;
+  --orange:#b94b00; --green:#246448; --greenbg:#edf6f0; --blue:#355e8a; --bluebg:#edf3fa; --error:#ab3037; --errorbg:#fdedef;
+  --inter:"Inter",-apple-system,"Helvetica Neue",Arial,"Noto Sans SC",sans-serif;
+  --dm:"DM Sans","Inter",-apple-system,Arial,sans-serif;
+  --noto:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#e3e4e7;color:var(--ink);-webkit-font-smoothing:antialiased;display:flex;justify-content:center;align-items:center;-webkit-text-size-adjust:100%}
+p,h1{margin:0;white-space:pre-wrap}
+a{color:inherit;text-decoration:none}
+button{appearance:none;background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;text-align:left}
+a,button,[role=button]{cursor:pointer;-webkit-tap-highlight-color:transparent}
+span[class]{white-space:pre-wrap}
+a:active,button:active,[role=button]:active{opacity:.7}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+img{display:block}
+[hidden]{display:none!important}
+
+/* 휴대폰 화면 한 장 (390 × 844) */
+.app{position:relative;flex:none;width:390px;height:844px;max-height:100dvh;border-radius:40px;overflow:hidden;background:#fdfdfd;box-shadow:0 16px 40px -4px #0000000f}
+.app.popup{border-radius:28px;background:#fff;max-height:none}
+.app *{scrollbar-width:none}
+.app ::-webkit-scrollbar{display:none}
+@media (max-width:480px){
+  .app:not(.popup){zoom:var(--z,1);height:calc(100dvh / var(--z,1));max-height:none;border-radius:0;box-shadow:none}
+}
+
+/* 위에 겹쳐 뜨는 화면 */
+.overlay{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:50;background:transparent;color-scheme:normal}
+.framed,.framed body{background:transparent}
+.framed .app:not(.popup){zoom:1;width:100%;height:100%;max-height:none;border-radius:0;box-shadow:none}
+
+/* 글자 모양 */
+.d4-12-16{font:400 12px/16px var(--dm)}
+.d4-13_5-18{font:400 13.5px/18px var(--dm)}
+.d4-14-18{font:400 14px/18px var(--dm)}
+.d4-15-20{font:400 15px/20px var(--dm)}
+.d5-12-16{font:500 12px/16px var(--dm)}
+.d5-13-17{font:500 13px/17px var(--dm)}
+.d5-14-18{font:500 14px/18px var(--dm)}
+.d5-15-20{font:500 15px/20px var(--dm)}
+.d6-15-20{font:600 15px/20px var(--dm)}
+.d7-11-15-t{font:700 11px/15px var(--dm);letter-spacing:0.06em}
+.d7-11-16-t{font:700 11px/16px var(--dm);letter-spacing:0.06em}
+.d7-17-22-t{font:700 17px/22px var(--dm);letter-spacing:-0.02em}
+.d7-17-23-t{font:700 17px/23px var(--dm);letter-spacing:-0.02em}
+.d7-18-23-t{font:700 18px/23px var(--dm);letter-spacing:-0.02em}
+.d7-18-24-t{font:700 18px/24px var(--dm);letter-spacing:-0.02em}
+.d7-19-24-t{font:700 19px/24px var(--dm);letter-spacing:-0.02em}
+.d7-19-25-t{font:700 19px/25px var(--dm);letter-spacing:-0.02em}
+.d7-19-26-t{font:700 19px/26px var(--dm);letter-spacing:-0.02em}
+.d7-20-18-t{font:700 20px/18px var(--dm);letter-spacing:-0.02em}
+.d7-20-26-t{font:700 20px/26px var(--dm);letter-spacing:-0.02em}
+.d7-20-28-t{font:700 20px/28px var(--dm);letter-spacing:-0.02em}
+.d7-21-27-t{font:700 21px/27px var(--dm);letter-spacing:-0.02em}
+.d7-22-28-t{font:700 22px/28px var(--dm);letter-spacing:-0.02em}
+.d7-22-29-t{font:700 22px/29px var(--dm);letter-spacing:-0.02em}
+.d7-23-29-t{font:700 23px/29px var(--dm);letter-spacing:-0.02em}
+.d7-23-31-t{font:700 23px/31px var(--dm);letter-spacing:-0.02em}
+.d7-24-31{font:700 24px/31px var(--dm)}
+.d7-24-31-t{font:700 24px/31px var(--dm);letter-spacing:-0.02em}
+.d7-26-32-t{font:700 26px/32px var(--dm);letter-spacing:-0.02em}
+.d7-26-34-t{font:700 26px/34px var(--dm);letter-spacing:-0.02em}
+.d7-27-35-t{font:700 27px/35px var(--dm);letter-spacing:-0.02em}
+.d7-28-36-t{font:700 28px/36px var(--dm);letter-spacing:-0.02em}
+.d7-29-39-t{font:700 29px/39px var(--dm);letter-spacing:-0.02em}
+.d7-30-42-t{font:700 30px/42px var(--dm);letter-spacing:-0.02em}
+.d7-31-40-t{font:700 31px/40px var(--dm);letter-spacing:-0.02em}
+.d7-32-42-t{font:700 32px/42px var(--dm);letter-spacing:-0.02em}
+.d7-36-47-t{font:700 36px/47px var(--dm);letter-spacing:-0.03em}
+.d7-52-56-t{font:700 52px/56px var(--dm);letter-spacing:-0.05em}
+.i4-10-16{font:400 10px/16px var(--inter)}
+.i4-11-15{font:400 11px/15px var(--inter)}
+.i4-11-16{font:400 11px/16px var(--inter)}
+.i4-12-15{font:400 12px/15px var(--inter)}
+.i4-12-16{font:400 12px/16px var(--inter)}
+.i4-12-17{font:400 12px/17px var(--inter)}
+.i4-12-18{font:400 12px/18px var(--inter)}
+.i4-13-16{font:400 13px/16px var(--inter)}
+.i4-13-17{font:400 13px/17px var(--inter)}
+.i4-13-21{font:400 13px/21px var(--inter)}
+.i4-14-18{font:400 14px/18px var(--inter)}
+.i4-14-19{font:400 14px/19px var(--inter)}
+.i4-14-20{font:400 14px/20px var(--inter)}
+.i4-14-21{font:400 14px/21px var(--inter)}
+.i4-16-21{font:400 16px/21px var(--inter)}
+.i4-9-16{font:400 9px/16px var(--inter)}
+.i5-10-12{font:500 10px/12px var(--inter)}
+.i5-10-13{font:500 10px/13px var(--inter)}
+.i5-11-13{font:500 11px/13px var(--inter)}
+.i5-11-14{font:500 11px/14px var(--inter)}
+.i5-11-21{font:500 11px/21px var(--inter)}
+.i5-12-15{font:500 12px/15px var(--inter)}
+.i5-12-16{font:500 12px/16px var(--inter)}
+.i5-13-16{font:500 13px/16px var(--inter)}
+.i5-13-17{font:500 13px/17px var(--inter)}
+.i5-13-21{font:500 13px/21px var(--inter)}
+.i5-14-21{font:500 14px/21px var(--inter)}
+.i5-15-18{font:500 15px/18px var(--inter)}
+.i5-16-22{font:500 16px/22px var(--inter)}
+.i6-10-12{font:600 10px/12px var(--inter)}
+.i6-10-13{font:600 10px/13px var(--inter)}
+.i6-11-13{font:600 11px/13px var(--inter)}
+.i6-11-14{font:600 11px/14px var(--inter)}
+.i6-11-15{font:600 11px/15px var(--inter)}
+.i6-12-15{font:600 12px/15px var(--inter)}
+.i6-12-16{font:600 12px/16px var(--inter)}
+.i6-13-17{font:600 13px/17px var(--inter)}
+.i6-14-18{font:600 14px/18px var(--inter)}
+.i6-14-19{font:600 14px/19px var(--inter)}
+.i6-14-20{font:600 14px/20px var(--inter)}
+.i6-15-20{font:600 15px/20px var(--inter)}
+.i6-16-21{font:600 16px/21px var(--inter)}
+.i7-10-12{font:700 10px/12px var(--inter)}
+.i7-10-13{font:700 10px/13px var(--inter)}
+.i7-10-14{font:700 10px/14px var(--inter)}
+.i7-11-13{font:700 11px/13px var(--inter)}
+.i7-11-15{font:700 11px/15px var(--inter)}
+.i7-12-15{font:700 12px/15px var(--inter)}
+.i7-12-16{font:700 12px/16px var(--inter)}
+.i7-12-17{font:700 12px/17px var(--inter)}
+.i7-13-16{font:700 13px/16px var(--inter)}
+.i7-13-17{font:700 13px/17px var(--inter)}
+.i7-13-18{font:700 13px/18px var(--inter)}
+.i7-13-24{font:700 13px/24px var(--inter)}
+.i7-14-17{font:700 14px/17px var(--inter)}
+.i7-14-18{font:700 14px/18px var(--inter)}
+.i7-15-18{font:700 15px/18px var(--inter)}
+.i7-15-19{font:700 15px/19px var(--inter)}
+.i7-15-20{font:700 15px/20px var(--inter)}
+.i7-15-24{font:700 15px/24px var(--inter)}
+.i7-15-28{font:700 15px/28px var(--inter)}
+.i7-16-19{font:700 16px/19px var(--inter)}
+.i7-16-21{font:700 16px/21px var(--inter)}
+.i7-16-22{font:700 16px/22px var(--inter)}
+.i7-16-24{font:700 16px/24px var(--inter)}
+.i7-18-24{font:700 18px/24px var(--inter)}
+.i7-21-27{font:700 21px/27px var(--inter)}
+.i7-23-28{font:700 23px/28px var(--inter)}
+.i7-9-12{font:700 9px/12px var(--inter)}
+.n4-10-16{font:400 10px/16px var(--noto)}
+.n4-12-18{font:400 12px/18px var(--noto)}
+.n7-12-18{font:700 12px/18px var(--noto)}

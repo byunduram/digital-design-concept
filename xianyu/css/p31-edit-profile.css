@@ -1,0 +1,58 @@
+/* Edit Profile */
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{position:absolute;left:0;top:0;width:390px;height:40px;background:var(--paper)}
+.back-icon{position:absolute;left:8px;top:8px}
+.back{position:absolute;left:16px;top:11.5px;width:34px;height:34px;border-radius:14px;background:#f2f4f7;overflow:hidden;display:block}
+.screen-title{position:absolute;left:60px;top:15px;color:var(--ink);white-space:pre}
+.top-navigation{position:absolute;left:0;top:40px;width:390px;height:57px}
+.your-public-profile{position:absolute;left:0;top:0;width:358px;color:var(--muted)}
+.make-it-yours{position:absolute;left:0;top:17px;width:358px;color:var(--ink)}
+.text-3{position:absolute;left:0;top:56px;width:358px;color:var(--muted)}
+.make-it-yours-2{flex:none;margin:12px 0 0 16px;width:358px;height:73px;position:relative}
+.profile-photo{position:absolute;left:12px;top:12px;width:334px;color:var(--ink)}
+.photo{position:absolute;left:0;top:0;width:54px;height:54px;border-radius:13px;object-fit:cover}
+.label{position:absolute;left:0;top:9px;width:142px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button{position:absolute;left:62px;top:9.5px;width:142px;height:35px;border-radius:999px;background:#f3f4f6;display:block}
+.label-2{position:absolute;left:0;top:9px;width:61px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button-2{position:absolute;left:212px;top:9.5px;width:61px;height:35px;border-radius:999px;background:#f3f4f6;display:block}
+.avatar-options{position:absolute;left:12px;top:40px;width:334px;height:54px}
+.avatar{flex:none;margin:8px 0 0 16px;width:358px;height:106px;position:relative;border-radius:16px;background:var(--paper);overflow:hidden}
+.lin-chen{position:absolute;left:12px;top:40px;width:334px;color:var(--ink)}
+.label-3{position:absolute;left:0;top:7px;width:67px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter{position:absolute;left:0;top:0;width:67px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.label-4{position:absolute;left:0;top:7px;width:73px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-2{position:absolute;left:72px;top:0;width:73px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.nickname-choices{position:absolute;left:12px;top:63px;width:334px;height:28px}
+.nickname{flex:none;margin:8px 0 0 16px;width:358px;height:103px;position:relative;border-radius:16px;background:var(--paper);overflow:hidden}
+.label-5{position:absolute;left:0;top:7px;width:81px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-3{position:absolute;left:0;top:0;width:81px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.label-6{position:absolute;left:0;top:7px;width:102px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-4{position:absolute;left:86px;top:0;width:102px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.label-7{position:absolute;left:0;top:7px;width:70px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-5{position:absolute;left:0;top:0;width:70px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.label-8{position:absolute;left:0;top:7px;width:75px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-6{position:absolute;left:75px;top:0;width:75px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.label-9{position:absolute;left:0;top:9px;width:113px;height:17px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button-3{flex:none;margin:8px 0 0 16px;width:113px;height:35px;position:relative;border-radius:999px;background:var(--ink);display:block}
+.profile-updated{position:absolute;left:12px;top:12px;width:334px;color:var(--green)}
+.profile-updated-2{flex:none;margin:8px 0 0 16px;width:358px;height:39px;position:relative;border-radius:16px;background:var(--greenbg);overflow:hidden}
+.label-10{position:absolute;left:0;top:9px;width:101px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button-4{flex:none;margin:8px 0 0 16px;width:101px;height:35px;position:relative;border-radius:999px;background:#f3f4f6;display:block}
+.screen-content{position:absolute;left:0;top:97px;bottom:73px;width:390px;overflow:hidden auto;display:flex;flex-direction:column;align-items:flex-start;padding:0 0 16px 0}
+.home-icon{position:absolute;left:10px;top:4.5px}
+.icon-background{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:12px;overflow:hidden}
+.home{position:absolute;left:24.3px;top:29px;color:var(--muted);white-space:pre}
+.home-2{position:absolute;left:0;top:0;width:78px;height:42px;display:block}
+.nearby{position:absolute;left:21.3px;top:29px;color:var(--muted);white-space:pre}
+.nearby-2{position:absolute;left:78px;top:0;width:78px;height:42px;display:block}
+.icon-background-2{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:999px;background:var(--ink);overflow:hidden}
+.sell{position:absolute;left:29.8px;top:29px;color:var(--muted);white-space:pre}
+.sell-2{position:absolute;left:156px;top:0;width:78px;height:42px;display:block}
+.messages{position:absolute;left:14.3px;top:29px;color:var(--muted);white-space:pre}
+.messages-2{position:absolute;left:234px;top:0;width:78px;height:42px;display:block}
+.profile{position:absolute;left:22.8px;top:29px;color:var(--ink);white-space:pre}
+.profile-2{position:absolute;left:312px;top:0;width:78px;height:42px;display:block}
+.five-tabs{position:absolute;left:0;top:9px;width:390px;height:42px}
+.home-indicator{position:absolute;left:136px;top:60px;width:118px;height:4px;border-radius:9px;background:var(--ink)}
+.bottom-navigation{position:absolute;left:0;bottom:0;width:390px;height:73px;background:#fffffff0}

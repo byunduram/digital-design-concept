@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chat List · Xianyu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/p27-chats.css">
+</head>
+<body>
+<div class="app screen">
+  <header class="ios-status-bar">
+    <p class="i6-13-17 text">9:41</p>
+    <p class="i6-12-15 text-2">▂ ▄ ▆   5G   ▰</p>
+  </header>
+  <header class="app-header">
+    <a class="back-button" data-n="64:2570" href="p26-messages.html" aria-label="back button">
+      <img class="back-icon" src="assets/back-icon-6.svg" width="20" height="20" alt="">
+    </a>
+    <p class="d7-19-25-t chats">Chats</p>
+    <a class="bell-button" data-n="64:2574" href="p29-notifications.html" aria-label="bell button">
+      <img class="back-icon" src="assets/bell-icon-4.svg" width="20" height="20" alt="">
+    </a>
+  </header>
+  <main class="screen-content">
+    <div class="introduction">
+      <div class="conversations-2">
+        <p class="i6-11-13 conversations">CONVERSATIONS</p>
+      </div>
+      <h1 class="d7-31-40-t all-your-chats">All your chats</h1>
+      <p class="i4-13-16 text-3">Find messages linked to items you’re buying or selling.</p>
+    </div>
+    <div class="inbox-filters">
+      <button class="all" data-n="64:2583">
+        <span class="i7-14-17 conversations">All</span>
+      </button>
+      <button class="unread" data-n="64:2585">
+        <span class="i7-14-17 conversations">Unread</span>
+      </button>
+    </div>
+    <p class="i6-12-15 all-conversations" data-show="allChats">All conversations</p>
+    <p class="i6-12-15 all-conversations" data-show="unreadOnly" hidden>Unread conversations</p>
+    <button class="conversation-xiao-lin" data-n="64:2589" data-show="allChats">
+      <img class="contact-photo" src="assets/avatar.jpg" alt="Orange cat profile photo">
+      <span class="conversation-summary">
+        <span class="i7-15-18 all-your-chats">Xiao Lin</span>
+        <span class="i4-13-16 text-3">Battery screenshot added · 88% health</span>
+      </span>
+      <span class="time-and-read-status">
+        <span class="i5-11-13 all-conversations">14:26</span>
+        <span class="new-2" data-show="sellerUnread">
+          <span class="i6-11-13 new">New</span>
+        </span>
+      </span>
+    </button>
+    <button class="conversation-xiao-lin" data-n="64:2598" data-show="showUnreadConversation" hidden>
+      <img class="contact-photo" src="assets/avatar.jpg" alt="Orange cat profile photo">
+      <span class="conversation-summary">
+        <span class="i7-15-18 all-your-chats">Xiao Lin</span>
+        <span class="i4-13-16 text-3">Battery screenshot added · 88% health</span>
+      </span>
+      <span class="time-and-read-status">
+        <span class="i5-11-13 all-conversations">14:26</span>
+        <span class="new-2" data-show="sellerUnread">
+          <span class="i6-11-13 new">New</span>
+        </span>
+      </span>
+    </button>
+    <a class="conversation-xiao-lin" data-n="64:2607" data-show="otherChatVisible" href="seller-replies.html">
+      <img class="contact-photo" src="assets/avatar.jpg" alt="Orange cat profile photo">
+      <span class="conversation-summary-2">
+        <span class="i7-15-18 all-your-chats">Zhou · Buyer</span>
+        <span class="i4-13-16 text-3">Can you share the battery screenshot?</span>
+      </span>
+      <span class="time-and-read-status-2">
+        <span class="i5-11-13 all-conversations">14:22</span>
+      </span>
+    </a>
+    <div class="unread-empty-state" data-show="showUnreadEmpty" hidden>
+      <p class="i7-15-18 conversations">You’re all caught up</p>
+      <p class="i4-13-16 all-conversations">New unread messages will appear here.</p>
+    </div>
+    <button class="mark-conversations-as-read" data-n="64:2621" data-show="allChats">
+      <span class="i7-12-15 conversations">Mark conversations as read</span>
+    </button>
+  </main>
+  <div class="actions-and-safe-area">
+    <div class="bottom-navigation">
+      <a class="tab-home" data-n="64:2624" href="p07-home.html">
+        <span class="icon-plate">
+          <img class="back-icon" src="assets/home-icon-3.svg" width="17" height="17" alt="">
+        </span>
+        <span class="i5-10-12 conversations">Home</span>
+      </a>
+      <a class="tab-home" data-n="64:2629" href="p18-nearby.html">
+        <span class="icon-plate">
+          <img class="back-icon" src="assets/pin-icon-3.svg" width="17" height="17" alt="">
+        </span>
+        <span class="i5-10-12 conversations">Nearby</span>
+      </a>
+      <a class="tab-home" data-n="64:2634" href="sell-review.html">
+        <span class="icon-plate-2">
+          <img class="back-icon" src="assets/plus-icon-2.svg" width="17" height="17" alt="">
+        </span>
+        <span class="i5-10-12 conversations">Sell</span>
+      </a>
+      <div class="tab-home">
+        <div class="icon-plate-2">
+          <img class="back-icon" src="assets/chat-icon-3.svg" width="17" height="17" alt="">
+        </div>
+        <p class="i7-10-12 conversations">Messages</p>
+      </div>
+      <a class="tab-home" data-n="64:2644" href="p30-profile.html">
+        <span class="icon-plate">
+          <img class="back-icon" src="assets/user-icon-2.svg" width="17" height="17" alt="">
+        </span>
+        <span class="i5-10-12 conversations">Profile</span>
+      </a>
+    </div>
+    <div class="home-indicator-area">
+      <div class="home-indicator"></div>
+    </div>
+  </div>
+</div>
+<script src="js/proto-data.js"></script>
+<script src="js/proto.js"></script>
+</body>
+</html>

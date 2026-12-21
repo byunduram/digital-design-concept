@@ -1,0 +1,29 @@
+/* Choose a category */
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{flex:none;width:100%;height:40px;position:relative;background:var(--paper)}
+.text-3{flex:none;color:var(--ink);white-space:pre}
+.back{flex:none;width:40px;height:42px;border-radius:14px;background:#f2f4f7;overflow:hidden;display:flex;align-items:center}
+.save-draft{flex:none;border-radius:16px;background:var(--paper);overflow:hidden;display:flex;align-items:flex-start;padding:7px 10px 7px 10px}
+.navigation{flex:none;width:100%;height:50px;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:0 16px 0 16px}
+.top-chrome{flex:none;width:100%;background:var(--paper);display:flex;flex-direction:column;align-items:flex-start}
+.text-4{flex:none;color:var(--muted);white-space:pre}
+.step-1{flex:none;width:41.25px;height:4px;border-radius:10px;background:var(--ink)}
+.step-2{flex:none;width:41.25px;height:4px;border-radius:10px;background:var(--line)}
+.stepper{flex:none;width:100%;display:flex;align-items:flex-start;gap:4px}
+.progress{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.what-are-you-selling{flex:none;width:100%;color:var(--ink)}
+.text-5{flex:none;width:100%;color:var(--muted)}
+.row-labels{flex:none;width:318px;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.tablets{flex:none;width:100%;display:flex;align-items:center;gap:10px;padding:6px 0 6px 0}
+.divider{flex:none;width:100%;height:1px;background:var(--line)}
+.choose-a-category{flex:none;width:100%;border-radius:22px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:12px 12px 12px 12px}
+.selected-category{flex:none;width:100%;border-radius:22px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px 12px 12px 12px}
+.seller-content{flex:1 1 0;min-height:0;width:100%;overflow:hidden auto;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:20px 16px 16px 16px}
+.label{position:absolute;left:0;top:9px;width:358px;height:17px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button{flex:none;width:358px;height:35px;position:relative;border-radius:999px;display:block}
+.continue{flex:none;width:100%;height:48px;border-radius:999px;background:var(--ink);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.home-indicator{flex:none;width:134px;height:4px;border-radius:10px;background:var(--ink)}
+.system-gesture-area{flex:none;width:100%;display:flex;justify-content:center;align-items:flex-start;padding:8px 0 0 0}
+.bottom-actions{flex:none;width:100%;background:#fffffff0;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:10px 16px 7px 16px}
+.screen{display:flex;flex-direction:column}

@@ -1,0 +1,8 @@
+/* Compose a message */
+.compose-a-message{flex:none;width:100%;color:var(--ink)}
+.text{flex:none;width:100%;color:var(--muted)}
+.text-2{flex:none;color:var(--ink);white-space:pre}
+.thanks-that-answers-my{flex:none;width:100%;min-height:46px;border-radius:28px;background:var(--cream);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.is-local-pickup-available{flex:none;width:100%;min-height:46px;border-radius:28px;background:var(--bg);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.cancel{flex:none;width:100%;min-height:46px;border-radius:28px;background:var(--paper);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.screen{display:flex;flex-direction:column;gap:12px;padding:16px 16px 16px 16px;width:342px;height:auto}

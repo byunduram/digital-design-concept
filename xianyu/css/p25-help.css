@@ -1,0 +1,85 @@
+/* Help Center */
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{position:absolute;left:0;top:0;width:390px;height:40px;background:var(--paper)}
+.back-icon{position:absolute;left:8px;top:8px}
+.back{position:absolute;left:16px;top:11.5px;width:34px;height:34px;border-radius:14px;background:#f2f4f7;overflow:hidden;display:block}
+.screen-title{position:absolute;left:60px;top:15px;color:var(--ink);white-space:pre}
+.top-navigation{position:absolute;left:0;top:40px;width:390px;height:57px}
+.support{position:absolute;left:0;top:0;width:358px;color:var(--muted)}
+.how-can-i-help{position:absolute;left:0;top:17px;width:358px;color:var(--ink)}
+.text-3{position:absolute;left:0;top:56px;width:358px;color:var(--muted)}
+.how-can-i-help-2{flex:none;margin:12px 0 0 16px;width:358px;height:73px;position:relative}
+.search-icon{position:absolute;left:13px;top:11px}
+.search-secondhand-finds{position:absolute;left:39px;top:11.5px;color:var(--muted);white-space:pre}
+.search-field{position:absolute;left:0;top:0;width:284px;height:40px;border-radius:999px;background:#f3f4f6;display:block}
+.label{position:absolute;left:0;top:9px;width:69px;height:17px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button{position:absolute;left:289px;top:2.5px;width:69px;height:35px;border-radius:999px;background:var(--ink);display:block}
+.faq-search{flex:none;margin:8px 0 0 16px;width:358px;height:40px;position:relative}
+.text-4{position:absolute;left:12px;top:12px;width:334px;color:var(--muted)}
+.q{position:absolute;left:5px;top:5px;color:var(--ink);white-space:pre}
+.key-q{position:absolute;left:0;top:0;width:20px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-w{position:absolute;left:23px;top:0;width:23px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-e{position:absolute;left:49px;top:0;width:18px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-r{position:absolute;left:70px;top:0;width:18px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-t{position:absolute;left:91px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-y{position:absolute;left:113px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-u{position:absolute;left:135px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-i{position:absolute;left:157px;top:0;width:14px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-o{position:absolute;left:174px;top:0;width:20px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-p{position:absolute;left:197px;top:0;width:18px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.keys{position:absolute;left:12px;top:32px;width:334px;height:25px}
+.key-a{position:absolute;left:0;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-s{position:absolute;left:22px;top:0;width:18px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-d{position:absolute;left:43px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-f{position:absolute;left:65px;top:0;width:18px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-g{position:absolute;left:86px;top:0;width:20px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-h{position:absolute;left:109px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-j{position:absolute;left:131px;top:0;width:17px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-k{position:absolute;left:151px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-l{position:absolute;left:173px;top:0;width:17px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.keys-2{position:absolute;left:12px;top:63px;width:334px;height:25px}
+.key-x{position:absolute;left:22px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-c{position:absolute;left:44px;top:0;width:20px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-v{position:absolute;left:67px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-b{position:absolute;left:89px;top:0;width:18px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-n{position:absolute;left:110px;top:0;width:19px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.key-m{position:absolute;left:132px;top:0;width:21px;height:25px;border-radius:16px;background:var(--bg);overflow:hidden;display:block}
+.keys-3{position:absolute;left:12px;top:94px;width:334px;height:25px}
+.label-2{position:absolute;left:0;top:9px;width:58px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button-2{position:absolute;left:12px;top:125px;width:58px;height:35px;border-radius:999px;background:#f3f4f6;display:block}
+.faq-keyboard{flex:none;margin:8px 0 0 16px;width:358px;height:172px;position:relative;border-radius:16px;background:var(--paper);overflow:hidden}
+.label-3{position:absolute;left:0;top:7px;width:51px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter{position:absolute;left:0;top:0;width:51px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.label-4{position:absolute;left:0;top:7px;width:67px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-2{position:absolute;left:59px;top:0;width:67px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.label-5{position:absolute;left:0;top:7px;width:65px;height:14px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.order-status-filter-3{position:absolute;left:134px;top:0;width:65px;height:28px;border-radius:999px;background:#f1f2f4;display:block}
+.browse-help{flex:none;margin:8px 0 0 16px;width:358px;height:28px;position:relative}
+.common-questions{flex:none;margin:8px 0 0 16px;width:358px;color:var(--ink)}
+.text-5{flex:none;margin:12px 0 0 12px;width:334px;color:var(--ink)}
+.text-6{position:absolute;left:0;top:0;width:334px;color:var(--muted)}
+.trade-answer{flex:none;margin:8px 0 0 12px;width:334px;height:30px;position:relative}
+.trade-faq{flex:none;margin:8px 0 0 16px;width:358px;border-radius:16px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:0 0 12px 0}
+.account-answer{flex:none;margin:8px 0 0 12px;width:334px;height:15px;position:relative}
+.text-7{position:absolute;left:12px;top:12px;width:334px;color:var(--green)}
+.no-exact-faq-match{flex:none;margin:8px 0 0 16px;width:358px;height:39px;position:relative;border-radius:16px;background:var(--greenbg);overflow:hidden}
+.label-6{position:absolute;left:0;top:9px;width:129px;height:17px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button-3{flex:none;margin:8px 0 0 16px;width:129px;height:35px;position:relative;border-radius:999px;background:var(--ink);display:block}
+.screen-content{position:absolute;left:0;top:97px;bottom:73px;width:390px;overflow:hidden auto;display:flex;flex-direction:column;align-items:flex-start;padding:0 0 16px 0}
+.home-icon{position:absolute;left:10px;top:4.5px}
+.icon-background{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:12px;overflow:hidden}
+.home{position:absolute;left:24.3px;top:29px;color:var(--muted);white-space:pre}
+.home-2{position:absolute;left:0;top:0;width:78px;height:42px;display:block}
+.nearby{position:absolute;left:21.3px;top:29px;color:var(--muted);white-space:pre}
+.nearby-2{position:absolute;left:78px;top:0;width:78px;height:42px;display:block}
+.icon-background-2{position:absolute;left:19.8px;top:0;width:38px;height:27px;border-radius:999px;background:var(--ink);overflow:hidden}
+.sell{position:absolute;left:29.8px;top:29px;color:var(--muted);white-space:pre}
+.sell-2{position:absolute;left:156px;top:0;width:78px;height:42px;display:block}
+.messages{position:absolute;left:14.3px;top:29px;color:var(--muted);white-space:pre}
+.messages-2{position:absolute;left:234px;top:0;width:78px;height:42px;display:block}
+.profile{position:absolute;left:22.8px;top:29px;color:var(--ink);white-space:pre}
+.profile-2{position:absolute;left:312px;top:0;width:78px;height:42px;display:block}
+.five-tabs{position:absolute;left:0;top:9px;width:390px;height:42px}
+.home-indicator{position:absolute;left:136px;top:60px;width:118px;height:4px;border-radius:9px;background:var(--ink)}
+.bottom-navigation{position:absolute;left:0;bottom:0;width:390px;height:73px;background:#fffffff0}

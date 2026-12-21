@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Order Detail · Xianyu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/p22-order.css">
+</head>
+<body>
+<div class="app screen">
+  <header class="ios-status-bar">
+    <p class="i6-13-17 text">9:41</p>
+    <p class="i6-12-15 text-2">▂ ▄ ▆   5G   ▰</p>
+  </header>
+  <header class="navigation-bar">
+    <button class="back" data-n="64:1536" aria-label="Back">
+      <span class="d7-26-34-t text-3">‹</span>
+    </button>
+    <p class="i7-16-21 order-details">Order details</p>
+    <div class="trailing-inset"></div>
+  </header>
+  <main class="screen-body">
+    <p class="i7-11-15 order-xu-61240">ORDER XU-61240</p>
+    <h1 class="d7-28-36-t order-details-2">Order details</h1>
+    <p class="i4-14-18 text-4">Payment and shipping are simulated in this demo.</p>
+    <div class="order-timeline">
+      <p class="d7-21-27-t order-details-2" data-text="orderStatus">Awaiting shipment</p>
+      <p class="i5-13-17 text-5">Payment confirmed · Dec 16</p>
+      <p class="i4-12-16 text-4">Inspect your item before confirming receipt.</p>
+    </div>
+    <div class="listing-summary">
+      <img class="original-seller-photograph" src="assets/ipad.jpg" alt="iPad Air 5 with its box and cable">
+      <div class="listing-details">
+        <p class="i7-14-18 order-details-2">iPad Air 5 · 64 GB Wi-Fi</p>
+        <p class="i5-13-17 order-xu-61240">¥2,180 · Private seller</p>
+        <p class="i4-12-16 text-4">Xiao Lin · Shanghai</p>
+      </div>
+    </div>
+    <div class="order-timeline">
+      <p class="i7-11-15 text-4">DELIVERY</p>
+      <p class="i6-14-18 order-details-2" data-text="selectedAddress">Lin Chen · 88 Wukang Road</p>
+    </div>
+    <div class="order-timeline">
+      <a class="view-condition-record" data-n="64:1744" href="pre-purchase.html">
+        <span class="item-label">
+          <span class="i6-14-18 order-details-2">View condition record</span>
+          <span class="i4-12-16 text-4">Review disclosure sources</span>
+        </span>
+        <span class="i6-14-18 text-6">›</span>
+      </a>
+      <a class="view-condition-record" data-n="64:1749" href="p25-help.html">
+        <span class="item-label">
+          <span class="i6-14-18 order-details-2">Get help</span>
+          <span class="i4-12-16 text-4">Delivery or item not as described</span>
+        </span>
+        <span class="i6-14-18 text-6">›</span>
+      </a>
+    </div>
+  </main>
+  <div class="bottom-actions">
+    <button class="simulate-shipment-delivery" data-n="64:1754" data-show="canDeliver">
+      <span class="i7-13-17 label">Simulate shipment &amp; delivery</span>
+    </button>
+    <button class="simulate-shipment-delivery" data-n="64:1756" data-show="canComplete" hidden>
+      <span class="i7-13-17 label">Confirm receipt</span>
+    </button>
+    <a class="back-to-orders" data-n="64:1758" data-show="completed" hidden href="p21-orders.html">
+      <span class="i7-13-17 label-2">Back to orders</span>
+    </a>
+    <div class="home-indicator">
+      <div class="rectangle"></div>
+    </div>
+  </div>
+</div>
+<script src="js/proto-data.js"></script>
+<script src="js/proto.js"></script>
+</body>
+</html>

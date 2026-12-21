@@ -1,0 +1,26 @@
+/* Splash Screen */
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{flex:none;width:100%;height:40px;position:relative;background:var(--paper)}
+.fig1-splash-graphic{position:absolute;left:-8px;top:92px;width:370px;height:385px;transform:rotate(6deg);transform-origin:0 0;border-radius:38px;background:linear-gradient(180deg, #d0ecfdff 0%, #b9e0f9ff 100%)}
+.fig1-sparkle-topright{position:absolute;left:296px;top:114px}
+.fig1-sparkle-midright{position:absolute;left:294px;top:402px}
+.fig1-sparkle-dark{position:absolute;left:64px;top:392px}
+.app-header{flex:none;width:100%;height:0.01px;position:relative}
+.fish-icon{flex:none}
+.xianyu-fish-mark{flex:none;width:78px;height:70px;position:relative;border-radius:20px;background:#1c1c21;overflow:hidden;display:flex;justify-content:center;align-items:center}
+.xianyu{flex:none;position:relative;color:var(--ink);white-space:pre}
+.text-3{flex:none;position:relative;color:#2e3845;white-space:pre}
+.frame{flex:none;width:18px;height:5px;border-radius:999px;background:#1f1f24}
+.ellipse{flex:none;width:5px;height:5px;border-radius:50%;background:#c7ccd6}
+.fig1-dots{position:absolute;left:175px;top:492px;width:40px;min-height:5px;background:var(--paper);display:flex;justify-content:center;align-items:center;gap:6px}
+.screen-content{flex:1 1 0;min-height:0;width:100%;position:relative;overflow:hidden auto;display:flex;flex-direction:column;justify-content:safe center;align-items:center;gap:18px;padding:0 24px 175px 24px}
+.get-started{flex:none;color:var(--paper);white-space:pre}
+.get-started-2{flex:none;width:100%;height:52px;border-radius:999px;background:linear-gradient(180deg, #2e2e33ff 0%, #141417ff 100%);box-shadow:0 8px 20px -4px #11111224;overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.log-in{flex:none;color:#1f242e;white-space:pre}
+.fig1-splash-login-link{flex:none;width:100%;display:flex;justify-content:center;align-items:center;padding:4px 16px 4px 16px}
+.primary-and-secondary-actions{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:4px 24px 8px 24px}
+.home-indicator{flex:none;width:114px;height:5px;border-radius:3px;background:var(--ink)}
+.home-indicator-area{flex:none;width:100%;height:24px;display:flex;justify-content:center;align-items:center}
+.actions-and-safe-area{flex:none;width:100%;position:relative;border-radius:36px 36px 0 0;background:#cae9fc;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:18px 0 4px 0}
+.screen{background:var(--paper);display:flex;flex-direction:column}

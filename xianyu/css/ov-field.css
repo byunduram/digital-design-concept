@@ -1,0 +1,19 @@
+/* Edit seller field */
+.dismiss-text-entry{flex:1 1 0;min-height:0;width:100%;overflow:hidden auto}
+.edit-value{flex:none;color:var(--muted);white-space:pre}
+.listing-title{flex:none;width:100%;color:var(--ink)}
+.editor-label{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.your-input{flex:none;color:var(--ink);width:100%;min-height:18px}
+.focused-input{flex:none;width:100%;min-height:55px;border-radius:12px;background:var(--bg);box-shadow:inset 0 0 0 2px var(--ink);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:12px 12px 12px 12px}
+.text{flex:none;color:var(--orange);white-space:pre}
+.text-2{flex:none;color:var(--ink);white-space:pre}
+.box{flex:none;width:26px;height:34px;border-radius:8px;background:var(--paper);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.keyboard-row{flex:none;width:100%;display:flex;justify-content:center;align-items:flex-start;gap:5px}
+.clear{flex:none;width:75px;height:34px;border-radius:8px;background:var(--paper);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.space{flex:none;width:150px;height:34px;border-radius:8px;background:var(--paper);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.keyboard-controls{flex:none;width:100%;display:flex;justify-content:center;align-items:flex-start;gap:6px}
+.demo-keyboard{flex:none;width:100%;border-radius:12px;background:var(--line);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:8px 8px 8px 8px}
+.save-entry{flex:none;color:var(--paper);white-space:pre}
+.save-entry-2{flex:none;width:100%;border-radius:999px;background:var(--ink);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:13px 13px 13px 13px}
+.editor{flex:none;width:100%;border-radius:24px 24px 0 0;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:16px 16px 16px 16px}
+.screen{background:#00000057;display:flex;flex-direction:column}

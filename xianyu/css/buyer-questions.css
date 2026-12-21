@@ -1,0 +1,46 @@
+/* Buyer Structured Questions */
+.text{position:absolute;left:16px;top:11.5px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:296px;top:13px;color:var(--ink);white-space:pre}
+.box{position:absolute;left:0;top:0;width:390px;height:44px;background:var(--paper)}
+.text-3{position:absolute;left:16px;top:8px;color:var(--ink);white-space:pre}
+.text-4{position:absolute;left:32px;top:10px;width:313px;color:var(--ink);text-align:center}
+.text-5{position:absolute;left:353px;top:13px;color:var(--muted);white-space:pre}
+.box-2{position:absolute;left:0;top:44px;width:390px;height:44px}
+.content{position:absolute;left:0;top:0;right:0;bottom:84px;overflow:hidden auto}
+.inner{position:relative;height:760px}
+.ipad{position:absolute;left:12px;top:8px;width:60px;height:60px;border-radius:10px;object-fit:cover}
+.ipad-air-5-64g{position:absolute;left:0;top:0;width:262px;color:var(--ink)}
+.text-6{position:absolute;left:0;top:23px;width:262px;color:var(--orange)}
+.box-3{position:absolute;left:84px;top:8px;width:262px;height:41px}
+.box-4{flex:none;margin:16px 0 0 16px;width:358px;height:76px;position:relative;border-radius:16px;background:var(--paper);display:block}
+.text-7{flex:none;margin:10px 0 0 16px;color:var(--muted);white-space:pre}
+.box-5{position:absolute;left:0;top:0;width:28px;height:28px;border-radius:22px;object-fit:cover}
+.text-8{position:absolute;left:10px;top:10px;width:250px;color:var(--ink)}
+.box-6{position:absolute;left:36px;top:0;width:270px;height:56px;border-radius:16px;background:var(--paper);overflow:hidden}
+.box-7{flex:none;margin:10px 0 0 16px;width:358px;height:56px;position:relative}
+.text-9{position:absolute;left:10px;top:10px;width:268px;color:var(--paper);min-height:18px}
+.box-8{position:absolute;left:74px;top:0;width:284px;height:56px;border-radius:999px;background:var(--ink);overflow:hidden}
+.box-9{flex:none;margin:8px 0 0 16px;width:358px;height:110px;position:relative}
+.text-10{flex:none;margin:8px 0 0 16px;color:var(--muted);white-space:pre}
+.ask-about-this-item{flex:none;width:100%;color:var(--ink)}
+.text-11{flex:none;width:100%;color:var(--muted)}
+.text-12{flex:none;color:var(--green);white-space:pre}
+.checkbox{flex:none;width:20px;height:20px;border-radius:5px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.text-13{flex:none;width:290px;color:var(--ink)}
+.can-you-share-a{flex:none;width:100%;border-radius:8px;background:var(--bg);overflow:hidden;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 8px}
+.text-14{flex:none;width:100%;color:var(--orange)}
+.label{position:absolute;left:0;top:9px;width:334px;height:17px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.generate-send-questions{flex:none;width:100%;height:36px;position:relative;border-radius:999px;background:var(--ink);display:block}
+.c04-select-questions{flex:none;margin:13px 0 0 16px;width:358px;border-radius:14px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 12px 12px 12px}
+.text-15{flex:none;width:100%;color:var(--green)}
+.text-16{flex:none;width:100%;color:var(--ink);min-height:18px}
+.label-2{position:absolute;left:0;top:9px;width:334px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.ask-another-question{flex:none;width:100%;height:36px;position:relative;border-radius:999px;background:#f3f4f6;display:block}
+.seller-response{flex:none;margin:8px 0 0 16px;width:358px;border-radius:14px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 12px 12px 12px}
+.box-10{position:absolute;left:0;top:88px;width:390px;min-height:672px;display:flex;flex-direction:column;align-items:flex-start;padding:0 0 109px 0}
+.label-3{position:absolute;left:0;top:9px;width:364px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.chat-composer-shortcut{position:absolute;left:10px;top:8px;width:368px;min-height:40px;border-radius:14px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:2px 2px 2px 2px}
+.box-11{position:absolute;left:0;top:0;width:390px;height:62px}
+.box-12{position:absolute;left:135px;top:9px;width:120px;height:4px;border-radius:2px;background:var(--ink)}
+.box-13{position:absolute;left:0;top:62px;width:390px;height:22px;background:var(--paper)}
+.box-14{position:absolute;left:0;bottom:0;width:390px;height:84px;background:var(--paper)}

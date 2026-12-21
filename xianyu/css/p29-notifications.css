@@ -1,0 +1,31 @@
+/* Notification Center */
+.text{position:absolute;left:16px;top:12px;color:var(--ink);white-space:pre}
+.text-2{position:absolute;left:284px;top:12px;color:var(--ink);white-space:pre}
+.ios-status-bar{flex:none;width:100%;height:40px;position:relative;background:var(--paper)}
+.back-icon{flex:none}
+.back-button{flex:none;width:40px;height:40px;border-radius:14px;background:#f2f4f7;overflow:hidden;display:flex;justify-content:center;align-items:center}
+.notifications{flex:none;width:254px;color:var(--ink)}
+.dots-button{flex:none;width:40px;height:40px;border-radius:28px;background:var(--paper);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.app-header{flex:none;width:100%;height:54px;display:flex;align-items:center;gap:12px;padding:0 16px 0 16px}
+.marketplace-updates{flex:none;color:var(--ink);white-space:pre}
+.marketplace-updates-2{flex:none;border-radius:10px;background:var(--cream);overflow:hidden;display:flex;align-items:flex-start;padding:4px 8px 4px 8px}
+.notifications-2{flex:none;width:100%;color:var(--ink)}
+.text-3{flex:none;width:100%;color:var(--muted)}
+.introduction{flex:none;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.all{flex:none;width:83.5px;min-height:39px;border-radius:16px;background:var(--paper);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.filter-tabs{flex:none;width:100%;display:flex;align-items:center;gap:8px}
+.all-2{flex:none;color:var(--muted);white-space:pre}
+.box-badge{flex:none;width:44px;height:44px;border-radius:16px;background:var(--cream);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.description{flex:none;width:251px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.shipping-update{flex:none;width:100%;border-radius:22px;background:var(--paper);overflow:hidden;display:flex;align-items:center;gap:12px;padding:12px 12px 12px 12px}
+.text-4{flex:none;width:307px;color:var(--muted)}
+.trust-and-safety{flex:none;width:100%;border-radius:16px;background:var(--cream);overflow:hidden;display:flex;align-items:center;gap:8px;padding:12px 12px 12px 12px}
+.screen-content{flex:1 1 0;min-height:0;width:100%;overflow:hidden auto;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:16px 16px 16px 16px}
+.icon-plate{flex:none;width:38px;height:25px;border-radius:16px;overflow:hidden;display:flex;justify-content:center;align-items:center}
+.tab-home{flex:none;width:78px;height:49px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}
+.icon-plate-2{flex:none;width:38px;height:25px;border-radius:999px;background:var(--ink);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.bottom-navigation{flex:none;width:100%;height:49px;background:var(--paper);display:flex;align-items:center}
+.home-indicator{flex:none;width:114px;height:5px;border-radius:3px;background:var(--ink)}
+.home-indicator-area{flex:none;width:100%;height:24px;background:var(--paper);display:flex;justify-content:center;align-items:center}
+.actions-and-safe-area{flex:none;width:100%;height:73px;background:#fffffff0;display:flex;flex-direction:column;align-items:flex-start}
+.screen{display:flex;flex-direction:column}

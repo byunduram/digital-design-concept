@@ -1,0 +1,24 @@
+/* Edit flaw mark */
+.top-chrome{flex:1 1 0;min-height:0;width:100%;overflow:hidden auto}
+.sheet-handle{flex:none;width:34px;height:4px;border-radius:10px;background:var(--line)}
+.sheet-handle-alignment{flex:none;width:100%;display:flex;justify-content:center;align-items:flex-start}
+.describe-the-flaw{flex:none;width:100%;color:var(--ink)}
+.text{flex:none;width:100%;color:var(--muted)}
+.ipad-corner-seller-photo{flex:none;width:100%;height:142px;border-radius:16px;object-fit:cover}
+.description{flex:none;color:var(--muted);white-space:pre}
+.light-scratch{flex:none;color:var(--ink);white-space:pre}
+.light-scratch-2{flex:none;border-radius:16px;background:var(--cream);overflow:hidden;display:flex;align-items:flex-start;padding:7px 10px 7px 10px}
+.description-suggestions{flex:none;display:flex;align-items:flex-start;gap:6px}
+.description-2{flex:none;width:100%;border-radius:22px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px 12px 12px 12px}
+.cancel{flex:none;border-radius:16px;background:var(--paper);overflow:hidden;display:flex;align-items:flex-start;padding:7px 10px 7px 10px}
+.seller-content{flex:none;width:100%;border-radius:24px 24px 0 0;background:var(--paper);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:16px 16px 12px 16px}
+.label{position:absolute;left:0;top:9px;width:358px;height:17px;color:var(--paper);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button{flex:none;width:358px;height:35px;position:relative;border-radius:999px;display:block}
+.save-highlight{flex:none;width:100%;height:48px;border-radius:999px;background:var(--ink);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.label-2{position:absolute;left:0;top:9px;width:356px;height:17px;color:var(--ink);text-align:center;display:flex;align-items:center;justify-content:center}
+.action-button-2{flex:none;width:356px;height:35px;position:relative;border-radius:999px;display:block}
+.delete-highlight{flex:none;width:100%;height:48px;border-radius:28px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;display:flex;justify-content:center;align-items:center}
+.home-indicator{flex:none;width:134px;height:4px;border-radius:10px;background:var(--ink)}
+.system-gesture-area{flex:none;width:100%;display:flex;justify-content:center;align-items:flex-start;padding:8px 0 0 0}
+.bottom-actions{flex:none;width:100%;background:var(--paper);display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:0 16px 12px 16px}
+.screen{background:#00000057;display:flex;flex-direction:column}

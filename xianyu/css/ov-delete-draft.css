@@ -1,0 +1,7 @@
+/* Delete this draft? */
+.delete-this-draft{flex:none;width:100%;color:var(--ink)}
+.text{flex:none;width:100%;color:var(--muted)}
+.delete-draft{flex:none;color:var(--ink);white-space:pre}
+.delete-draft-2{flex:none;width:100%;min-height:46px;border-radius:999px;background:var(--soft);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.keep-draft{flex:none;width:100%;min-height:46px;border-radius:999px;background:#f2f3f6;overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.screen{display:flex;flex-direction:column;gap:12px;padding:16px 16px 16px 16px;width:342px;height:auto}

@@ -1,0 +1,10 @@
+/* Battery health evidence */
+.battery-health-evidence{flex:none;width:100%;color:var(--ink)}
+.text{flex:none;width:100%;color:var(--muted)}
+.settings-battery{flex:none;color:var(--muted);white-space:pre}
+.maximum-capacity{flex:none;color:var(--ink);white-space:pre}
+.text-2{flex:none;color:var(--green);white-space:pre}
+.battery-health-screenshot{flex:none;width:100%;border-radius:22px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:16px 16px 16px 16px}
+.close{flex:none;color:var(--paper);white-space:pre}
+.close-2{flex:none;width:100%;min-height:46px;border-radius:999px;background:var(--ink);overflow:hidden;display:flex;justify-content:center;align-items:center;padding:10px 16px 10px 16px}
+.screen{display:flex;flex-direction:column;gap:12px;padding:16px 16px 16px 16px;width:342px;height:auto}
