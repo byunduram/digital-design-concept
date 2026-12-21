@@ -1,0 +1,37 @@
+/* 머리줄 */
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:21px 14px 14px}
+.head-left{display:flex;align-items:center;gap:7px}
+.back{margin-left:-8px}
+.head h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px}
+.text-btn{min-height:48px;padding:14px 7px;font-family:var(--cn);color:var(--rose)}
+.scroll{padding:0 14px 21px}
+
+.hero{padding:21px;display:flex;flex-direction:column;align-items:center;gap:7px}
+.hero-icon{width:48px;height:48px;border-radius:12px;background:#fff0f3;display:grid;place-items:center}
+.hero h2{padding-top:7px;font-family:var(--cn);font-size:16px;line-height:22px}
+.hero strong{font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px;color:var(--out)}
+.kind,.tag{padding:0 7px;border-radius:10px;background:var(--tint);font-size:11px;line-height:14px}
+
+/* 세부 항목 */
+.meta{margin:0}
+.meta .row{padding:7px 0}
+.meta .row:first-child{padding-top:0} .meta .row:last-child{padding-bottom:0}
+.meta .row+.row{border-top:1px solid var(--line)}
+.meta dt{color:var(--sub)} .meta dd{margin:0}
+.meta .b{font-weight:500}
+.meta .tag{background:#fff0f3;color:#8f2448}
+.meta .none{font-size:12px;line-height:16px;color:var(--sub)}
+
+/* 영수증 */
+.receipt{display:block;width:100%;text-align:left}
+.t11{font-family:var(--cn);font-size:11px;line-height:14px;color:var(--rose)}
+.receipt img{width:100%;height:144px;margin-top:14px;object-fit:cover;border:1px solid var(--line);border-radius:12px}
+.log{text-align:center;font-size:11px;line-height:14px;color:var(--sub)}
+.foot{flex:none;padding:7px 14px 28px}
+.delete{height:48px;border-radius:12px;background:#ffe8ee;color:var(--out);display:flex;align-items:center;justify-content:center;gap:7px;font-family:var(--cn)}
+
+dialog{border:0;padding:0;background:none;max-width:none}
+dialog::backdrop{background:#5a4a52cc}
+dialog img{width:min(347px,92vw);height:auto;border-radius:12px}
+
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}

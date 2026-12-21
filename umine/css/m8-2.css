@@ -1,0 +1,49 @@
+/* 숫자·영문만 중간 굵기 */
+.n{font-weight:500}
+
+/* 머리글 */
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:21px 14px 14px}
+.back{margin-left:-8px;flex:none}
+.head-title{display:flex;align-items:center;gap:7px}
+.head h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px;white-space:nowrap}
+.scroll{padding:0 14px 21px}
+
+/* 아래 저장 막대 */
+.foot{flex:none;display:flex;align-items:center;justify-content:space-between;padding:14px 14px 28px;background:#fff;border-top:1px solid var(--line);border-radius:20px}
+.foot b{display:block;font-weight:400;font-size:16px;line-height:22px;color:var(--out)}
+.save{height:48px;padding:14px 21px;border-radius:12px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);font-family:var(--cn)}
+
+.save[aria-disabled=true]{opacity:.45;pointer-events:none}
+.all{height:48px;padding:0 7px;font-family:var(--cn);color:var(--rose)}
+.rose{color:var(--rose)}
+.notice{display:flex;align-items:flex-start;gap:7px;padding:14px;border:1px solid var(--line);border-radius:16px;background:#d48b1c26;white-space:nowrap}
+
+/* 알아낸 내역 한 건 */
+.bill{display:flex;flex-direction:column;gap:14px}
+.bill-top{display:flex;align-items:flex-start;gap:7px}
+.bill-top b{font-weight:500;font-size:16px;line-height:22px;color:var(--out);white-space:nowrap}
+.bill-what{flex:1;min-width:0;white-space:nowrap}
+.h16{font-family:var(--cn);font-size:16px;line-height:22px}
+.check{position:relative;flex:none;align-self:center;width:22px;height:22px}
+.check::before{content:"";position:absolute;inset:-11px}
+.check .on,.check[aria-checked=true] .off{display:none}
+.check[aria-checked=true] .on{display:block}
+.bill-foot{padding-top:7px;border-top:1px solid var(--line)}
+.tag{display:flex;align-items:center;gap:7px;padding:7px;border-radius:10px;background:#fff0f3;font-family:var(--cn);font-size:12px;line-height:16px;color:#8f2448}
+.edit{position:relative;display:flex;align-items:center;gap:7px;font-family:var(--cn);font-size:12px;line-height:16px;color:var(--sub)}
+.edit.rose{color:var(--rose)}
+.edit::before{content:"";position:absolute;inset:-14px -7px}
+small{font-family:var(--cn);font-size:11px;line-height:14px}
+
+/* 확실하지 않은 값 */
+.low{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+.doubt{height:22px;padding:0 7px;border:1px dashed #d48b1c;border-radius:10px;background:#d48b1c26;display:flex;align-items:center;gap:7px}
+.unsure{border:1px dashed #d48b1c;background:#d48b1c26;font-family:var(--en);color:var(--ink)}
+
+/* 겹치는 내역 */
+.dup{gap:7px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--tint)}
+.dup .bill-top b{font-size:14px;line-height:20px;color:var(--ink)}
+.dup .t12{color:var(--ink)}
+.dup-name{display:flex;align-items:center;gap:7px}
+.dup-name small{padding:0 7px;border-radius:10px;background:#ffe8ee;color:var(--out)}
+.why{font-size:11px;line-height:14px;font-weight:500;white-space:nowrap}

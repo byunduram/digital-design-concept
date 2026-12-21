@@ -1,0 +1,59 @@
+.sub{color:var(--sub)} .rose{color:var(--rose)}
+.tile{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+.cta{height:48px;padding:0 14px;border-radius:10px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;gap:7px;font-family:var(--cn)}
+/* 스위치 */
+.switch{flex:none;position:relative;width:48px;height:28px;border-radius:28px;background:#ffb7c5;transition:background .2s}
+.switch::after{content:"";position:absolute;left:2px;top:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0000000d;transition:transform .2s}
+.switch[aria-checked=true]{background:var(--rose)}
+.switch[aria-checked=true]::after{background:var(--bg);transform:translateX(20px)}
+@media (prefers-reduced-motion:reduce){.switch,.switch::after{transition:none}}
+/* 머리 */
+.sheet{flex:none;padding:35px 14px 14px;display:flex;align-items:center;justify-content:space-between;font-family:var(--cn)}
+.sheet a{height:48px;padding:14px 7px}
+.sheet h1{font-size:16px;line-height:22px}
+.scroll{padding-top:0;padding-bottom:7px}
+.cn{font-family:var(--cn)}
+.block{display:flex;flex-direction:column;gap:14px}
+/* 자주 쓰는 서비스 */
+.quick{display:flex;flex-direction:column;gap:7px}
+.quick h2{padding:0 7px;font-family:var(--cn)}
+.chips{display:flex;align-items:flex-start;gap:7px}
+.chips button{height:34px;padding:0 14px;border-radius:10px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;gap:7px;font-weight:500;white-space:nowrap}
+.chips .cn{font-weight:400}
+.chips i{width:16px;height:16px;background:var(--sub);-webkit-mask:var(--ic) center/16px no-repeat;mask:var(--ic) center/16px no-repeat}
+.chips [aria-pressed=true]{height:36px;border:1px solid var(--rose);background:#fff0f3;color:#8f2448;box-shadow:none}
+.chips [aria-pressed=true] i{background:#8f2448}
+/* 이름과 금액 */
+.service{display:flex;align-items:center;gap:14px}
+.service .tile{width:44px;height:44px;background:#fff0f3}
+.service .what{font-family:var(--cn);font-size:11px;line-height:14px;color:var(--sub)}
+.service input{width:100%;height:22px;font-family:var(--en);font-weight:500;font-size:16px;color:var(--ink);outline:0}
+.tag{padding:7px;border-radius:10px;background:var(--tint);font-family:var(--cn);font-size:12px;line-height:16px;white-space:nowrap}
+.price{height:55px;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;color:var(--sub);font-weight:500}
+.money{display:flex;font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px;color:var(--ink);white-space:pre}
+.money input{width:5ch;height:40px;text-align:right;outline:0}
+@supports (field-sizing:content){.money input{width:auto;field-sizing:content}}
+.service input:focus,.money input:focus{box-shadow:0 1px 0 var(--rose)}
+/* 주기 */
+.cycle{display:flex;gap:7px;padding:7px;border-radius:12px;background:var(--tint)}
+.cycle label{flex:1;position:relative;cursor:pointer}
+.cycle input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.cycle span{display:block;padding:7px 0;border-radius:10px;font-family:var(--cn);font-size:12px;line-height:16px;text-align:center;white-space:nowrap}
+.cycle :checked+span{background:#fff;color:var(--rose);box-shadow:var(--shadow)}
+.cycle :focus-visible+span{outline:2px solid var(--rose)}
+/* 고르는 줄: 보이지 않는 입력이 줄 전체를 덮는다 */
+.lines{padding-top:7px}
+.lines label{position:relative;padding:7px 0;border-top:1px solid var(--line);cursor:pointer}
+.lines label:first-child{border-top:0}
+.lines label:last-child{padding-bottom:0}
+.lines b{font-weight:500}
+.lines input,.lines select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:pointer}
+.lines label:has(:focus-visible){outline:2px solid var(--rose);border-radius:6px}
+small{display:block;font-family:var(--en);font-weight:500;font-size:11px;line-height:14px;color:var(--sub)}
+small.big{font-family:var(--cn);font-weight:400;font-size:12px;line-height:16px}
+.auto{padding-bottom:14px;border-bottom:1px solid var(--line)}
+/* 아래 저장 */
+.save{flex:none;padding:7px 14px 21px;display:flex;flex-direction:column;gap:7px}
+.save p{padding:7px 14px;border-radius:12px;background:#fff0f3;color:#8f2448;display:flex;align-items:center;gap:7px;font-size:12px;line-height:16px}
+.save .cta{height:50px;border-radius:12px;font-size:16px;line-height:22px}

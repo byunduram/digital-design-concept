@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>支付自动记账 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m11-1.css">
+</head>
+<body>
+<div class="app" data-screen="m11-1">
+  <main class="scroll">
+    <header class="row head">
+      <span class="head-left"><a class="icon-btn back" href="m17-1.html" data-back aria-label="返回我的"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>支付自动记账</h1></span>
+      <a class="head-link" href="m11-2.html">常见失败 Q&amp;A</a>
+    </header>
+
+    <p class="notice"><img src="assets/44c3b5b3207a982a.svg" alt="" width="18" height="18"><span>遵循 iOS 隐私规范，通过「快捷指令自动化 + 本地 OCR」在支付后轻点背面即可完成记账，不读取微信/支付宝后台数据。</span></p>
+
+    <section class="card wizard">
+      <div class="row"><h2>4 步开启无感记账</h2><span class="t12 rose">已完成 1 / 4</span></div>
+      <ol>
+        <li class="step done"><img src="assets/7b64b9b6520d366d.svg" alt="已完成" width="20" height="20"><span><b>1. 获取「知账无感记账」快捷指令</b><small>已添加至你的「快捷指令」App</small></span></li>
+        <li class="step active"><i>2</i><span><b>设置「轻点背面两下」或支付后触发</b><span class="t12">前往系统「辅助功能 → 触控 → 轻点背面」，绑定知账快捷指令。</span></span><button type="button">打开系统设置</button></li>
+        <li class="step"><i>3</i><span><b>授权屏幕截图文字识别</b><small>仅提取支付成功页的金额与商家</small></span></li>
+        <li><a class="step" href="m11-2.html"><i>4</i><span><b>运行一次测试验证生效</b><small>确认后即可在支付后 1 秒入账</small></span></a></li>
+      </ol>
+    </section>
+
+    <section class="card rules">
+      <div class="row"><h2>默认映射与自动规则</h2><a class="t12 rose" href="m11-2.html">管理规则</a></div>
+      <ul>
+        <li class="row"><span class="t14">微信支付</span><span class="to">→ 微信余额</span></li>
+        <li class="row"><span class="t14">支付宝</span><span class="to">→ 支付宝余额</span></li>
+        <li class="row"><span class="t14">关键词「星巴克」</span><span class="t12">自动归入 咖啡饮品</span></li>
+      </ul>
+    </section>
+  </main>
+</div>
+<script src="js/m11-1.js"></script>
+</body>
+</html>

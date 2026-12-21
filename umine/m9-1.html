@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>语音记账 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m9-1.css">
+</head>
+<body>
+<div class="app" data-screen="m9-1">
+  <header class="head">
+    <a class="icon-btn back" href="m1-1.html" aria-label="取消语音记账"><img src="assets/a8b20c41510113d5.svg" alt="" width="22" height="22"></a>
+    <p class="listening"><img src="assets/c92f7411d6e32721.svg" alt="" width="15" height="15">正在聆听 · 可一次说多笔</p>
+    <a class="icon-btn" href="m1-2.html" aria-label="改用键盘输入"><img src="assets/cd08ae1db28bb35c.svg" alt="" width="20" height="20"></a>
+  </header>
+
+  <main class="voice">
+    <a class="speech" href="m9-2.html">
+      <span class="row"><span class="t12 cn">实时语音转写</span><time id="time">00:04</time></span>
+      <span class="said" id="said">“早餐 12 块，午饭 35 用微信，打车 28”</span>
+      <span class="found"><span id="count">已识别 3 笔消费</span><span id="account">账户：微信余额</span></span>
+    </a>
+    <div class="wave" aria-hidden="true"><i style="height:18px;opacity:0.55"></i><i style="height:28px;opacity:0.72"></i><i style="height:42px;opacity:0.88"></i><i style="height:54px;opacity:1"></i><i style="height:40px;opacity:0.85"></i><i style="height:26px;opacity:0.7"></i><i style="height:44px;opacity:0.9"></i><i style="height:58px;opacity:1"></i><i style="height:42px;opacity:0.88"></i><i style="height:26px;opacity:0.7"></i><i style="height:36px;opacity:0.8"></i><i style="height:22px;opacity:0.6"></i></div>
+    <p class="hint">试试这样说：“打车 28 块用微信” 或 “早餐 12 午饭 35”</p>
+  </main>
+
+  <footer class="talk">
+    <p class="t12" id="guide">松开发送识别 · 上滑取消</p>
+    <button class="mic" type="button" aria-label="按住说话，松开发送">
+      <img src="assets/f7479115826d854b.svg" alt="" width="86" height="86" class="halo"><img src="assets/7fdcf545b0af76f4.svg" alt="" width="82" height="82" class="inner">
+      <span><img src="assets/a8b07f25a5999493.svg" alt="" width="32" height="32"></span>
+    </button>
+    <p class="siri">支持 Siri · 快捷指令 · Action Button 一键唤起</p>
+  </footer>
+</div>
+<script src="js/m9-1.js"></script>
+</body>
+</html>

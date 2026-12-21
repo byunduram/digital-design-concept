@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>新建存钱计划 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m14-2.css">
+</head>
+<body>
+<div class="app" data-screen="m14-2">
+  <header class="head">
+    <a class="text-btn cancel" href="m14-1.html" data-back>取消</a>
+    <h1>新建存钱计划</h1>
+    <a class="text-btn" href="m14-1.html" data-save>保存</a>
+  </header>
+
+  <main class="scroll">
+    <section class="card goal">
+      <label class="goal-name">
+        <span class="goal-icon"><img src="assets/bea9f73399316552.svg" alt="" width="24" height="24"></span>
+        <span class="goal-text"><span class="t11">目标名称</span><input id="name" type="text" value="MacBook Pro 升级基金" maxlength="24" autocomplete="off"></span>
+      </label>
+      <label class="goal-amount"><span class="t14 sub">目标金额</span><input id="amount" type="text" inputmode="decimal" value="¥ 16,000.00" autocomplete="off"></label>
+    </section>
+
+    <section class="card stack">
+      <h2 class="t14">存钱周期</h2>
+      <div class="seg" id="cycle" role="radiogroup" aria-label="存钱周期">
+        <button type="button" role="radio" aria-checked="false" data-v="day">每天</button>
+        <button type="button" role="radio" aria-checked="true" data-v="week">每周</button>
+        <button type="button" role="radio" aria-checked="false" data-v="month">每月</button>
+      </div>
+    </section>
+
+    <section class="card stack">
+      <div class="row"><h2 class="t14">计划推算方式</h2><span class="t11 rose">二选一实时互算</span></div>
+      <div class="seg small" id="mode" role="radiogroup" aria-label="计划推算方式">
+        <button type="button" role="radio" aria-checked="true" data-v="date">定截止日期</button>
+        <button type="button" role="radio" aria-checked="false" data-v="per">定每期存入</button>
+      </div>
+      <div class="calc">
+        <label class="row line"><span class="t14" id="inLabel">目标截止日</span>
+          <span class="date-field" id="dateField"><b id="dateText">2027年11月15日</b><input id="date" type="date" value="2027-11-15" min="2026-12-01" aria-label="目标截止日"></span>
+          <input id="per" type="text" inputmode="decimal" value="¥ 320.00" aria-label="每期存入" autocomplete="off" hidden>
+        </label>
+        <div class="row line result"><span class="t14" id="outLabel">自动折算每期存入</span><output id="out">¥ 320.00 / 周</output></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <label class="row account"><span class="t14">关联账户</span>
+        <select id="account" aria-label="关联账户"><option>招商银行储蓄卡</option><option>微信余额</option></select>
+      </label>
+      <div class="row virtual">
+        <div><p class="t14">虚拟分账模式</p><p class="t12 cn">不实际划转银行卡，仅在账本内做目标记账</p></div>
+        <button class="switch" type="button" role="switch" aria-checked="true" aria-label="虚拟分账模式"></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="tip" aria-live="polite"><img src="assets/0dbd066eecf8b571.svg" alt="" width="16" height="16"><span id="tip">每周存 ¥320.00 · 坚持 50 周即可达成 ¥16,000 目标</span></p>
+    <a class="cta" href="m14-1.html" data-save>开启存钱计划</a>
+  </footer>
+</div>
+<script src="js/m14-2.js"></script>
+</body>
+</html>

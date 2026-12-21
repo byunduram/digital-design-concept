@@ -1,0 +1,53 @@
+/* 기간·수입지출 고르기 */
+.periods{display:flex;flex-direction:column;gap:14px}
+.segs{display:flex;gap:7px}
+.seg{display:flex;padding:7px;border-radius:12px;background:var(--tint)}
+.seg:first-child{flex:1}
+.seg>*{height:34px;padding:7px 14px;border-radius:10px;font-family:var(--cn);line-height:20px;text-align:center}
+.seg:first-child>*{width:50px;padding-inline:0}
+.seg .is-on{background:#fff;color:var(--rose);box-shadow:var(--shadow)}
+.seg+.seg .is-on{color:var(--out)}
+.stepper{height:48px;padding:7px;border-radius:10px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center}
+.stepper button{height:28px;width:28px;border-radius:50%;display:grid;place-items:center}
+.pick{position:relative;padding:7px;display:flex;align-items:center;font-weight:500;border-radius:8px}
+.pick select{position:absolute;inset:0;width:100%;opacity:0;font-size:16px;cursor:pointer}
+.pick:has(:focus-visible){outline:2px solid var(--rose)}
+.pills{display:flex;gap:7px}
+.pills a{height:30px;padding:7px;border-radius:10px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;font-family:var(--cn);font-size:12px;line-height:16px;white-space:nowrap}
+/* 요약 숫자 */
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px;font-family:var(--cn)}
+.sum div{height:46px}
+.sum div+div+div{height:49px;padding-top:7px;border-top:1px solid var(--line)}
+.sum .t12{display:block}
+.sum b{display:block;font-family:var(--num);font-weight:500;font-size:22px;line-height:28px;letter-spacing:-.25px}
+.sum div+div+div b{font-family:var(--en);font-size:16px;line-height:22px;letter-spacing:0}
+.t16{font-family:var(--cn);font-size:16px;line-height:22px}
+.t11{font-size:11px;line-height:14px;font-weight:500}
+.block{display:flex;flex-direction:column;gap:14px}
+.empty{padding:42px 14px;text-align:center;font-family:var(--cn);color:var(--sub)}
+.out{color:var(--out)} .in{color:var(--in)}
+.scroll{padding-bottom:108px}
+.stepper,.pick,.pills a{gap:7px}
+.stepper button{width:32px;height:32px}
+.mid{font-weight:500;font-family:var(--en)}
+/* 달마다 막대 */
+.months{height:128px;padding-top:14px;display:flex;align-items:flex-end;gap:7px;color:var(--sub)}
+.months li{flex:1;display:flex;flex-direction:column;align-items:center;gap:7px}
+.months i{width:100%;border-radius:10px;background:var(--tint)}
+.months .peak{color:var(--out)} .months .peak i{background:#c93b5b}
+.months .now{color:var(--rose)} .months .now i{background:var(--rose)}
+.months .next i{background:none;border:1px dashed #ffb7c5}
+/* 하루하루 색 */
+.heat{display:grid;grid-template-columns:repeat(14,1fr);gap:4px}
+.heat i{aspect-ratio:1;border-radius:10px}
+.h0{background:#fceef2}.h1{background:#fff0f3}.h2{background:#b0385e66}.h3{background:#b0385e}.h4{background:#c93b5b}.h5{background:#d48b1c}
+.foot{padding-top:7px;color:var(--sub)}
+.scale{display:flex;align-items:center;gap:7px;font-family:var(--cn);font-weight:400}
+.scale i{width:10px;height:10px;border-radius:50%}
+/* 처음 나타날 때 */
+@media (prefers-reduced-motion:no-preference){
+  .months i{transform-origin:50% 100%;animation:grow .4s ease-out calc(60ms + var(--i)*45ms) backwards}
+  .heat i{animation:pop .28s ease-out calc(80ms + var(--i)*40ms) backwards}
+}
+@keyframes grow{from{opacity:0;transform:scaleY(.05)}}
+@keyframes pop{from{opacity:0;transform:scale(.65)}}

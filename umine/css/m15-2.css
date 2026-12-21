@@ -1,0 +1,45 @@
+/* 목록·달력 바꾸기 */
+.view{display:flex;padding:7px;border-radius:12px;background:var(--tint)}
+.view>*{padding:7px 14px;border-radius:10px;font-family:var(--cn)}
+.view [aria-current]{background:#fff;color:var(--rose);box-shadow:var(--shadow)}
+
+/* 달 넘기기 */
+.month{display:flex;align-items:center;padding:7px;border-radius:10px;background:#fff;box-shadow:var(--shadow);font-weight:500}
+.month button{min-width:28px;height:28px;border-radius:14px;display:grid;place-items:center}
+#month{height:34px;padding:7px;font-weight:500}
+
+/* 달력 */
+.cal{display:flex;flex-direction:column;gap:14px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font-family:var(--cn);font-size:11px;line-height:14px;color:var(--sub)}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
+.day{height:44px;padding:7px 0;border-radius:10px;display:flex;flex-direction:column;align-items:center;font-size:12px;line-height:16px}
+.day small{font-weight:500;font-size:11px;line-height:14px;color:var(--out)}
+.day small.zero,.day.other{color:var(--sub)}
+.day.payday{background:#d48b1c26;color:var(--ink)}
+.day.payday small{font-family:var(--cn);font-weight:400;color:var(--ink)}
+.day i{width:6px;height:6px;border-radius:50%}
+.dot{background:#ffb7c5} .ring{border:1px solid var(--rose)} .due{background:#d48b1c}
+.day[aria-pressed=true]{background:var(--rose);box-shadow:var(--shadow)}
+.day[aria-pressed=true],.day[aria-pressed=true] small{color:var(--bg)}
+.day[aria-pressed=true] .ring{border-color:var(--bg)}
+.legend{padding-top:7px;border-top:1px solid var(--line);font-size:11px;line-height:14px}
+.legend a{font-weight:500;color:var(--rose)}
+.marks,.marks span{display:flex;align-items:center;gap:14px;font-family:var(--cn);color:var(--sub)}
+.marks span{gap:7px}
+.legend i{width:8px;height:8px;border-radius:50%}
+
+/* 고른 날의 내역 */
+.detail{display:flex;flex-direction:column;gap:14px}
+.detail h2{font-weight:500}
+.sum{display:flex;gap:7px;font-size:12px;line-height:16px}
+.out{color:var(--out)} .in{color:var(--in)}
+.detail li{display:flex;align-items:center;gap:14px;padding:7px 0}
+.detail li:last-child{padding-bottom:0}
+.detail li+li{border-top:1px solid var(--line)}
+.ico{flex:none;width:36px;height:36px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+.ico.pink{background:#fff0f3} .ico.violet{background:#f1eeff}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+.amount{font-weight:500}
+.empty{font-family:var(--cn);font-size:12px;line-height:16px;color:var(--sub)}
+
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}

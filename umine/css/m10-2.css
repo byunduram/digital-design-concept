@@ -1,0 +1,38 @@
+/* 숫자·영문만 중간 굵기 */
+.n{font-weight:500}
+
+/* 머리글 */
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:21px 14px 14px}
+.back{margin-left:-8px;flex:none}
+.head-title{display:flex;align-items:center;gap:7px}
+.head h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px;white-space:nowrap}
+.scroll{padding:0 14px 21px}
+
+.switch{position:relative;flex:none;width:48px;height:28px;border-radius:28px;background:#ffb7c5;transition:background .2s}
+.switch::after{content:"";position:absolute;left:2px;top:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0000000d;transition:transform .2s}
+.switch[aria-checked=true]{background:var(--rose)}
+.switch[aria-checked=true]::after{transform:translateX(20px);background:var(--bg)}
+
+.cn{font-family:var(--cn)} .rose{color:var(--rose)} .mid{font-weight:500}
+.h16{font-size:16px;line-height:22px}
+.saved{padding:7px;border-radius:10px;background:#f1eeff;font-family:var(--cn);font-size:11px;line-height:14px;color:var(--in)}
+small{padding:0 7px;border-radius:10px;background:var(--tint);font-family:var(--cn);font-size:11px;line-height:14px}
+.smart{background:#fff0f3;color:#8f2448}
+
+/* 가게와 합계 */
+.shop p{margin-top:7px}
+.shop strong{display:block;margin-top:14px;font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px;color:var(--out)}
+.shop img{border:1px solid #ffb7c5;border-radius:12px;object-fit:cover}
+
+/* 나눈 품목 */
+.lines{margin-top:14px}
+.lines a{padding:14px 0}
+.lines li+li{border-top:1px solid var(--line)}
+.lines li:last-child a{padding-bottom:0}
+.goods{display:flex;flex-direction:column;align-items:flex-start;gap:7px}
+
+.pay{padding-bottom:14px}
+.claim{padding-top:14px;border-top:1px solid var(--line)}
+
+.confirm{flex:none;padding:7px 14px 28px}
+.confirm a{height:50px;border-radius:12px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;font-size:16px}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>账单列表 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m16-2.css">
+</head>
+<body>
+<div class="app" data-screen="m16-2">
+  <main class="scroll">
+    <header class="row">
+      <nav class="view" aria-label="账单视图切换"><span aria-current="page">列表</span><a href="m15-2.html">日历</a></nav>
+      <button class="multi" id="multi" type="button" aria-pressed="false"><img src="assets/ab5af2565f0e7392.svg" alt="" width="16" height="16"><span>多选</span></button>
+    </header>
+
+    <section class="filters">
+      <label class="search"><img src="assets/c04a1beaa02b0038.svg" alt="" width="18" height="18"><input id="q" type="text" placeholder="搜索商家、备注、标签或金额区间…" aria-label="搜索账单" autocomplete="off" enterkeyhint="search"></label>
+      <div class="chips" id="chips">
+        <button type="button" class="chip is-on" data-k="month" aria-expanded="false"><span>2026年11月</span><img src="assets/2a9d5446a8f1d17a.svg" alt="" width="14" height="14"></button>
+        <button type="button" class="chip" data-k="amount" aria-expanded="false"><span>金额区间</span><img src="assets/8a1e6423e7f2918a.svg" alt="" width="14" height="14"></button>
+        <button type="button" class="chip" data-k="account" aria-expanded="false"><span>账户</span><img src="assets/8a1e6423e7f2918a.svg" alt="" width="14" height="14"></button>
+        <button type="button" class="chip" data-k="tag" aria-expanded="false"><span>标签</span><img src="assets/8a1e6423e7f2918a.svg" alt="" width="14" height="14"></button>
+      </div>
+      <div class="options" id="options" hidden></div>
+    </section>
+
+    <section class="group" data-day="11-30">
+      <div class="row group-head"><h2>今天 · 11月30日</h2><span class="t12 total">支 ¥196.60 · 收 ¥8,120.50</span></div>
+      <ul class="bills">
+        <li class="bill" data-amt="-148.6" data-account="招商银行信用卡" data-tag="#家庭采购">
+          <span class="mark" aria-hidden="true">标记报销</span>
+          <span class="acts"><a href="m1-2.html" tabindex="-1">编辑</a><button type="button" tabindex="-1">删除</button></span>
+          <a class="face" href="m16-3.html"><i class="check"></i><span class="ico "><img src="assets/517857fc4cec8a5d.svg" alt="" width="20" height="20"></span><span class="what"><span class="name"><span>盒马鲜生（静安店）</span><img src="assets/a2fd30aeb5c817ee.svg" alt="有小票附件" width="14" height="14"></span><span class="t12">19:08 · 招商银行信用卡 · #家庭采购</span></span><span class="amount out">-¥ 148.60</span></a>
+        </li>
+        <li class="bill" data-amt="-48" data-account="微信余额">
+          <span class="mark" aria-hidden="true">标记报销</span>
+          <span class="acts"><a href="m1-2.html" tabindex="-1">编辑</a><button type="button" tabindex="-1">删除</button></span>
+          <div class="face"><i class="check"></i><span class="ico "><img src="assets/5f3c274ea0a74e5c.svg" alt="" width="20" height="20"></span><span class="what"><span class="name"><span>餐饮美食 · 午间日式定食</span></span><span class="t12">12:15 · 微信余额</span></span><span class="amount out">-¥ 48.00</span></div>
+        </li>
+        <li class="bill" data-amt="8120.5" data-account="招商银行储蓄卡">
+          <span class="mark" aria-hidden="true">标记报销</span>
+          <span class="acts"><a href="m1-2.html" tabindex="-1">编辑</a><button type="button" tabindex="-1">删除</button></span>
+          <div class="face"><i class="check"></i><span class="ico violet"><img src="assets/bde353a389fe5b50.svg" alt="" width="20" height="20"></span><span class="what"><span class="name"><span>工资薪金 · <b>11</b>月薪资入账</span></span><span class="t12">10:00 · 招商银行储蓄卡</span></span><span class="amount in">+¥ 8,120.50</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="group" data-day="11-28">
+      <div class="row group-head"><h2>11月28日 · 周六</h2><span class="t12 total">支 ¥267.00</span></div>
+      <ul class="bills">
+        <li class="bill" data-amt="-267" data-account="招商银行信用卡" data-claim>
+          <span class="mark" aria-hidden="true">标记报销</span>
+          <span class="acts"><a href="m1-2.html" tabindex="-1">编辑</a><button type="button" tabindex="-1">删除</button></span>
+          <div class="face"><i class="check"></i><span class="ico pink"><img src="assets/9c4398c9fcd70f29.svg" alt="" width="20" height="20"></span><span class="what"><span class="name"><span>客户招待咖啡</span><em class="claim">待报销</em></span><span class="t12">15:30 · 招商银行信用卡</span></span><span class="amount out">-¥ 267.00</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <p class="hint" id="hint">提示：左滑账单可「编辑 / 删除」，右滑快捷「标记报销」</p>
+    <p class="none" id="none" role="status" hidden>没有符合条件的账单 <button type="button" id="clear">清除筛选</button></p>
+  </main>
+
+  <div class="bulk" id="bulk" hidden><span id="bulkText">已选 0 笔</span><button type="button" id="bulkDel" disabled>删除</button></div>
+
+  <nav class="tabbar" aria-label="主导航">
+    <a class="tab" href="m1-1.html"><img src="assets/b3f9cb16b4ee30df.svg" alt="" width="22" height="22">首页</a>
+    <a class="tab is-active" href="m16-2.html" aria-current="page"><img src="assets/b006c2e566b8b6b0.svg" alt="" width="22" height="22">账单</a>
+    <a class="fab" href="m1-2.html" aria-label="记一笔"><span><img src="assets/1eb58f02d085aa21.svg" alt="" width="28" height="28"></span></a>
+    <a class="tab" href="m4-1.html"><img src="assets/d53461c395c23fa4.svg" alt="" width="22" height="22">统计</a>
+    <a class="tab" href="m17-1.html"><img src="assets/82593e86556f2d14.svg" alt="" width="22" height="22">我的</a>
+  </nav>
+</div>
+<script src="js/m16-2.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+.scrim{position:absolute;inset:0;background:#381f2929}
+.toast{position:absolute;left:50%;bottom:608px;transform:translateX(-50%);height:30px;padding:0 14px;border-radius:99px;background:var(--ink);color:#fff;box-shadow:0 1px 2px #0000000d;display:flex;align-items:center;gap:7px;font-size:12px;line-height:16px;white-space:nowrap}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:100%;overflow-y:auto;scrollbar-width:none;padding:6px 14px 22px;border-top:1px solid #fad9e3;border-radius:28px 28px 0 0;background:#fff;box-shadow:0 -6px 28px #1c1c1e1a;display:flex;flex-direction:column;gap:7px;animation:sheet-up .28s ease-out}
+.sheet>*{flex:none}
+@keyframes sheet-up{from{transform:translateY(100%)}}
+.grip{align-self:center;width:40px;height:4px;border-radius:4px;background:#edc2cf}
+.seg{position:relative;width:184px;height:42px;padding:7px;border-radius:12px;background:var(--bg);display:flex;gap:7px}
+.seg button{position:relative;width:52px;height:28px;font-family:var(--cn);color:var(--sub)}
+.seg button.is-on{color:var(--out)}
+.seg-pill{position:absolute;left:7px;top:7px;width:52px;height:28px;border-radius:10px;background:#fff;box-shadow:0 1px 2px #0000000d;transform:translateX(calc(var(--at,0)*59px));transition:transform .16s ease-out}
+.sheet-actions{display:flex;align-items:center;gap:7px}
+.ai{height:44px;padding:0 7px;border-radius:10px;background:#fff0f3;color:var(--rose);display:flex;align-items:center;gap:7px;font-size:12px;line-height:16px}
+.close{width:40px;height:40px;border-radius:50%;background:var(--bg);display:grid;place-items:center}
+.money{height:84px;padding:0 13px;border:1px solid #fadbe5;border-radius:16px;background:var(--bg);display:flex;align-items:center;gap:7px}
+.currency{flex:none;height:36px;padding:0 7px;border:1px solid var(--line);border-radius:10px;background:#fff;display:flex;align-items:center;gap:7px;font-weight:500}
+.calc{flex:1;min-width:0;text-align:right;white-space:nowrap}
+.calc span{display:flex;justify-content:flex-end;height:16px;overflow:hidden;font-size:12px;line-height:16px;color:var(--sub);white-space:pre}
+.calc strong{display:block;font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px;color:var(--out)}
+.calc strong.is-long{font-size:22px}
+.cats{height:162px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:77.5px 77.5px;gap:7px;align-items:start}
+.cat{height:73px;padding-top:7px;border-radius:12px;background:var(--bg);display:flex;flex-direction:column;align-items:center;gap:7px;font-family:var(--cn);font-size:12px;line-height:16px}
+.cat:nth-child(-n+4){height:80px}
+.cat:first-child{height:77px;padding-top:8px}
+.cat:first-child .cat-tile{width:37.8px;height:37.8px}
+.cat-tile{width:36px;height:36px;border-radius:12px;background:#fff;display:grid;place-items:center}
+.cat-tile i{width:20px;height:20px;background:currentColor;-webkit-mask:var(--icon) center/20px no-repeat;mask:var(--icon) center/20px no-repeat}
+.cat.is-on{color:var(--rose);box-shadow:inset 0 0 0 1px var(--rose)}
+.cat.is-on .cat-tile{background:#fff0f3}
+.cat-edit{color:var(--sub)} .cat-edit .cat-tile{background:var(--tint)}
+.chips{display:flex;gap:7px}
+.chips>*{height:30px;padding:0 7px;border-radius:10px;background:var(--bg);display:flex;align-items:center;font-size:12px;line-height:16px;color:var(--sub);white-space:nowrap}
+.chips .dark{color:var(--ink)}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:48px;gap:7px}
+.key{height:48px;border:1px solid #f8dfe6;border-radius:14px;background:#fff9fa;box-shadow:0 1px 2px #5a4a520d;display:grid;place-items:center;font-family:var(--num);font-weight:500;font-size:22px;line-height:28px;letter-spacing:-.25px;touch-action:manipulation}
+.key:active{filter:brightness(.96)}
+.key.pink{border-color:#f5ccd8;background:#fdebf0}
+.key.cn{font-family:var(--cn);font-weight:400;font-size:14px;letter-spacing:0}
+.key.times{font-family:var(--en);font-size:14px;color:var(--sub)}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.ops .key{font-family:var(--en);font-size:18px}
+.key.save{border:0;background:linear-gradient(149.5deg,#ce4e77 0%,#b0385e 39.3%,#8e2346 71.4%);color:var(--bg);box-shadow:0 4px 12px #b0385e4d,inset 0 1px 2px #ffffff47;font-family:var(--cn);font-weight:400;font-size:16px;letter-spacing:0}
+@media (prefers-reduced-motion:reduce){.sheet{animation:none}}

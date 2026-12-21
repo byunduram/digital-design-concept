@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>订阅管理 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m6-1.css">
+</head>
+<body>
+<div class="app" data-screen="m6-1">
+<header class="subhead">
+    <div class="left"><a class="back" data-back href="m17-1.html" aria-label="返回"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>订阅管理</h1></div>
+    <a class="cta" href="m6-2.html"><img src="assets/d2095870c6e13f7b.svg" alt="" width="18" height="18">添加订阅</a>
+  </header>
+  <main class="scroll">
+    <section class="card hero" aria-label="订阅支出汇总">
+      <div class="row"><span class="t14 sub">月均订阅支出</span><span class="badge t11">共 6 项启用中</span></div>
+      <strong>¥ 286.50</strong>
+      <div class="two"><div><span class="t12">年度订阅总额</span><b>¥ 3,438.00</b></div><div><span class="t12">本月待扣金额</span><b class="rose">¥ 149.00</b></div></div>
+    </section>
+
+    <section class="alert" id="alert" aria-live="polite">
+      <div class="row"><h2 class="t14"><img src="assets/62531b4c01ffc171.svg" alt="" width="18" height="18">检测到订阅金额变动</h2><span class="state" id="state">待核对</span></div>
+      <p id="msg">Apple One 本期扣款由 ¥78.00 调整为 ¥88.00，已暂停自动入账，请核对新金额。</p>
+      <div class="acts" id="acts"><button type="button" class="yes" data-do="yes">确认并按新价格入账</button><button type="button" data-do="no">暂不记账</button></div>
+    </section>
+
+    <section class="group">
+      <div class="row"><h2 class="t14 sub">即将扣款（按时间升序）</h2><span class="t12 cn">自动记账已开启</span></div>
+      <ul class="card list">
+        <li><a href="m6-2.html"><span class="tile" style="background:#fff0f3"><img src="assets/bbe0526cb6188765.svg" alt="" width="20" height="20"></span><span class="what"><span class="name">iCloud+ 200GB<em class="t11 hot">3 天后</em></span><span class="t12">12月05日 · 每月 · 招商银行卡</span></span><span class="fee"><b>¥ 21.00</b><small class="rose">自动记账</small></span></a></li>
+        <li><a href="m6-2.html"><span class="tile" style="background:#ffe8ee"><img src="assets/81cdea481ba18e2e.svg" alt="" width="20" height="20"></span><span class="what"><span class="name">网易云黑胶 VIP<em class="t11">8 天后</em></span><span class="t12">12月10日 · 每月 · 微信余额</span></span><span class="fee"><b>¥ 15.00</b><small class="rose">自动记账</small></span></a></li>
+        <li><a href="m6-2.html"><span class="tile" style="background:#f1eeff"><img src="assets/7371b83a3c0e2a79.svg" alt="" width="20" height="20"></span><span class="what"><span class="name cn">乐刻健身月卡<em class="t11">14 天后</em></span><span class="t12">12月16日 · 每月 · 支付宝</span></span><span class="fee"><b>¥ 113.00</b><small class="rose">自动记账</small></span></a></li>
+        <li><a href="m6-2.html"><span class="tile" style="background:#fff0f3"><img src="assets/fa00af8a0b199d68.svg" alt="" width="20" height="20"></span><span class="what"><span class="name">B站大会员<em class="t11">28 天后</em></span><span class="t12">12月30日 · 每季 · 支付宝</span></span><span class="fee"><b>¥ 45.00</b><small class="sub">仅提醒</small></span></a></li>
+      </ul>
+    </section>
+  </main>
+</div>
+<script src="js/m6-1.js"></script>
+</body>
+</html>

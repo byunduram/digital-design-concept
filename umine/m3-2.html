@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小组件工坊 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m3-2.css">
+</head>
+<body>
+<div class="app" data-screen="m3-2">
+  <main class="scroll">
+    <header class="row head"><a class="icon-btn" href="m3-1.html" data-back aria-label="返回"><img src="assets/a8abc4cd21a53934.svg" alt="" width="20" height="20"></a><h1>小组件工坊</h1></header>
+
+    <section class="stage">
+      <div class="modes" role="group" aria-label="预览模式"><button type="button" class="is-on" aria-pressed="true" data-mode="light">浅色</button><button type="button" aria-pressed="false" data-mode="dark">深色</button><button type="button" aria-pressed="false" data-mode="tint">iOS 18 着色</button></div>
+      <div class="preview" data-mode="light" data-size="m" data-theme="white">
+        <span class="preview-text"><span class="t12" id="label">今日剩余预算</span><strong id="amount">¥ 86.00</strong><span class="t12 foot" id="foot">本月已用 68%</span></span>
+        <span class="plus"><img src="assets/fa1af288c7e045d1.svg" alt="" width="22" height="22"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="t12 cn">组件尺寸</h2>
+      <div class="sizes" role="group" aria-label="组件尺寸"><button type="button" aria-pressed="false" data-size="s">小号 2×2</button><button type="button" class="is-on" aria-pressed="true" data-size="m">中号 4×2</button><button type="button" aria-pressed="false" data-size="bar">锁屏条</button></div>
+      <h2 class="t12 cn">展示数据</h2>
+      <div class="data" role="group" aria-label="展示数据"><button type="button" class="is-on" aria-pressed="true" data-item="today">今日剩余</button><button type="button" aria-pressed="false" data-item="month">本月结余</button><button type="button" aria-pressed="false" data-item="quick">快捷模板</button><button type="button" aria-pressed="false" data-item="worth">净资产</button></div>
+      <div class="row line"><h2 class="t14">主题配色</h2><div class="colors" role="group" aria-label="主题配色"><button type="button" class="is-on" aria-pressed="true" data-theme="white" aria-label="纯白主题"></button><button type="button" aria-pressed="false" data-theme="warm" aria-label="暖白主题"></button><button type="button" aria-pressed="false" data-theme="rose" aria-label="玫红主题"></button><button type="button" aria-pressed="false" data-theme="gray" aria-label="深灰主题"></button></div></div>
+      <div class="row line"><span><span class="t14">金额隐私模式</span><span class="t12 cn">桌面仅显示进度环，隐藏具体金额</span></span><button type="button" class="switch" role="switch" aria-checked="false" aria-label="金额隐私模式"></button></div>
+    </section>
+  </main>
+  <a class="save" href="m3-1.html">保存并添加到桌面</a>
+</div>
+<script src="js/m3-2.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>外币记账与汇率折算 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m12-2.css">
+</head>
+<body>
+<div class="app" data-screen="m12-2">
+  <main class="scroll">
+    <header class="row head">
+      <a class="icon-btn back" href="m12-1.html" data-back aria-label="关闭"><img src="assets/a8b20c41510113d5.svg" alt="" width="22" height="22"></a><h1>外币记账与汇率折算</h1><a class="head-link" href="m12-1.html">汇率管理</a>
+    </header>
+
+    <section class="card money">
+      <div class="row">
+        <label class="pill"><span id="pill">USD $</span><img src="assets/fa5c59f3ad7e6fda.svg" alt="" width="16" height="16"><select id="cur" aria-label="选择币种"><option>CNY</option><option selected>USD</option><option>JPY</option><option>HKD</option></select></label>
+        <label class="amount"><span id="sign">$</span><span class="grow" data-value="125.00"><input id="amount" inputmode="decimal" autocomplete="off" value="125.00" size="1" aria-label="外币金额"></span></label>
+      </div>
+      <div class="row convert"><span class="t12"><span id="unit">1 USD</span> ≈ <span id="rate">7.24</span><input id="rate-input" inputmode="decimal" autocomplete="off" aria-label="手动汇率" hidden> CNY（<span id="rate-from">今日汇率</span>）</span><b id="cny">≈ ¥ 905.00</b></div>
+    </section>
+
+    <section class="row offline"><span><img src="assets/12d435be1ab002d7.svg" alt="" width="18" height="18">离线缓存汇率（11月29日）</span><button type="button" id="adjust">手动调整</button></section>
+
+    <section class="quick">
+      <h2 class="t12">快速切换常用币种</h2>
+      <div class="quick-row">
+        <button type="button" data-cur="CNY">CNY<small>人民币</small></button>
+        <button type="button" data-cur="USD" class="is-on" aria-pressed="true">USD<small>美元</small></button>
+        <button type="button" data-cur="JPY">JPY<small>日元</small></button>
+        <button type="button" data-cur="HKD">HKD<small>港币</small></button>
+      </div>
+    </section>
+
+    <section class="card row">
+      <div><h2 class="t14">锁定本笔历史汇率</h2><p class="t12">后续汇率波动不再重算本笔折算金额</p></div>
+      <button type="button" class="switch" role="switch" aria-checked="true" aria-label="锁定本笔历史汇率"></button>
+    </section>
+  </main>
+
+  <footer class="foot"><a class="cta" id="ok" href="m12-1.html" data-back>确认记入（折合 ¥905.00）</a></footer>
+</div>
+<script src="js/m12-2.js"></script>
+</body>
+</html>

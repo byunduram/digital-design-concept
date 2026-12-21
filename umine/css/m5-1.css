@@ -1,0 +1,40 @@
+.sub{color:var(--sub)} .rose{color:var(--rose)}
+.tile{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+/* 머리 */
+.subhead{flex:none;padding:21px 14px 14px;display:flex;align-items:center;justify-content:space-between}
+.subhead .left{display:flex;align-items:center;gap:7px}
+.back{width:44px;height:44px;margin-left:-8px;border-radius:50%;display:grid;place-items:center}
+.subhead h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px}
+.scroll{padding-top:0}
+.cta{height:48px;padding:0 14px;border-radius:10px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;gap:7px;font-family:var(--cn)}
+.scroll{padding-bottom:35px}
+.in{color:var(--in)} .out{color:var(--out)} .ink{color:var(--ink)}
+.t11{font-size:11px;line-height:14px;font-weight:500}
+/* 순자산 */
+.net{padding:22px 21px 21px;border-radius:16px;border:1px solid #ffb7c573;background:radial-gradient(ellipse 113px 5.3px at 50% 0,var(--bg) 95%,transparent) #fff;box-shadow:0 8px 24px #ffb7c540;display:flex;flex-direction:column;gap:14px}
+.label{display:flex;align-items:center;gap:7px}
+.eye{width:36px;height:36px;margin-right:-6px;border-radius:50%;display:grid;place-items:center}
+.eye[aria-pressed=true]{background:var(--tint)}
+.net strong{font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:14px;border-top:1px solid var(--line)}
+.two .t12{display:block;font-family:var(--cn)}
+.two b{display:block;font-weight:500;font-size:16px;line-height:22px}
+/* 계좌 묶음 */
+.group{display:flex;flex-direction:column;gap:7px}
+.group>.row{padding:0 7px}
+.group h2{font-weight:500}
+.list{padding:0;overflow:hidden}
+.acct{padding:14px;display:flex;align-items:center;gap:14px}
+.list li+li{border-top:1px solid var(--line)}
+.acct b{font-weight:500;white-space:nowrap}
+.what .t12:not(.in){color:var(--sub)} .what .in{color:var(--in)}
+.mid{font-family:var(--en);font-weight:500}
+.due{padding:7px 14px 8px;background:#d48b1c26;border-bottom:1px solid var(--line);font-size:12px;line-height:16px}
+.due>span:first-child{display:flex;align-items:center;gap:7px}
+.quota{padding:0 14px 14px;display:flex;flex-direction:column;gap:7px}
+.bar{height:6px;border-radius:6px;background:var(--tint);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:6px;background:#d48b1c}
+.value{display:flex;flex-direction:column;align-items:flex-end;gap:7px}
+.value button{padding:7px;border-radius:10px;background:var(--tint);font-family:var(--cn);font-weight:400}
+.value input{width:96px;height:20px;border-bottom:1px solid var(--rose);font-size:16px;text-align:right;outline:0}

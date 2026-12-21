@@ -1,0 +1,31 @@
+/* 숫자만 중간 굵기 */
+.n{font-weight:500}
+
+/* 촬영 화면은 어두운 바탕 */
+.app{background:#2a1f26;color:var(--bg)}
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:21px 14px 14px}
+.dark{background:#382a33}
+.dark[aria-pressed=true]{background:var(--rose)}
+.status{display:flex;align-items:center;gap:7px;padding:7px 14px;border-radius:30px;background:#382a33;font-size:12px;line-height:16px;white-space:nowrap}
+
+.camera{flex:1;min-height:0;padding:0 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.finder{position:relative;width:100%;aspect-ratio:343/415;border:1px solid #7c5a68;border-radius:24px;overflow:hidden;background:#382a33}
+.finder>img{width:100%;height:100%;object-fit:fill;opacity:.85}
+.edge{position:absolute;inset:20px;border:2px solid var(--bg);border-radius:16px;overflow:hidden}
+.edge i{position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:var(--rose);box-shadow:0 1px 2px #1c1c1e08,0 4px 12px #1c1c1e0a;animation:scan 3.2s ease-in-out infinite}
+.burst{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:7px;padding:7px;border-radius:10px;background:#382a33;font-size:11px;line-height:14px}
+.mode{display:flex;gap:7px;padding:7px;border-radius:44px;background:#382a33}
+.mode button{height:30px;padding:0 14px;border-radius:30px;font-family:var(--cn);font-size:12px;line-height:16px;color:#e2c9d2}
+.mode [aria-checked=true]{background:var(--rose);color:var(--bg)}
+
+.shutter{flex:none;display:flex;align-items:center;justify-content:space-between;padding:14px 14px 35px}
+.side{width:48px;height:48px;border-radius:12px;background:#382a33;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--cn);font-size:11px;line-height:14px}
+.side b{font-family:var(--en);font-size:14px;line-height:20px;font-weight:500}
+.side.go{background:var(--rose)}
+.shoot{width:80px;height:80px;border:4px solid var(--bg);border-radius:50%;padding:7px}
+.shoot::before{content:"";display:block;height:100%;border-radius:50%;background:var(--bg);transition:transform .12s}
+.shoot:active::before{transform:scale(.9)}
+
+/* 가운데에서 시작해 위아래로 오가는 선 */
+@keyframes scan{0%,50%,100%{top:50%}25%{top:6%}75%{top:94%}}
+@media (prefers-reduced-motion:reduce){.edge i{animation:none}}

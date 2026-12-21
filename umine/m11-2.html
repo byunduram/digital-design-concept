@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>自动记录待确认 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m11-2.css">
+</head>
+<body>
+<div class="app" data-screen="m11-2">
+  <main class="scroll">
+    <header class="row head">
+      <span class="head-left"><a class="icon-btn back" href="m11-1.html" data-back aria-label="返回"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>自动记录待确认</h1></span>
+      <a class="head-link" href="m11-1.html">向导设置</a>
+    </header>
+
+    <section class="card row silent">
+      <div><h2 class="t14">静默直接入账</h2><p class="t12">关闭时，自动识别的账单先在此核对</p></div>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="静默直接入账"></button>
+    </section>
+
+    <div class="row status"><span>待确认（<span id="count">3</span> 笔）</span><small>已开启 5 分钟内同金额去重</small></div>
+
+    <ul class="bills">
+      <li class="card bill" data-amount="18.00">
+        <div class="bill-top"><span class="tile violet"><img src="assets/a9aacbebc369858e.svg" alt="" width="20" height="20"></span><span class="what"><b>瑞幸咖啡（南京西路店）</b><span class="t12">今天 10:18 · 微信支付自动触发</span></span><strong>-¥ 18.00</strong></div>
+        <div class="row bill-bottom"><span class="chips"><span class="chip pink">咖啡饮品</span><span class="chip">微信余额</span></span><span class="acts"><button type="button" class="ignore">忽略</button><a href="m16-3.html">确认</a></span></div>
+      </li>
+      <li class="card bill" data-amount="24.50">
+        <div class="bill-top"><span class="tile "><img src="assets/23beae2a8d41f672.svg" alt="" width="20" height="20"></span><span class="what"><b>滴滴快车</b><span class="t12">今天 09:05 · 支付宝自动触发</span></span><strong>-¥ 24.50</strong></div>
+        <div class="row bill-bottom"><span class="chips"><span class="chip pink">交通出行</span><span class="chip">支付宝余额</span></span><span class="acts"><button type="button" class="ignore">忽略</button><a href="m16-3.html">确认</a></span></div>
+      </li>
+      <li class="card bill" data-amount="16.00">
+        <div class="bill-top"><span class="tile violet"><img src="assets/a9aacbebc369858e.svg" alt="" width="20" height="20"></span><span class="what"><b>罗森便利店</b><span class="t12">昨天 21:40 · 微信支付自动触发</span></span><strong>-¥ 16.00</strong></div>
+        <div class="row bill-bottom"><span class="chips"><span class="chip pink">日用零食</span><span class="chip">微信余额</span></span><span class="acts"><button type="button" class="ignore">忽略</button><a href="m16-3.html">确认</a></span></div>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="foot"><a class="cta" id="all" href="m16-2.html">批量确认全部（3 笔 · -¥58.50）</a></footer>
+</div>
+<script src="js/m11-2.js"></script>
+</body>
+</html>

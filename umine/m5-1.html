@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>资产与账户 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m5-1.css">
+</head>
+<body>
+<div class="app" data-screen="m5-1">
+<header class="subhead">
+    <div class="left"><a class="back" data-back href="m17-1.html" aria-label="返回"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>资产与账户</h1></div>
+    <a class="cta" href="m5-2.html"><img src="assets/d2095870c6e13f7b.svg" alt="" width="18" height="18">添加账户</a>
+  </header>
+  <main class="scroll">
+    <section class="net" aria-label="净资产概览">
+      <div class="row"><span class="t14 sub label"><img src="assets/5553f777a74df99a.svg" alt="" width="14" height="14">净资产</span><button type="button" class="eye" id="eye" aria-pressed="false" aria-label="隐藏资产金额"><img src="assets/beaf731ba899929b.svg" alt="" width="20" height="20"></button></div>
+      <strong data-m id="net">¥ 128,450.80</strong>
+      <div class="two"><div><span class="t12">总资产</span><b class="in" data-m id="assets">¥ 136,890.80</b></div><div><span class="t12">总负债</span><b class="out" data-m>-¥ 8,440.00</b></div></div>
+    </section>
+
+    <section class="group">
+      <div class="row"><h2 class="sub">资金账户（4）</h2><span class="t12 ink" data-m>¥ 68,690.80</span></div>
+      <ul class="card list">
+        <li><a class="acct" href="m5-2.html"><span class="tile" style="background:#fff0f3"><img src="assets/38d8fc04a81b43f5.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">招商银行储蓄卡</span><span class="t12 ">尾号 8824 · 银行卡</span></span><b class="" data-m>¥ 58,420.00</b></a></li>
+        <li><div class="acct"><span class="tile" style="background:#f1eeff"><img src="assets/a9aacbebc369858e.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">微信余额</span><span class="t12 ">零钱通已开启</span></span><b class="" data-m>¥ 3,280.50</b></div></li>
+        <li><div class="acct"><span class="tile" style="background:#fff0f3"><img src="assets/23beae2a8d41f672.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">支付宝余额</span><span class="t12 ">余额宝联动</span></span><b class="" data-m>¥ 6,150.30</b></div></li>
+        <li><div class="acct"><span class="tile" style="background:#fceef2"><img src="assets/780630bbc8a53dd6.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">现金钱包</span><span class="t12 ">随身备用金</span></span><b class="" data-m>¥ 840.00</b></div></li>
+      </ul>
+    </section>
+
+    <section class="group">
+      <div class="row"><h2 class="sub">信用账户（2）</h2><span class="t12 out" data-m>-¥ 8,440.00</span></div>
+      <article class="card list">
+        <p class="due row"><span><img src="assets/e86a2ad520598abd.svg" alt="" width="16" height="16">距还款日仅剩 2 天 · 12月04日到期</span><span class="t11">最低 ¥524</span></p>
+        <ul><li><div class="acct"><span class="tile" style="background:#ffe8ee"><img src="assets/5d3118508969da8a.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">招商银行信用卡</span><span class="t12 ">账单日 15日 · 还款日 04日</span></span><b class="out" data-m>-¥ 5,240.00</b></div></li></ul>
+        <div class="quota"><span class="bar"><i style="width:18%"></i></span><span class="row t11"><span>已用额度 17.5%</span><span>总额度 ¥30,000</span></span></div>
+      </article>
+      <ul class="card list"><li><div class="acct"><span class="tile" style="background:#ffe8ee"><img src="assets/5d3118508969da8a.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">广发真情信用卡</span><span class="t12 ">距还款日 16 天 · 额度 ¥20,000</span></span><b class="out" data-m>-¥ 3,200.00</b></div></li></ul>
+    </section>
+
+    <section class="group">
+      <div class="row"><h2>投资与充值卡（3）</h2><span class="t12 ink" data-m id="invest">¥ 68,200.00</span></div>
+      <ul class="card list">
+        <li><div class="acct"><span class="tile" style="background:#fff0f3"><img src="assets/5a2f048f35d3a870.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14 mid">沪深 300 指数基金</span><span class="t12 in"><span id="gain">累计收益 +¥4,820 (+11.1%)</span></span></span><form class="value" id="value"><b data-m id="fund">¥ 48,200.00</b><input id="fundInput" inputmode="decimal" aria-label="最新市值" hidden><button class="t11">更新市值</button></form></div></li>
+        <li><div class="acct"><span class="tile" style="background:#fff0f3"><img src="assets/9031c84cd9756b84.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14 mid">A股证券账户</span><span class="t12 in">累计收益 +¥460 (+2.4%)</span></span><b class="" data-m>¥ 19,500.00</b></div></li>
+        <li><div class="acct"><span class="tile" style="background:#fceef2"><img src="assets/61cb0451a42c7285.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">星巴克星礼卡</span><span class="t12 ">有效期至 2027-06-30</span></span><b class="" data-m>¥ 500.00</b></div></li>
+      </ul>
+    </section>
+  </main>
+</div>
+<script src="js/m5-1.js"></script>
+</body>
+</html>

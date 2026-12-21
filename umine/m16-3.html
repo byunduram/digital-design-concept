@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>账单详情 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m16-3.css">
+</head>
+<body>
+<div class="app" data-screen="m16-3">
+  <header class="head">
+    <div class="head-left"><a class="icon-btn back" href="m16-2.html" data-back aria-label="返回"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>账单详情</h1></div>
+    <a class="text-btn" href="m1-2.html">编辑</a>
+  </header>
+
+  <main class="scroll">
+    <section class="card hero">
+      <span class="hero-icon"><img src="assets/87fb759f8ec084f0.svg" alt="" width="24" height="24"></span>
+      <h2>盒马鲜生（静安店）</h2>
+      <strong>-¥ 148.60</strong>
+      <span class="kind">支出 · 餐饮买菜</span>
+    </section>
+
+    <dl class="card meta">
+      <div class="row"><dt>记账时间</dt><dd class="b">2026年11月30日 19:08</dd></div>
+      <div class="row"><dt>付款账户</dt><dd>招商银行信用卡</dd></div>
+      <div class="row"><dt>所属账本</dt><dd>日常账本</dd></div>
+      <div class="row"><dt>标签</dt><dd class="tag">#家庭采购</dd></div>
+      <div class="row"><dt>报销 / 订阅</dt><dd class="none">无关联</dd></div>
+      <div class="row"><dt>备注</dt><dd>肥牛卷 + 乌龙茶 + 抽纸</dd></div>
+    </dl>
+
+    <button class="card receipt" type="button" id="open">
+      <span class="row"><span class="t14">小票原图附件</span><span class="t11">点击查看大图</span></span>
+      <img src="assets/8f13b89b743da41d.png" alt="盒马鲜生购物小票原图附件">
+    </button>
+
+    <p class="log">创建于 11月30日 19:09（拍照 AI 识别） · 最后修改 19:10</p>
+  </main>
+
+  <footer class="foot"><a class="delete" href="m16-2.html"><img src="assets/692852989dda8daa.svg" alt="" width="18" height="18">删除此笔账单</a></footer>
+
+  <dialog id="view" aria-label="小票大图"><button type="button" aria-label="关闭大图"><img src="assets/8f13b89b743da41d.png" alt="购物小票大图"></button></dialog>
+</div>
+<script src="js/m16-3.js"></script>
+</body>
+</html>

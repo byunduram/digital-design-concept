@@ -1,0 +1,53 @@
+.scroll{padding-bottom:98px}
+.head{position:relative}
+.head h1{position:absolute;left:127px;font-family:var(--cn);font-size:16px;line-height:22px}
+.save{position:absolute;left:14px;right:14px;bottom:24px;height:50px;border-radius:12px;background:var(--rose);color:var(--bg);display:grid;place-items:center;font-family:var(--cn);font-size:16px;line-height:22px}
+
+.switch{flex:none;position:relative;width:48px;height:28px;border-radius:28px;background:#ffb7c5;transition:background .22s ease-out}
+.switch::after{content:"";position:absolute;left:2px;top:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0000000d;transition:transform .22s ease-out}
+.switch[aria-checked=true]{background:var(--rose)}
+.switch[aria-checked=true]::after{transform:translateX(20px);background:var(--bg)}
+
+.cn{font-family:var(--cn)}
+.stage{height:200px;padding:21px;border-radius:24px;background:var(--tint)}
+.modes{height:44px;padding:7px;border-radius:44px;background:#fff;display:grid;grid-template-columns:94px 94px 102px;gap:7px}
+.modes button{border-radius:30px;font-family:var(--cn);font-size:12px;line-height:16px;color:var(--sub);white-space:nowrap}
+.modes button:last-child{font-family:var(--en)}
+.modes .is-on{background:var(--rose);color:var(--bg)}
+/* 미리보기 카드: 색은 변수로만 바꾼다 */
+.preview{--card:#fff;--main:var(--ink);--muted:var(--sub);--point:var(--rose);width:100%;height:100px;margin:14px auto 0;padding:14px;border-radius:24px;background:var(--card);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:space-between;transition:background .2s,width .2s}
+.preview[data-theme=warm]{--card:var(--bg)}
+.preview[data-theme=rose]{--card:var(--rose);--main:#fff;--muted:#ffdbe4;--point:#ffdbe4}
+.preview[data-theme=gray]{--card:#382a33;--main:var(--bg);--muted:#e2c9d2;--point:#ffb7c5}
+.preview[data-mode=dark]{--card:#2a1f26;--main:var(--bg);--muted:#e2c9d2;--point:#ffb7c5}
+.preview[data-mode=tint]{--card:#4a1c2c;--main:#ffb7c5;--muted:#ffb7c5b3;--point:#ffb7c5}
+.preview-text{display:flex;flex-direction:column}
+.preview .t12{font-family:var(--cn);color:var(--muted)}
+.preview .foot{font-family:var(--en);color:var(--point)}
+.preview strong{font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px;white-space:nowrap;color:var(--main)}
+.plus{width:44px;height:44px;border-radius:16px;background:var(--rose);display:grid;place-items:center}
+.preview[data-theme=rose][data-mode=light] .plus{background:#ffffff33}
+.preview[data-size=s]{width:150px}
+.preview[data-size=s] .plus,.preview[data-size=bar] .plus{display:none}
+.preview[data-size=s] strong{font-size:22px}
+.preview[data-size=bar]{height:64px;margin-top:32px;border-radius:16px}
+.preview[data-size=bar] strong{font-size:14px;line-height:20px;font-family:var(--en);font-weight:500;letter-spacing:0}
+.preview[data-size=bar] .foot{display:none}
+.sizes{display:flex;gap:7px;height:36px;margin:7px 0 14px}
+.sizes button{height:34px;padding:0 28px;border-radius:10px;background:var(--bg);font-weight:500;white-space:nowrap}
+.sizes button:last-child{font-family:var(--cn);font-weight:400}
+.sizes .is-on{height:36px;box-shadow:inset 0 0 0 1px var(--rose);background:#fff0f3;color:var(--rose)}
+.sizes button:nth-child(2){padding:0 22px}
+.data{display:flex;gap:7px;margin:7px 0 14px}
+.data button{height:30px;padding:0 14px;border-radius:10px;background:var(--bg);font-family:var(--cn);font-size:12px;line-height:16px}
+.data .is-on{background:#fff0f3;color:var(--rose)}
+.line{padding-top:7px;border-top:1px solid var(--line)}
+.line+.line{margin-top:14px}
+.line .t14,.line .t12{display:block}
+.colors{display:flex;gap:7px}
+.colors button{width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 1px #ffb7c5}
+.colors [data-theme=warm]{background:var(--bg)}
+.colors [data-theme=rose]{background:var(--rose);box-shadow:none}
+.colors [data-theme=gray]{background:#382a33;box-shadow:none}
+.colors .is-on{box-shadow:inset 0 0 0 2px var(--rose)}
+.colors .is-on[data-theme=rose],.colors .is-on[data-theme=gray]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--rose)}

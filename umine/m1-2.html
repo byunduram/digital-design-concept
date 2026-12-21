@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>记一笔 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m1-2.css">
+</head>
+<body>
+<div class="app" data-screen="m1-2">
+  <a class="scrim" href="m1-1.html" data-back aria-label="关闭记一笔"></a>
+  <a class="toast" href="m2-1.html"><img src="assets/d6a484e40e154f27.svg" alt="" width="16" height="16">智能预填餐饮 · 今日剩余可用 ¥86</a>
+
+  <section class="sheet" role="dialog" aria-label="记一笔">
+    <span class="grip"></span>
+    <header class="row">
+      <div class="seg" role="group" aria-label="账目类型">
+        <i class="seg-pill"></i>
+        <button type="button" class="is-on" aria-pressed="true">支出</button><button type="button" aria-pressed="false">收入</button><button type="button" aria-pressed="false">转账</button>
+      </div>
+      <span class="sheet-actions">
+        <a class="ai" href="m8-1.html"><img src="assets/b05f7190a27dea93.svg" alt="" width="16" height="16">AI 识图</a>
+        <a class="close" href="m1-1.html" data-back aria-label="关闭"><img src="assets/8e17af95a63e0e3f.svg" alt="" width="20" height="20"></a>
+      </span>
+    </header>
+
+    <div class="money">
+      <a class="currency" href="m12-2.html">CNY ¥<img src="assets/8a1e6423e7f2918a.svg" alt="" width="14" height="14"></a>
+      <output class="calc" aria-live="polite"><span id="expr">32 + 16</span><strong id="total">¥ 48.00</strong></output>
+    </div>
+
+    <div class="cats" role="group" aria-label="分类">
+      <button type="button" class="cat is-on" aria-pressed="true"><span class="cat-tile"><i style="--icon:url(../assets/3eed829d6e6081f7.svg)"></i></span>餐饮</button>
+      <button type="button" class="cat" aria-pressed="false"><span class="cat-tile"><i style="--icon:url(../assets/2822e691bec38ca2.svg)"></i></span>交通</button>
+      <button type="button" class="cat" aria-pressed="false"><span class="cat-tile"><i style="--icon:url(../assets/dc29954d5a463b5f.svg)"></i></span>饮品</button>
+      <button type="button" class="cat" aria-pressed="false"><span class="cat-tile"><i style="--icon:url(../assets/a02835b74bbc5ebc.svg)"></i></span>购物</button>
+      <button type="button" class="cat" aria-pressed="false"><span class="cat-tile"><i style="--icon:url(../assets/5da4b5bafc997f22.svg)"></i></span>居住</button>
+      <button type="button" class="cat" aria-pressed="false"><span class="cat-tile"><i style="--icon:url(../assets/ca882ff513e23631.svg)"></i></span>娱乐</button>
+      <button type="button" class="cat" aria-pressed="false"><span class="cat-tile"><i style="--icon:url(../assets/46d47479cf69c531.svg)"></i></span>医疗</button>
+      <a class="cat cat-edit" href="m1-3.html"><span class="cat-tile"><img src="assets/d20433671af0e718.svg" alt="" width="20" height="20"></span>编辑</a>
+    </div>
+
+    <div class="chips">
+      <a class="dark" href="m5-1.html"><img src="assets/8a133ac3b5b8c83a.svg" alt="" width="14" height="14">微信余额</a>
+      <span class="dark"><img src="assets/4a2fde1a5e10b088.svg" alt="" width="14" height="14">今天 12:30</span>
+      <a href="m15-1.html"><img src="assets/75134b63bab64177.svg" alt="" width="14" height="14">标签</a>
+      <a href="m13-1.html"><img src="assets/510efabf5511cfc0.svg" alt="" width="14" height="14">报销</a>
+      <a href="m10-1.html"><img src="assets/cd5e74f60452afcb.svg" alt="" width="14" height="14">附件</a>
+    </div>
+
+    <div class="keys">
+      <button type="button" class="key" data-key="7">7</button><button type="button" class="key" data-key="8">8</button><button type="button" class="key" data-key="9">9</button><button type="button" class="key pink" data-key="back" aria-label="退格"><img src="assets/c65bd8974b481e25.svg" alt="" width="20" height="20"></button>
+      <button type="button" class="key" data-key="4">4</button><button type="button" class="key" data-key="5">5</button><button type="button" class="key" data-key="6">6</button><span class="ops"><button type="button" class="key pink" data-key="+">+</button><button type="button" class="key pink" data-key="−">−</button></span>
+      <button type="button" class="key" data-key="1">1</button><button type="button" class="key" data-key="2">2</button><button type="button" class="key" data-key="3">3</button><button type="button" class="key pink cn" data-key="next">再记一笔</button>
+      <button type="button" class="key times" data-key="×">×</button><button type="button" class="key" data-key="0">0</button><button type="button" class="key" data-key=".">.</button><button type="button" class="key save" data-key="save">保存</button>
+    </div>
+  </section>
+</div>
+<script src="js/m1-2.js"></script>
+</body>
+</html>

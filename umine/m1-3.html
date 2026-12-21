@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>分类管理 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m1-3.css">
+</head>
+<body>
+<div class="app" data-screen="m1-3">
+  <main class="scroll">
+    <header class="row head">
+      <span class="head-left"><a class="icon-btn" href="m1-2.html" data-back aria-label="返回"><img src="assets/a8abc4cd21a53934.svg" alt="" width="20" height="20"></a><h1>分类管理</h1></span>
+      <button type="button" class="head-btn"><img src="assets/209b79efe75665f8.svg" alt="" width="16" height="16">新增分类</button>
+    </header>
+
+    <div class="switcher" role="group" aria-label="分类类型"><button type="button" class="is-on" aria-pressed="true">支出分类 (12)</button><button type="button" aria-pressed="false">收入分类 (5)</button></div>
+
+    <section class="card">
+      <div class="row hint"><h2 class="t12">长按右侧把手拖拽排序</h2><span class="t12 rose">1.5pt 统一图标包</span></div>
+      <ul class="list">
+        <li><div class="row"><span class="cat"><span class="tile pink"><img src="assets/5f3c274ea0a74e5c.svg" alt="" width="20" height="20"></span><span><span class="t14">餐饮美食</span><span class="t12">3 个二级分类</span></span></span><button type="button" class="grab" aria-label="拖拽排序"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></div><div class="subs"><span>正餐</span><span>咖啡饮品</span><span>水果零食</span><button type="button">+ 子分类</button></div></li>
+        <li><div class="row"><span class="cat"><span class="tile"><img src="assets/542484c7b220042a.svg" alt="" width="20" height="20"></span><span><span class="t14">交通出行</span><span class="t12">地铁、打车、加油</span></span></span><button type="button" class="grab" aria-label="拖拽排序"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></div></li>
+        <li><div class="row"><span class="cat"><span class="tile"><img src="assets/fccf47c512ead7a4.svg" alt="" width="20" height="20"></span><span><span class="t14">日常购物</span><span class="t12">服饰、日用品</span></span></span><button type="button" class="grab" aria-label="拖拽排序"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></div></li>
+      </ul>
+    </section>
+
+    <section class="card row archived"><span class="cat"><span class="tile"><img src="assets/ec6c915c24911cf7.svg" alt="" width="18" height="18"></span><span><span class="t14">已归档分类</span><span class="t12">2 个历史分类（保留旧账单统计）</span></span></span><img src="assets/89beb86f282b5fe1.svg" alt="" width="20" height="20"></section>
+  </main>
+</div>
+<script src="js/m1-3.js"></script>
+</body>
+</html>

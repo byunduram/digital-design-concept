@@ -1,0 +1,41 @@
+.sub{color:var(--sub)} .rose{color:var(--rose)}
+.tile{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+/* 머리 */
+.subhead{flex:none;padding:21px 14px 14px;display:flex;align-items:center;justify-content:space-between}
+.subhead .left{display:flex;align-items:center;gap:7px}
+.back{width:44px;height:44px;margin-left:-8px;border-radius:50%;display:grid;place-items:center}
+.subhead h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px}
+.scroll{padding-top:0}
+.cta{height:48px;padding:0 14px;border-radius:10px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;gap:7px;font-family:var(--cn)}
+.scroll{padding-bottom:35px}
+.t11{font-size:11px;line-height:14px;font-weight:500}
+.cn{font-family:var(--cn)}
+/* 합계 */
+.hero{padding:21px;display:flex;flex-direction:column;gap:14px}
+.hero strong{font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px}
+.badge{padding:0 7px;border-radius:10px;background:#fff0f3;color:#8f2448}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:14px;border-top:1px solid var(--line)}
+.two .t12{display:block;font-family:var(--cn)}
+.two b{display:block;font-weight:500;font-size:16px;line-height:22px}
+/* 금액이 바뀐 구독 알림 */
+.alert{padding:14px;border:1px solid var(--line);border-radius:16px;background:#d48b1c26;display:flex;flex-direction:column;gap:7px}
+.alert .row{align-items:flex-start}
+.alert h2{display:flex;align-items:center;gap:7px}
+.state{font-family:var(--cn);font-size:11px;line-height:14px}
+.acts{display:flex;gap:7px}
+.acts button{height:37px;padding:14px 14px 7px;border-radius:10px;background:#fff;font-size:12px;line-height:16px}
+.acts .yes{background:var(--rose);color:var(--bg)}
+/* 곧 빠져나갈 구독 */
+.group{display:flex;flex-direction:column;gap:7px}
+.group>.row{padding:0 7px}
+.list{padding:0}
+.list li+li{border-top:1px solid var(--line)}
+.list a{padding:14px;display:flex;align-items:center;gap:14px}
+.name{display:flex;align-items:center;gap:7px;font-weight:500;white-space:nowrap}
+.name.cn{font-weight:400}
+.name em{padding:0 7px;border-radius:10px;background:var(--tint);font-family:var(--en);font-style:normal}
+.name .hot{background:#d48b1c33}
+.fee{display:flex;flex-direction:column;align-items:flex-end;white-space:nowrap}
+.fee b{font-weight:500}
+.fee small{font-family:var(--cn);font-size:11px;line-height:14px}

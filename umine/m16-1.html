@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>首页卡片设置 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m16-1.css">
+</head>
+<body>
+<div class="app" data-screen="m16-1">
+  <header class="head">
+    <div class="head-left"><a class="icon-btn back" href="m1-1.html" aria-label="返回"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>首页卡片设置</h1></div>
+    <button class="text-btn" type="button" id="reset">恢复默认</button>
+  </header>
+
+  <main class="scroll">
+    <p class="t14 intro">长按右侧手柄可拖拽调整首页模块顺序，也可随时开关隐藏不需要的卡片。</p>
+    <section>
+      <h2 class="t12">展示中的模块（<span id="onCount">5</span>）</h2>
+      <ul class="mods" id="on">
+        <li class="mod" data-id="budget"><span class="ico" style="background:#fff0f3"><img src="assets/12629ea9197314de.svg" alt="" width="18" height="18"></span><span class="what"><span class="name">今日剩余预算与日均</span><span class="t11">双列 Bento 卡片</span></span><button class="switch" type="button" role="switch" aria-checked="true" aria-label="今日剩余预算与日均"></button><button class="grip" type="button" aria-label="拖拽调整顺序：今日剩余预算与日均"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></li>
+        <li class="mod" data-id="hero"><span class="ico" style="background:#f1eeff"><img src="assets/14d0c6bcffcf3415.svg" alt="" width="18" height="18"></span><span class="what"><span class="name">本月收支摘要 <b>Hero</b></span><span class="t11">展示结余、支出与收入</span></span><button class="switch" type="button" role="switch" aria-checked="true" aria-label="本月收支摘要 Hero"></button><button class="grip" type="button" aria-label="拖拽调整顺序：本月收支摘要 Hero"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></li>
+        <li class="mod" data-id="quick"><span class="ico" style="background:#fceef2"><img src="assets/3dc3c2b5a91feb26.svg" alt="" width="18" height="18"></span><span class="what"><span class="name">快捷模板横滑条</span><span class="t11">早餐/咖啡/地铁 1 秒记账</span></span><button class="switch" type="button" role="switch" aria-checked="true" aria-label="快捷模板横滑条"></button><button class="grip" type="button" aria-label="拖拽调整顺序：快捷模板横滑条"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></li>
+        <li class="mod" data-id="todo"><span class="ico" style="background:#d48b1c33"><img src="assets/4cae96a51a308c3b.svg" alt="" width="18" height="18"></span><span class="what"><span class="name">待办提醒卡</span><span class="t11">待确认自动账单 / 待报销 / 订阅</span></span><button class="switch" type="button" role="switch" aria-checked="true" aria-label="待办提醒卡"></button><button class="grip" type="button" aria-label="拖拽调整顺序：待办提醒卡"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></li>
+        <li class="mod" data-id="recent"><span class="ico" style="background:#fceef2"><img src="assets/9f36e8ef5a700f5e.svg" alt="" width="18" height="18"></span><span class="what"><span class="name">近期账目流水</span><span class="t11">展示最近 5 笔收支</span></span><button class="switch" type="button" role="switch" aria-checked="true" aria-label="近期账目流水"></button><button class="grip" type="button" aria-label="拖拽调整顺序：近期账目流水"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></li>
+      </ul>
+    </section>
+    <section>
+      <h2 class="t12">已隐藏模块（<span id="offCount">1</span>）</h2>
+      <ul class="mods" id="off">
+        <li class="mod" data-id="saving"><span class="ico" style="background:#fceef2"><img src="assets/3eeb1d4ce2febaa5.svg" alt="" width="18" height="18"></span><span class="what"><span class="name">存钱计划进度条</span></span><button class="switch" type="button" role="switch" aria-checked="false" aria-label="存钱计划进度条"></button><button class="grip" type="button" aria-label="拖拽调整顺序：存钱计划进度条"><img src="assets/ed6d86b983f40e72.svg" alt="" width="20" height="20"></button></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot"><a class="cta" id="save" href="m1-1.html">保存首页布局</a></footer>
+</div>
+<script src="js/m16-1.js"></script>
+</body>
+</html>

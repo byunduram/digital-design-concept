@@ -1,0 +1,38 @@
+/* 머리글 */
+.head{min-height:44px}
+.head-left{display:flex;align-items:center;gap:7px}
+.back{flex:none;margin:0 0 0 -8px}
+.head h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px;white-space:nowrap}
+.sub{color:var(--sub)} .rose{color:var(--rose)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.head-btn{display:flex;align-items:center;gap:7px;height:48px;padding:14px;border-radius:10px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);font-family:var(--cn);white-space:nowrap}
+.scroll{padding-bottom:28px}
+small{font-size:11px;line-height:14px}
+.code{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center;font-weight:500}
+.code.big{width:44px;height:44px;background:#fff0f3;color:#8f2448}
+.base{gap:14px}
+.base-what{flex:1;padding-top:7px;display:flex;flex-direction:column;gap:7px;white-space:nowrap}
+.base-what small{font-family:var(--cn);color:var(--sub)}
+.base-what b{font-weight:500;font-size:16px;line-height:22px}
+.base button{height:37px;padding:14px 14px 7px;border-radius:10px;background:var(--tint);font-family:var(--cn);font-size:12px;line-height:16px;white-space:nowrap}
+.list{display:flex;flex-direction:column;gap:7px}
+.list-head{padding:0 7px}
+.list-head small{font-weight:500;color:var(--sub)}
+.list .card{padding:0;overflow:hidden}
+.cur{position:relative;display:flex;align-items:center;background:#fff}
+.cur+.cur{border-top:1px solid var(--line)}
+.cur.is-drag{z-index:1;box-shadow:0 6px 18px #5a4a5229}
+.grip{flex:none;padding:25px 7px 25px 14px;cursor:grab;touch-action:none}
+.grip img{pointer-events:none}
+.cur-main{flex:1;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 7px}
+.what{flex:1;min-width:0;white-space:nowrap}
+.what b,.what .t12{display:block}
+.what b{font-weight:500}
+.chip{padding:0 7px;border-radius:10px;background:var(--tint);font-weight:500;font-size:11px;line-height:14px;white-space:nowrap}
+.chip.pink{background:#fff0f3;color:#8f2448;font-family:var(--cn);font-weight:400}
+.warn{padding:14px;border:1px solid var(--line);border-radius:16px;background:#d48b1c26;display:flex;flex-direction:column;gap:7px}
+.warn h2{display:flex;align-items:center;gap:7px}
+.warn h2+p{padding-right:14px}
+.opt{padding:7px 14px;border-radius:10px;background:#fff;font-family:var(--cn);font-size:12px;line-height:16px}
+.opt small{color:var(--rose)}
+.opt.low{padding-top:14px}

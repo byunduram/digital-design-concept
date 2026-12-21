@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小票拍照 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m10-1.css">
+</head>
+<body>
+<div class="app" data-screen="m10-1">
+  <header class="head">
+    <a class="icon-btn dark" href="m1-2.html" data-back aria-label="关闭相机"><img src="assets/b404dd2d085a1c10.svg" alt="" width="22" height="22"></a>
+    <p class="status"><img src="assets/08d320b99150ce90.svg" alt="" width="16" height="16">已识别小票边缘 · 请保持稳定</p>
+    <button class="icon-btn dark" id="flash" type="button" aria-pressed="false" aria-label="开启或关闭闪光灯"><img src="assets/f067dcd1a872afc0.svg" alt="" width="20" height="20"></button>
+  </header>
+
+  <main class="camera">
+    <div class="finder">
+      <img src="assets/8f13b89b743da41d.png" alt="待扫描的购物小票">
+      <div class="edge"><i></i></div>
+      <p class="burst" id="burst"><img src="assets/5e3c7ea6fb78241e.svg" alt="" width="15" height="15"><span>连拍模式 · 已拍 <span class="n">2</span> 张</span></p>
+    </div>
+    <div class="mode" role="radiogroup" aria-label="拍摄模式">
+      <button type="button" role="radio" aria-checked="false">单张扫描</button>
+      <button type="button" role="radio" aria-checked="true" data-burst>多张连拍</button>
+    </div>
+  </main>
+
+  <footer class="shutter">
+    <a class="side" href="m8-1.html"><img src="assets/66e849befa440cc0.svg" alt="" width="20" height="20">相册</a>
+    <a class="shoot" href="m10-2.html" aria-label="拍照识别小票"></a>
+    <a class="side go" href="m10-2.html"><b>2</b>去识别</a>
+  </footer>
+</div>
+<script src="js/m10-1.js"></script>
+</body>
+</html>

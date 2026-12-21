@@ -1,0 +1,52 @@
+/* 머리글 */
+.head{min-height:44px}
+.head-left{display:flex;align-items:center;gap:7px}
+.back{flex:none;margin:0 0 0 -8px}
+.head h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px;white-space:nowrap}
+.sub{color:var(--sub)} .rose{color:var(--rose)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.head-btn{display:flex;align-items:center;gap:7px;height:48px;padding:14px;border-radius:10px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);font-family:var(--cn);white-space:nowrap}
+.scroll{padding-bottom:28px}
+.total{padding:21px}
+.total strong{display:block;margin:7px 0;font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px}
+.total p{color:var(--in)}
+.pig{flex:none;width:48px;height:48px;border-radius:12px;background:#f1eeff;display:grid;place-items:center}
+.plan{position:relative;display:flex;flex-direction:column;gap:14px}
+/* 카드 전체가 링크, 안쪽 버튼은 그 위에 */
+.cover{display:block;font-family:var(--cn);font-size:16px;line-height:22px}
+.cover::after{content:"";position:absolute;inset:0;border-radius:16px}
+.what{flex:1;min-width:0;white-space:nowrap}
+.what .t12{display:block}
+.plan-top,.trip{gap:14px}
+.ring{position:relative;flex:none;width:56px;height:56px;display:grid;place-items:center}
+.ring svg{position:absolute;inset:0}
+.ring circle{stroke-width:4.667}
+.ring-bg{stroke:var(--tint)}
+.ring-arc{stroke:var(--rose);stroke-linecap:round;--p:68;stroke-dasharray:var(--p) 200}
+.ring b{font-weight:500;font-size:11px;line-height:14px;color:var(--rose)}
+/* 2초 간격으로 다시 그려지는 고리 (피그마 모션 값) */
+@media (prefers-reduced-motion:no-preference){
+  .ring-bg{animation:fade 2s linear infinite}
+  .ring-arc{animation:draw 2s linear infinite}
+}
+@keyframes fade{0%{opacity:0;animation-timing-function:ease-out}12.5%,100%{opacity:1}}
+@keyframes draw{0%,5%{opacity:0;stroke-dasharray:0 200;animation-timing-function:ease-out}12%{opacity:1}35%,100%{opacity:1;stroke-dasharray:var(--p) 200}}
+.check{position:relative;z-index:1;margin-left:-14px;height:37px;padding:14px 14px 7px;border-radius:10px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);font-size:12px;line-height:16px;white-space:nowrap}
+.check.is-done{background:#f1eeff;color:var(--in);box-shadow:none}
+dl{margin:0;padding-top:14px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:7px;text-align:center}
+dt{font-family:var(--cn);font-size:11px;line-height:14px;color:var(--sub)}
+dd{margin:0;font-weight:500}
+.tile{flex:none;width:44px;height:44px;border-radius:12px;background:#fff0f3;display:grid;place-items:center}
+.bar{display:block;height:6px;border-radius:6px;background:var(--tint);overflow:hidden}
+.bar i{display:block;width:45%;height:100%;border-radius:6px;background:#d48b1c}
+.late{padding:7px 14px;border-radius:12px;background:#d48b1c26;font-size:12px;line-height:16px}
+.late button{position:relative;z-index:1;padding:7px 0;color:var(--rose);font-family:var(--cn)}
+.week{display:flex;flex-direction:column;gap:14px}
+.week h2{font-family:var(--cn);font-size:16px;line-height:22px}
+.chip{padding:0 7px;border-radius:10px;background:#f1eeff;color:var(--in);font-weight:500;font-size:11px;line-height:14px}
+.week ul{display:flex;align-items:flex-start;gap:7px}
+.week li{flex:1}
+.week button{width:100%;padding:7px 0;border-radius:12px;background:var(--tint);display:flex;flex-direction:column;align-items:center;gap:7px;font-family:var(--cn);font-size:11px;line-height:14px}
+.week .missed{background:#d48b1c33}
+.week .today{border:1px solid var(--rose);background:#fff0f3;color:#8f2448}
+.week .on{background:#f1eeff;color:var(--in)}

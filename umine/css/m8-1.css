@@ -1,0 +1,45 @@
+/* 숫자·영문만 중간 굵기 */
+.n{font-weight:500}
+
+/* 머리글 */
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:21px 14px 14px}
+.back{margin-left:-8px;flex:none}
+.head h1{font-size:16px;line-height:22px}
+.scroll{padding:0 14px 21px}
+
+.again{height:48px;padding:0 7px;font-family:var(--cn);color:var(--rose)}
+.cn{font-family:var(--cn)} .rose{color:var(--rose)}
+.stack{display:flex;flex-direction:column;gap:14px}
+
+/* 고른 캡처 */
+.shots{display:grid;grid-template-columns:repeat(3,1fr) 80px;gap:7px;align-items:start}
+.shot{position:relative;aspect-ratio:3/4;padding:0 8px 8px;border-radius:12px;background:var(--tint);display:flex;align-items:flex-end;font-size:11px;line-height:14px;font-weight:500;white-space:nowrap}
+.shot.done{background:#f1eeff;box-shadow:inset 0 0 0 1px #6d54b5;color:var(--in)}
+.shot.now{background:#fff0f3;box-shadow:inset 0 0 0 2px var(--rose);color:#8f2448;padding:0 9px 9px}
+.shot:not(.done,.now){padding:0 7px 7px}
+.state{position:absolute;right:8px;top:8px}
+.now .state{right:9px;top:9px;animation:spin 2.4s linear infinite}
+.logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.add{height:99px;border:1px dashed #ffb7c5;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-family:var(--cn);font-size:11px;line-height:14px;color:var(--sub)}
+
+/* 진행 막대 */
+.parsing{display:flex;align-items:center;gap:7px}
+.bar{height:6px;border-radius:6px;background:var(--tint);overflow:hidden}
+.bar i{display:block;width:65%;height:100%;border-radius:6px;background:var(--rose);transform-origin:left;animation:fill .9s ease-out both}
+
+/* 결과가 들어올 자리 */
+.skeletons{display:flex;flex-direction:column;gap:14px}
+.skeleton{display:flex;align-items:center;gap:14px}
+.skeleton span{flex:1;display:flex;flex-direction:column;gap:7px}
+.skeleton i{height:12px;border-radius:16px;background:var(--tint);animation:breathe 1.6s ease-in-out infinite}
+.skeleton span i:first-child{height:14px}
+.skeleton>i:last-child{height:16px}
+.skeleton .sk-tile{width:40px;height:40px;border-radius:12px}
+
+.tip{display:flex;align-items:flex-start;gap:7px;padding:14px;border-radius:16px;background:#fff0f3;color:#8f2448;white-space:nowrap}
+.privacy{flex:none;display:flex;align-items:center;justify-content:center;gap:7px;padding:7px 14px 28px;font-size:11px;line-height:14px;color:var(--sub);white-space:nowrap}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fill{from{transform:scaleX(0)}}
+@keyframes breathe{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.now .state,.bar i,.skeleton i{animation:none}}

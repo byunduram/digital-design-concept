@@ -1,0 +1,32 @@
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:14px 175px 7px 14px}
+.to-me{min-height:50px;padding:14px 7px 14px 0;display:flex;align-items:center;gap:7px;font-family:var(--cn);color:var(--rose);white-space:nowrap}
+.head h1{font-family:var(--cn);font-size:16px;line-height:22px;white-space:nowrap}
+.scroll{padding:7px 14px 42px}
+
+.search{height:44px;padding:0 14px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;gap:6px}
+.search img{flex:none;margin-left:-1px}
+.search input{flex:1;min-width:0;height:20px;outline:none}
+.search input::placeholder{color:var(--sub);opacity:1}
+.search:focus-within{border-color:var(--rose)}
+
+/* 줄 목록 */
+.sec h2{padding:0 7px;margin-bottom:7px;font-family:var(--cn);font-size:12px;line-height:16px}
+.list{border-radius:16px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.item{width:100%;display:flex;align-items:center;gap:7px;padding:14px;text-align:left}
+.list li:not([hidden])~li{border-top:1px solid var(--line)}
+.ico{flex:none;width:28px;height:28px;margin-right:7px;border-radius:10px;background:var(--tint);display:grid;place-items:center}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+.name{white-space:nowrap}
+.name b{font-weight:500}
+.sec h2{color:var(--sub)}
+.with-switch{display:flex;align-items:center;padding-right:14px}
+.with-switch .item{flex:1;min-width:0}
+.none{padding:42px 0;text-align:center;font-family:var(--cn);font-size:12px;color:var(--sub)}
+
+/* 스위치 */
+.switch{flex:none;position:relative;width:48px;height:28px;border-radius:28px;background:#ffb7c5;transition:background .2s}
+.switch::after{content:"";position:absolute;left:2px;top:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0000000d;transition:transform .2s}
+.switch[aria-checked=true]{background:var(--rose)}
+.switch[aria-checked=true]::after{transform:translateX(20px);background:var(--bg)}
+
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}

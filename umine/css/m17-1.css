@@ -1,0 +1,48 @@
+.scroll{padding-bottom:115px}
+h1{font-family:var(--cn);font-size:32px;line-height:40px;letter-spacing:-.8px}
+.top-actions{display:flex;gap:7px}
+#eye[aria-pressed=true]::after{content:"";position:absolute;width:24px;height:1.6px;border-radius:2px;background:var(--ink);transform:rotate(45deg)}
+#eye{position:relative}
+.rose{color:var(--rose)}
+.in,.t12.in{color:var(--in)} .out{color:var(--out)}
+
+/* 내 정보 */
+.profile{padding:22px 14px 14px;border:1px solid #ffb7c573;border-radius:16px;background:radial-gradient(244px 11.3px at 50% 0,var(--bg) 44.2%,transparent 48.6%),#fff;box-shadow:0 8px 24px #ffb7c540;display:flex;flex-direction:column;gap:14px}
+.who{display:flex;align-items:center;gap:14px}
+.face{flex:none;width:56px;height:56px;border-radius:50%;border:1px solid #ffb7c5;background:#fff0f3;display:grid;place-items:center}
+.id{flex:1;min-width:0}
+.id h2{font-family:var(--cn);font-size:16px;line-height:22px}
+.id p{font-family:var(--cn);font-size:11px;line-height:16px;color:var(--sub)}
+.pro{flex:none;height:32px;padding:0 14px;border-radius:16px;background:#fff0f3;display:flex;align-items:center;gap:7px;font-weight:500;font-size:12px;line-height:16px;color:#8f2448}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);padding-top:7px;text-align:center}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font-family:var(--num);font-weight:500;font-size:22px;line-height:28px;letter-spacing:-.25px}
+.stats span{display:block;font-family:var(--cn);font-size:12px;line-height:16px;color:var(--sub)}
+.sync{display:flex;align-items:center;justify-content:space-between;padding:14px;border-radius:10px;background:var(--tint);font-size:12px;line-height:16px}
+.sync span{display:flex;align-items:center;gap:7px}
+.sync span::before{content:"";width:8px;height:8px;border-radius:50%;background:#6d54b5}
+
+/* 돈 한눈에 보기 */
+.money{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:104px;gap:14px}
+.money .card{height:103px}
+.m-head{height:24px;display:flex;align-items:center;gap:7px;font-family:var(--cn)}
+.m-head i{width:24px;height:24px;border-radius:10px;display:grid;place-items:center}
+.m-head .go,.m-head .pill{margin-left:auto}
+.money b{display:block;margin-top:7px;font-family:var(--num);font-weight:500;font-size:22px;line-height:28px;letter-spacing:-.25px}
+.money b.cn{font-family:var(--cn);font-weight:400}
+.money .t12{display:block}
+.pill{padding:0 7px;border-radius:9px;background:#fff0f3;font-family:var(--en);font-style:normal;font-weight:500;font-size:11px;line-height:14px;color:#8f2448;white-space:nowrap}
+.pill.late{background:#ffe8ee;color:var(--out)} .pill.soon{background:#d48b1c26;color:var(--ink)}
+
+/* 줄 목록 */
+.sec h2{padding:0 7px;margin-bottom:7px;font-family:var(--cn);font-size:12px;line-height:16px}
+.list{border-radius:16px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.item{width:100%;display:flex;align-items:center;gap:7px;padding:14px;text-align:left}
+.list li:not([hidden])~li{border-top:1px solid var(--line)}
+.ico{flex:none;width:28px;height:28px;margin-right:7px;border-radius:10px;background:var(--tint);display:grid;place-items:center}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+.name{white-space:nowrap}
+.name b{font-weight:500}
+.ver{padding:7px 0;text-align:center}
+
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}

@@ -1,0 +1,28 @@
+/* 숫자·영문만 중간 굵기 */
+.n{font-weight:500}
+
+/* 머리글 */
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:21px 14px 14px}
+.back{margin-left:-8px;flex:none}
+.head-title{display:flex;align-items:center;gap:7px}
+.head h1{font-family:var(--cn);font-size:22px;line-height:28px;letter-spacing:-.25px;white-space:nowrap}
+.scroll{padding:0 14px 21px}
+
+/* 아래 저장 막대 */
+.foot{flex:none;display:flex;align-items:center;justify-content:space-between;padding:14px 14px 28px;background:#fff;border-top:1px solid var(--line);border-radius:20px}
+.foot b{display:block;font-weight:400;font-size:16px;line-height:22px;color:var(--out)}
+.save{height:48px;padding:14px 21px;border-radius:12px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);font-family:var(--cn)}
+
+.cn{font-family:var(--cn)}
+.redo{height:30px;padding:7px;border-radius:10px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;gap:7px;font-family:var(--cn);font-size:12px;line-height:16px;color:var(--rose)}
+.origin{display:flex;align-items:flex-start;gap:7px;padding:14px;border-radius:16px;background:#fff0f3;color:#8f2448;white-space:nowrap}
+.origin h2{font-family:var(--cn);font-size:11px;line-height:14px}
+.split{padding:0 7px}
+.split h2{color:var(--sub)}
+
+/* 나눠진 내역 */
+.item{height:68px;display:flex;align-items:center;gap:14px}
+.item b{font-weight:500;font-size:16px;line-height:22px;color:var(--out);white-space:nowrap}
+.tile{flex:none;width:40px;height:40px;border-radius:12px;background:#fff0f3;display:grid;place-items:center}
+.tile.alt{background:var(--tint)}
+.what{flex:1;min-width:0;display:flex;flex-direction:column;white-space:nowrap}

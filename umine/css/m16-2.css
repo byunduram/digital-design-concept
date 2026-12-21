@@ -1,0 +1,67 @@
+/* 목록·달력 바꾸기 */
+.view{display:flex;padding:7px;border-radius:12px;background:var(--tint)}
+.view>*{padding:7px 14px;border-radius:10px;font-family:var(--cn)}
+.view [aria-current]{background:#fff;color:var(--rose);box-shadow:var(--shadow)}
+.multi{min-height:36px;padding:7px 14px;border-radius:10px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;gap:7px;font-family:var(--cn);color:var(--rose)}
+.multi[aria-pressed=true]{background:#fff0f3}
+
+/* 찾기·거르기 */
+.search{height:34px;padding:7px 14px;border-radius:12px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;gap:7px}
+.search input{flex:1;min-width:0;height:20px;outline:none}
+.search input::placeholder{color:var(--sub);opacity:1}
+.search:focus-within{box-shadow:var(--shadow),0 0 0 1px var(--rose)}
+.chips{display:flex;gap:7px;margin:7px -14px 0;padding:0 14px 7px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:7px;padding:7px;border-radius:10px;background:#fff;box-shadow:var(--shadow);font-size:12px;line-height:16px;white-space:nowrap}
+.chip.is-on{background:#fff0f3;color:#8f2448;box-shadow:none}
+.chip img{transition:transform .2s}
+.chip[aria-expanded=true] img{transform:rotate(180deg)}
+.options{display:flex;flex-wrap:wrap;gap:7px;padding:14px;border-radius:12px;background:#fff;box-shadow:var(--shadow);font-size:12px;line-height:16px}
+.options button,.options a{padding:7px;border-radius:10px}
+.options button{background:var(--tint)}
+.options [aria-pressed=true]{background:var(--rose);color:var(--bg)}
+.options a{margin-left:auto;color:var(--rose)}
+
+/* 날짜 묶음 */
+.group-head{padding:0 7px;margin-bottom:7px}
+.group-head h2{font-weight:500;color:var(--sub)}
+.bills{border-radius:16px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.bill{position:relative;overflow:hidden}
+.bill:not([hidden])~.bill{border-top:1px solid var(--line)}
+.face{position:relative;display:flex;align-items:center;gap:14px;padding:14px;background:#fff;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .2s}
+.face.is-drag{transition:none}
+.ico{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+.ico.pink{background:#fff0f3} .ico.violet{background:#f1eeff}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+.what .t12{white-space:nowrap}
+.name{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.name>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.name>img,.claim{flex:none}
+.name b{font-weight:500}
+.claim{padding:0 7px;border-radius:10px;background:#fff0f3;font-family:var(--cn);font-style:normal;font-weight:400;font-size:11px;line-height:14px;color:#8f2448}
+.amount{font-weight:500;white-space:nowrap} .amount.out{color:var(--out)} .amount.in{color:var(--in)}
+
+/* 밀기: 왼쪽 = 고치기·지우기, 오른쪽 = 정산 표시 */
+.mark,.acts{position:absolute;top:0;bottom:0;display:flex;align-items:stretch;font-family:var(--cn);font-size:12px;visibility:hidden}
+.bill.is-open .mark,.bill.is-open .acts{visibility:visible}
+.mark{left:0;width:100%;padding-left:14px;align-items:center;background:#f1eeff;color:var(--in)}
+.acts{right:0}
+.bill.to-left .mark{display:none}
+.acts a,.acts button{width:56px;display:grid;place-items:center;background:var(--tint)}
+.acts button{background:var(--rose);color:var(--bg)}
+
+/* 여러 개 고르기 */
+.check{display:none;flex:none;width:18px;height:18px;border-radius:50%;border:1.5px solid #ffb7c5}
+.is-multi .check{display:block}
+.is-multi .face{gap:10px;cursor:pointer}
+.is-multi .what .t12{overflow:hidden;text-overflow:ellipsis}
+.bill.is-picked .check{border:5px solid var(--rose)}
+.bulk{position:absolute;left:14px;right:14px;bottom:118px;height:48px;padding:0 7px 0 14px;border-radius:12px;background:#fff;box-shadow:0 8px 24px #b0385e33;display:flex;align-items:center;justify-content:space-between}
+.bulk button{padding:7px 14px;border-radius:10px;background:var(--rose);color:var(--bg);font-family:var(--cn)}
+.bulk button:disabled{opacity:.4;cursor:default}
+
+.hint,.none{text-align:center;font-size:11px;line-height:14px;color:var(--sub)}
+.none{padding:42px 0;font-size:12px}
+.none button{color:var(--rose);padding:7px}
+
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}

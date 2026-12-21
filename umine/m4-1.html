@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>统计 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m4-1.css">
+</head>
+<body>
+<div class="app" data-screen="m4-1">
+<main class="scroll">
+    <header class="periods">
+      <div class="segs">
+        <div class="seg" role="group" aria-label="统计周期"><button type="button" data-unit="day" aria-pressed="false">日</button><button type="button" data-unit="week" aria-pressed="false">周</button><button type="button" data-unit="month" aria-pressed="true" class=is-on>月</button><a href="m4-2.html">年</a></div>
+        <div class="seg" role="group" aria-label="收支类型"><button type="button" class="is-on" data-kind="out" aria-pressed="true">支出</button><button type="button" data-kind="in" aria-pressed="false">收入</button></div>
+      </div>
+      <div class="row">
+        <div class="stepper"><button type="button" data-step="-1" aria-label="上一期"><img src="assets/5bdc5ce1e84f8e58.svg" alt="" width="18" height="18"></button><label class="pick"><span id="label">2026年11月</span><img src="assets/453cda8d67c36534.svg" alt="" width="16" height="16"><select id="period" aria-label="选择时间"></select></label><button type="button" data-step="1" aria-label="下一期"><img src="assets/b33131f0ce910a7d.svg" alt="" width="18" height="18"></button></div>
+        <div class="pills"><a href="m15-1.html">全部账本<img src="assets/8a1e6423e7f2918a.svg" alt="" width="14" height="14"></a><a href="m5-1.html">全部账户<img src="assets/8a1e6423e7f2918a.svg" alt="" width="14" height="14"></a></div>
+      </div>
+    </header>
+
+    <section class="lace" aria-label="收支摘要"><div class="sum"><div><span class="t12">总支出</span><b class="out" data-v>¥ 3,840.00</b></div><div><span class="t12">总收入</span><b class="in" data-v>¥ 8,120.50</b></div><div><span class="t12">本月结余</span><b class="" data-v>¥ 4,280.50</b></div><div><span class="t12">日均支出</span><b class="" data-v>¥ 128.00</b></div></div></section>
+
+    <section class="card empty" id="empty" hidden></section>
+
+    <section class="card block" id="cats">
+      <div class="row"><h2 class="t16" id="catTitle">分类支出构成</h2><button type="button" class="soft" id="table" aria-pressed="false"><img src="assets/93271f2826f77064.svg" alt="" width="15" height="15"><span>数据表</span></button></div>
+      <div class="donut-row" id="donutRow">
+        <div class="donut play"><svg width="144" height="144" viewBox="0 0 144 144" aria-label="分类占比环形图"><circle cx="72" cy="72" r="52.8" fill="none" stroke="#fceef2" stroke-width="16.8"/><g id="arcs"></g></svg><p><span id="cName"></span><b id="cPct"></b></p></div>
+        <div class="legend"><div class="picked" aria-live="polite"><span class="t11">当前选中扇区</span><b id="pName"></b><strong id="pAmt"></strong></div><p class="t12" id="note">低于 3% 的小分类已自动合并为<br>「其他」</p></div>
+      </div>
+      <ul class="ranks" id="ranks"></ul>
+    </section>
+
+    <section class="card block" id="trendCard">
+      <div class="row"><h2 class="t16" id="trendTitle">每日消费趋势</h2>
+        <div class="tools"><button type="button" class="soft compare" id="compare" aria-pressed="true"><img src="assets/b40cdec30b7d24c0.svg" alt="" width="14" height="14"><span>对比上期</span></button><span class="kinds"><button type="button" data-chart="line" aria-pressed="true" aria-label="折线图"><img src="assets/c1606abd70f33f1d.svg" alt="" width="15" height="15"></button><button type="button" data-chart="bar" aria-pressed="false" aria-label="柱状图"><img src="assets/f705d8beecfce879.svg" alt="" width="15" height="15"></button></span></div>
+      </div>
+      <div class="trend" id="trend">
+        <svg width="319" height="112" viewBox="0 0 319 112" aria-label="每日趋势图，左右拖动查看每日金额"><g class="grid"><path d="M0 20.4H326M0 56H326" stroke-dasharray="3.07 3.07"/><path d="M0 91.6H326"/></g><g id="plot"></g></svg>
+        <div class="days t11"><span>11/01</span><span>11/10</span><span>11/20</span><span>11/30</span></div>
+        <div class="tip t11" id="tip"><span></span><span></span></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="主导航">
+    <a class="tab" href="m1-1.html"><img src="assets/b3f9cb16b4ee30df.svg" alt="" width="22" height="22">首页</a>
+    <a class="tab" href="m16-2.html"><img src="assets/1118cfafdea6ddb3.svg" alt="" width="22" height="22">账单</a>
+    <a class="fab" href="m1-2.html" aria-label="记一笔"><span><img src="assets/1eb58f02d085aa21.svg" alt="" width="28" height="28"></span></a>
+    <a class="tab is-active" href="m4-1.html" aria-current="page"><img src="assets/db6597620890fd72.svg" alt="" width="22" height="22">统计</a>
+    <a class="tab" href="m17-1.html"><img src="assets/82593e86556f2d14.svg" alt="" width="22" height="22">我的</a>
+  </nav>
+</div>
+<script src="js/m4-1.js"></script>
+</body>
+</html>

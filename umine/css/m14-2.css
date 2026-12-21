@@ -1,0 +1,59 @@
+/* 머리줄 */
+.head{flex:none;display:flex;align-items:center;justify-content:space-between;padding:21px 14px 14px}
+.head-left{display:flex;align-items:center;gap:7px}
+.back{margin-left:-8px}
+.head h1{font-family:var(--cn);font-size:16px;line-height:22px}
+.text-btn{min-height:48px;padding:14px 7px;font-family:var(--cn);color:var(--rose)}
+.text-btn.cancel{color:var(--sub)}
+.scroll{padding:0 14px 21px}
+.sub{color:var(--sub)}
+.t11{font-family:var(--cn);font-size:11px;line-height:14px;color:var(--sub)}
+.t11.rose{color:var(--rose)}
+.cn{font-family:var(--cn)}
+.stack{display:flex;flex-direction:column;gap:14px}
+
+/* 목표 이름·금액 */
+.goal{padding:21px;display:flex;flex-direction:column;gap:14px}
+.goal-name{display:flex;align-items:center;gap:14px}
+.goal-icon{flex:none;width:48px;height:48px;border-radius:12px;background:#fff0f3;display:grid;place-items:center}
+.goal-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;padding-top:7px}
+.goal-text input{width:100%;height:22px;font-weight:500;font-size:16px;line-height:22px}
+.goal-amount{display:flex;align-items:baseline;justify-content:space-between;padding-top:15px;border-top:1px solid var(--line)}
+.goal-amount span{flex:none}
+.goal-amount input{width:210px;height:40px;text-align:right;font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px}
+input:focus{outline:none}
+.goal input:focus,#per:focus{box-shadow:0 1px 0 var(--rose)}
+
+/* 고르기 */
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:7px;padding:7px;border-radius:12px;background:var(--tint)}
+.seg button{height:34px;border-radius:10px;font-family:var(--cn)}
+.seg.small button{height:30px;font-size:12px;line-height:16px}
+.seg [aria-checked=true]{background:#fff;color:var(--rose);box-shadow:var(--shadow)}
+
+/* 서로 계산되는 두 줄 */
+.calc{padding-top:7px}
+.line{height:34px}
+.line.result{height:30px;padding-top:7px;border-top:1px solid var(--line)}
+.date-field{position:relative;color:var(--rose);cursor:pointer}
+.date-field b{font-weight:500}
+.date-field input{position:absolute;inset:-7px 0;width:100%;height:34px;opacity:0;cursor:pointer}
+.date-field:focus-within{box-shadow:0 1px 0 var(--rose)}
+#per{width:150px;height:22px;text-align:right;font-weight:500;color:var(--rose)}
+#out{font-weight:500;font-size:16px;line-height:22px;color:var(--in);white-space:nowrap}
+
+.account{padding-bottom:14px}
+.account select{appearance:none;-webkit-appearance:none;background:none;border:0;padding:0;font:inherit;font-family:var(--cn);line-height:20px;color:var(--rose);text-align:right;text-align-last:right;cursor:pointer}
+.virtual{padding-top:15px;border-top:1px solid var(--line)}
+
+/* 스위치 */
+.switch{flex:none;position:relative;width:48px;height:28px;border-radius:28px;background:#ffb7c5;transition:background .2s}
+.switch::after{content:"";position:absolute;left:2px;top:2px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0000000d;transition:transform .2s}
+.switch[aria-checked=true]{background:var(--rose)}
+.switch[aria-checked=true]::after{transform:translateX(20px);background:var(--bg)}
+
+.foot{flex:none;padding:7px 14px 28px}
+.cta{height:50px;border-radius:12px;background:var(--rose);color:var(--bg);box-shadow:var(--shadow);display:grid;place-items:center;font-family:var(--cn);font-size:16px;line-height:22px}
+.tip{display:flex;align-items:center;gap:7px;min-height:30px;margin-bottom:7px;padding:7px 14px;border-radius:12px;background:#fff0f3;font-size:12px;line-height:16px;color:#8f2448}
+.tip img{flex:none}
+
+:focus-visible{outline:2px solid var(--rose);outline-offset:2px}

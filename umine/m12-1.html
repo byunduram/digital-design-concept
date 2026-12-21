@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>多币种与汇率 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m12-1.css">
+</head>
+<body>
+<div class="app" data-screen="m12-1">
+  <main class="scroll">
+    <header class="row head">
+      <span class="head-left"><a class="icon-btn back" href="m17-1.html" data-back aria-label="返回我的"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>多币种与汇率</h1></span>
+      <a class="head-btn" href="m12-2.html"><img src="assets/d2095870c6e13f7b.svg" alt="" width="18" height="18">添加币种</a>
+    </header>
+
+    <section class="card row base">
+      <span class="code big">CNY</span>
+      <span class="base-what"><small>默认主币种（本位币）</small><b>人民币 · ¥</b></span>
+      <button type="button">修改主币种</button>
+    </section>
+
+    <section class="list">
+      <div class="row list-head"><h2 class="t14 sub">常用外币与实时汇率</h2><small>更新于 18:30</small></div>
+      <ul class="card">
+        <li class="cur"><button type="button" class="grip" aria-label="拖动排序 USD"><img src="assets/83a454308e1f8859.svg" alt="" width="18" height="18"></button><a class="cur-main" href="m12-2.html"><span class="code">USD</span><span class="what"><b>美元 · $</b><span class="t12">1 USD ≈ 7.2400 CNY</span></span><span class="chip pink">自动更新</span></a></li>
+        <li class="cur"><button type="button" class="grip" aria-label="拖动排序 JPY"><img src="assets/83a454308e1f8859.svg" alt="" width="18" height="18"></button><a class="cur-main" href="m12-2.html?cur=JPY"><span class="code">JPY</span><span class="what"><b>日元 · ¥</b><span class="t12">100 JPY ≈ 4.7800 CNY</span></span><span class="chip">已锁定 4.80</span></a></li>
+        <li class="cur"><button type="button" class="grip" aria-label="拖动排序 HKD"><img src="assets/83a454308e1f8859.svg" alt="" width="18" height="18"></button><span class="cur-main"><span class="code">HKD</span><span class="what"><b>港币 · HK$</b><span class="t12">1 HKD ≈ 0.9300 CNY</span></span><span class="chip pink">自动更新</span></span></li>
+        <li class="cur"><button type="button" class="grip" aria-label="拖动排序 EUR"><img src="assets/83a454308e1f8859.svg" alt="" width="18" height="18"></button><span class="cur-main"><span class="code">EUR</span><span class="what"><b>欧元 · €</b><span class="t12">1 EUR ≈ 7.6500 CNY</span></span><span class="chip pink">自动更新</span></span></li>
+      </ul>
+    </section>
+
+    <section class="warn">
+      <h2 class="t14"><img src="assets/ac96db2e8d98f358.svg" alt="" width="18" height="18">修改默认主币种说明</h2>
+      <p class="t14">切换默认主币种会影响统计汇总口径，修改时可选择：</p>
+      <p class="opt row"><span>仅对新账单生效（保留历史数据）</span><small>推荐</small></p>
+      <p class="opt low">按当前/历史汇率全量重算</p>
+    </section>
+  </main>
+</div>
+<script src="js/m12-1.js"></script>
+</body>
+</html>

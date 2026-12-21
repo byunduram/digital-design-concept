@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 截图记账 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m8-1.css">
+</head>
+<body>
+<div class="app" data-screen="m8-1">
+  <header class="head">
+    <a class="icon-btn back" href="m1-2.html" aria-label="关闭"><img src="assets/a8b20c41510113d5.svg" alt="" width="22" height="22"></a>
+    <h1><span class="n">AI</span> 截图记账</h1>
+    <button class="again" type="button">重新选图</button>
+  </header>
+
+  <main class="scroll">
+    <section class="card stack">
+      <div class="row"><h2>已选账单截图（<span class="n">3 / 9</span>）</h2><span class="t12 cn rose">支持多选</span></div>
+      <ul class="shots">
+        <li class="shot done"><img src="assets/a205ae8e18258512.svg" alt="已解析" width="16" height="16" class="state"><img src="assets/4a680e57c976ab76.svg" alt="" width="30" height="30" class="logo">微信账单 1</li>
+        <li class="shot now"><img src="assets/69baf201d7009d72.svg" alt="解析中" width="16" height="16" class="state"><img src="assets/7ed477a9ff5a1a1c.svg" alt="" width="30" height="30" class="logo">支付宝 2</li>
+        <li class="shot"><img src="assets/d5c6e5daf1587d0c.svg" alt="等待中" width="16" height="16" class="state"><img src="assets/1936ce538b5c90f8.svg" alt="" width="30" height="30" class="logo">美团订单 3</li>
+        <li><a class="add" href="m8-2.html"><img src="assets/53ea42bb0a565e1d.svg" alt="" width="20" height="20">加图</a></li>
+      </ul>
+    </section>
+
+    <a class="card stack" href="m8-2.html">
+      <span class="row"><span class="parsing"><img src="assets/3d3a8248c7d8e8ae.svg" alt="" width="18" height="18"><span>正在解析第 <span class="n">2 / 3</span> 张截图…</span></span><span class="t12 rose">65%</span></span>
+      <span class="bar" role="progressbar" aria-label="解析进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><i></i></span>
+      <span class="t12 cn">正在识别商家名称、交易时间、金额与支付账户</span>
+    </a>
+
+    <a class="skeletons" href="m8-2.html" aria-label="查看识别结果">
+      <span class="card skeleton"><i class="sk-tile"></i><span><i style="width:112px"></i><i style="width:160px"></i></span><i style="width:64px"></i></span>
+      <span class="card skeleton"><i class="sk-tile"></i><span><i style="width:96px"></i><i style="width:144px"></i></span><i style="width:56px"></i></span>
+    </a>
+
+    <p class="tip"><img src="assets/f24348b82858f0a4.svg" alt="" width="18" height="18"><span>小提示：在微信或支付宝账单页截图后，直接点<br>击系统「分享 → 知账」即可自动触发识别。</span></p>
+  </main>
+
+  <p class="privacy"><img src="assets/fceabc4ae01c132e.svg" alt="" width="15" height="15">截图仅用于本次账单文字提取，识别后不留存原图至云端</p>
+</div>
+</body>
+</html>

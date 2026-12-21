@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>添加订阅 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m6-2.css">
+</head>
+<body>
+<div class="app" data-screen="m6-2">
+<header class="sheet">
+    <a class="sub" data-back href="m6-1.html">取消</a><h1>添加订阅</h1><a class="rose" href="m6-1.html">保存</a>
+  </header>
+  <main class="scroll">
+    <section class="quick">
+      <h2 class="t12">常见服务快捷选择</h2>
+      <div class="chips"><button type="button" data-svc="icloud" aria-pressed="true"><i style="--ic:url(../assets/4ca9c8c3be4dc98c.svg)"></i>iCloud+</button><button type="button" data-svc="apple" aria-pressed="false"><i style="--ic:url(../assets/afe14bdcb0f86e2c.svg)"></i>Apple One</button><button type="button" data-svc="music" aria-pressed="false"><i style="--ic:url(../assets/302dc359b8385e86.svg)"></i><span class="cn">网易云</span></button></div>
+    </section>
+
+    <section class="card block">
+      <div class="service"><span class="tile"><img id="icon" src="assets/2e34ddfb53c4d3ae.svg" alt="" width="22" height="22"></span><label class="what"><span>订阅名称</span><input id="name" value="iCloud+ 200GB" autocomplete="off"></label><span class="tag" id="tag">软件服务</span></div>
+      <label class="price"><span>每期金额（CNY）</span><span class="money">¥ <input id="price" value="21.00" inputmode="decimal"></span></label>
+    </section>
+
+    <section class="card block">
+      <h2 class="t14">扣款周期</h2>
+      <div class="cycle" role="radiogroup" aria-label="扣款周期"><label><input type="radio" name="cycle" value="周"><span>周</span></label><label><input type="radio" name="cycle" value="月" checked><span>月</span></label><label><input type="radio" name="cycle" value="季"><span>季</span></label><label><input type="radio" name="cycle" value="年"><span>年</span></label><label><input type="radio" name="cycle" value="自定义"><span>自定义</span></label></div>
+      <div class="lines">
+        <label class="row"><span class="t14">首次扣款日</span><b class="rose" id="firstText">2026年12月05日</b><input type="date" id="first" value="2026-12-05"></label>
+        <label class="row"><span class="t14">免费试用结束日<small>试用期满前 1 天推送提醒</small></span><span class="t12 cn" id="trialText">未设置</span><input type="date" id="trial"></label>
+        <label class="row"><span class="t14">扣款账户</span><span class="t14" id="acctText">招商银行储蓄卡</span><select id="acct"><option>招商银行储蓄卡</option><option>微信余额</option><option>支付宝余额</option><option>招商银行信用卡</option></select></label>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row auto"><span class="t14">到期自动记账<small class="big">扣款日自动生成支出账单并推送通知</small></span><button type="button" class="switch" id="auto" role="switch" aria-checked="true" aria-label="到期自动记账"></button></div>
+      <div class="lines remind"><label class="row"><span class="t14">提前提醒</span><b class="rose" id="remindText">提前 3 天</b><select id="remind"><option>当天提醒</option><option>提前 1 天</option><option selected>提前 3 天</option><option>提前 7 天</option></select></label></div>
+    </section>
+  </main>
+  <footer class="save">
+    <p><img src="assets/7039deccc5ee34b6.svg" alt="" width="16" height="16"><span id="next">下次将于 12月05日 自动记入「软件服务 -¥21.00」</span></p>
+    <a class="cta" href="m6-1.html">保存订阅计划</a>
+  </footer>
+</div>
+<script src="js/m6-2.js"></script>
+</body>
+</html>

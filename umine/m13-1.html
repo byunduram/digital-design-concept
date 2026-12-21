@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>报销与垫付 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m13-1.css">
+</head>
+<body>
+<div class="app" data-screen="m13-1">
+  <main class="scroll">
+    <header class="row head">
+      <span class="head-left"><a class="icon-btn back" href="m17-1.html" aria-label="返回我的"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>报销与垫付</h1></span>
+      <a class="head-link" href="m13-2.html">批量核销</a>
+    </header>
+
+    <section class="card total">
+      <div class="row"><h2 class="t14 sub">待报销总额</h2><span class="chip">3 笔待处理</span></div>
+      <strong>¥ 1,240.00</strong>
+      <div class="split">
+        <p><span class="t12">本月已报销入账</span><b class="in">¥ 2,860.00</b></p>
+        <p><span class="t12">超 30 天未报销</span><b class="out">1 笔 · ¥420</b></p>
+      </div>
+    </section>
+
+    <div class="filters" role="group" aria-label="报销状态筛选">
+      <button type="button" data-filter="" class="is-on" aria-pressed="true">全部</button>
+      <button type="button" data-filter="todo" aria-pressed="false">待提交</button>
+      <button type="button" data-filter="doing" aria-pressed="false">报销中</button>
+      <button type="button" data-filter="done" aria-pressed="false">已报销</button>
+      <button type="button" data-filter="rejected" aria-pressed="false">已驳回</button>
+    </div>
+
+    <article class="overdue" id="overdue">
+      <div class="row"><h2><img src="assets/29ce9a6091deddad.svg" alt="" width="18" height="18">置顶提醒 · 垫付已超 32 天</h2><b>¥ 420.00</b></div>
+      <p>帮同事垫付团建餐费（10月29日 · 垫付对象：林小明），至今未核销。</p>
+      <div class="acts"><button type="button" id="remind"><img src="assets/c5eda169ef257038.svg" alt="" width="15" height="15"><span>发送提醒通知</span></button><a href="m13-2.html">确认收款核销</a></div>
+    </article>
+
+    <ul class="card items" id="items">
+      <li data-status="doing"><a class="item" href="m13-2.html"><span class="tile amber"><img src="assets/0a93911db849c3d6.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">北京出差高铁票</span><span class="tag amber"><img src="assets/ca023c71bd706b09.svg" alt="" width="12" height="12">报销中</span><span class="t12">11月24日 · 公司差旅项目</span></span><b>¥ 553.00</b></a></li>
+      <li data-status="todo"><a class="item" href="m13-2.html"><span class="tile "><img src="assets/9c4398c9fcd70f29.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">客户招待咖啡</span><span class="tag "><img src="assets/5d24da647dc79bed.svg" alt="" width="12" height="12">待提交</span><span class="t12">11月28日 · 市场部项目</span></span><b>¥ 267.00</b></a></li>
+      <li data-status="done"><a class="item" href="m13-2.html"><span class="tile violet"><img src="assets/e43d392f261e0e0c.svg" alt="" width="20" height="20"></span><span class="what"><span class="t14">办公文具采购</span><span class="tag violet"><img src="assets/dc14be3dc2cc61f3.svg" alt="" width="12" height="12">已报销</span><span class="t12">11月10日 · 已入账招商银行</span></span><b class="in">+¥ 180.00</b></a></li>
+      <li class="empty t12" id="empty" hidden>暂无此状态的报销</li>
+    </ul>
+  </main>
+</div>
+<script src="js/m13-1.js"></script>
+</body>
+</html>

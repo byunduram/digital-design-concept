@@ -1,0 +1,27 @@
+.sub{color:var(--sub)} .rose{color:var(--rose)}
+.book{height:48px;padding:14px;border-radius:10px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;gap:7px;font-family:var(--cn)}
+.top-actions{display:flex;gap:7px}
+.chapter{display:flex;align-items:center;justify-content:center;gap:8px}
+.chapter span{width:177px;height:32px;display:grid;place-items:center;background:var(--pink,#ffb7c5);clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%,10px 50%);font-size:12px;line-height:16px;letter-spacing:.6px;white-space:nowrap}
+.chapter img{filter:drop-shadow(0 0 4px #fde68af2)}
+.balance{height:163px;padding:22px 21px 0;border-radius:16px;border:1px solid #ffb7c573;background:#fff;box-shadow:0 8px 24px #ffb7c540;display:flex;flex-direction:column;gap:14px}
+.balance-title{display:flex;align-items:center;gap:7px;font-family:var(--cn);color:var(--sub)}
+.balance strong{font-family:var(--num);font-weight:300;font-size:32px;line-height:40px;letter-spacing:-.5px}
+.flows{display:flex;gap:7px}
+.flow{display:flex;align-items:center;gap:7px;padding:7px;border-radius:10px;font-size:12px;line-height:16px;white-space:nowrap}
+.flow.out{background:#ffe8ee;color:var(--out)} .flow.in{background:#f1eeff;color:var(--in)}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.metrics .card{height:113px;display:flex;flex-direction:column}
+.metrics b{margin-top:14px;font-family:var(--num);font-weight:500;font-size:22px;line-height:28px;letter-spacing:-.25px}
+.metrics b.gap21{margin-top:21px}
+.metrics .bar,.metrics b+.t12{margin-top:7px}
+.bar{height:4px;border-radius:4px;background:var(--tint);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#b0385e,#d48b1c 60%,#c93b5b)}
+.templates{margin-top:7px;padding-bottom:7px;display:flex;gap:7px}
+.templates a{height:34px;padding:7px 14px;border-radius:10px;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;gap:7px;font-weight:500;white-space:nowrap}
+.recent{display:flex;flex-direction:column;gap:14px}
+.recent li{padding:7px 0 14px;gap:14px}
+.recent li+li{padding:15px 0 0;border-top:1px solid var(--line)}
+.tile{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);display:grid;place-items:center}
+.what{flex:1;min-width:0;display:flex;flex-direction:column}
+.amount{font-weight:500} .amount.out{color:var(--out)} .amount.in{color:var(--in)}

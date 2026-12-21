@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>存钱计划 · U.mine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="css/m14-1.css">
+</head>
+<body>
+<div class="app" data-screen="m14-1">
+  <main class="scroll">
+    <header class="row head">
+      <span class="head-left"><a class="icon-btn back" href="m17-1.html" data-back aria-label="返回我的"><img src="assets/b461ba322b07785c.svg" alt="" width="22" height="22"></a><h1>存钱计划</h1></span>
+      <a class="head-btn" href="m14-2.html"><img src="assets/d2095870c6e13f7b.svg" alt="" width="18" height="18">新建计划</a>
+    </header>
+
+    <section class="card row total">
+      <div><h2 class="t14 sub">累计已存总额</h2><strong id="total">¥ 34,600.00</strong><p class="t12">进行中 2 个计划 · 累计坚持 <span id="days">42</span> 天</p></div>
+      <span class="pig"><img src="assets/d018d85300e8fcd9.svg" alt="" width="26" height="26"></span>
+    </section>
+
+    <article class="card plan">
+      <div class="row plan-top">
+        <span class="ring"><svg width="56" height="56" viewBox="0 0 56 56" fill="none" aria-hidden="true"><circle class="ring-bg" cx="28" cy="28" r="22.4"/><circle class="ring-arc" cx="28" cy="28" r="22.4" pathLength="100" transform="rotate(-90 28 28)"/></svg><b id="pct">68%</b></span>
+        <span class="what"><a class="cover" href="m14-2.html">应急备用金</a><span class="t12">已存 ¥<span id="saved1">13,600</span> / 目标 ¥20,000</span></span>
+        <button type="button" class="check" id="check">打卡 +¥400</button>
+      </div>
+      <dl>
+        <div><dt>每期应存</dt><dd>¥400 / 周</dd></div>
+        <div><dt>累计打卡</dt><dd><span id="weeks">34</span> 周</dd></div>
+        <div><dt>预计完成</dt><dd class="rose">2027/03/15</dd></div>
+      </dl>
+    </article>
+
+    <article class="card plan">
+      <div class="row trip"><span class="tile"><img src="assets/061c2d93982d525a.svg" alt="" width="22" height="22"></span><span class="what"><a class="cover" href="m14-2.html">日本京都旅行基金</a><span class="t12">已存 ¥<span id="saved2">5,400</span> / 目标 ¥12,000（45%）</span></span></div>
+      <span class="bar"><i></i></span>
+      <div class="row late"><span id="late">本周少存了 ¥50，下周补上即可</span><button type="button" id="makeup">补卡</button></div>
+    </article>
+
+    <section class="card week">
+      <div class="row"><h2>本周存钱打卡日历</h2><span class="chip">断签宽容：每周可补 1 次</span></div>
+      <ul><li><button type="button" data-day="0" class="on" aria-pressed="true" aria-label="周一">一<img src="assets/07eb90527edfe0a2.svg" alt="" width="16" height="16"></button></li><li><button type="button" data-day="1" class="on" aria-pressed="true" aria-label="周二">二<img src="assets/07eb90527edfe0a2.svg" alt="" width="16" height="16"></button></li><li><button type="button" data-day="2" class="missed" aria-pressed="false" aria-label="周三">三<img src="assets/88fc11628512ecf2.svg" alt="" width="16" height="16"></button></li><li><button type="button" data-day="3" class="on" aria-pressed="true" aria-label="周四">四<img src="assets/07eb90527edfe0a2.svg" alt="" width="16" height="16"></button></li><li><button type="button" data-day="4" class="on" aria-pressed="true" aria-label="周五">五<img src="assets/07eb90527edfe0a2.svg" alt="" width="16" height="16"></button></li><li><button type="button" data-day="5" class="today" aria-pressed="false" aria-label="周六">六<img src="assets/9c7fdd73ce316320.svg" alt="" width="16" height="16"></button></li><li><button type="button" data-day="6" class="" aria-pressed="false" aria-label="周日">日<img src="assets/c2a3a86a8943a94a.svg" alt="" width="16" height="16"></button></li></ul>
+    </section>
+  </main>
+</div>
+<script src="js/m14-1.js"></script>
+</body>
+</html>
